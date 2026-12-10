@@ -1,0 +1,299 @@
+# =====================================================================
+# Garimpo imobiliário: configuração única (fontes, palavras e regras)
+# Edite este arquivo para ligar/desligar fontes e ajustar pesos.
+# Os termos são comparados sem acento e sem maiúsculas. "termo*" pega
+# qualquer palavra que comece com "termo" (ex.: "incorporador*").
+# =====================================================================
+
+geral:
+  fuso: America/Sao_Paulo
+  intervalo_lote_min: 30        # de quanto em quanto tempo sai um lote
+  tamanho_lote: 10              # quantos itens vão em cada lote
+  pontos_minimos_lote: 6        # item abaixo disso não entra no lote
+  idade_maxima_item_h: 24       # notícias mais velhas que isso são ignoradas
+  janela_semente_h: 3           # 1ª execução (sem estado): só pega o que saiu nas últimas X horas
+  validade_pendente_h: 12       # item que não saiu em nenhum lote some da fila depois disso
+  memoria_vistos_dias: 7        # por quanto tempo lembrar o que já foi visto
+  manter_outbox_dias: 14        # arquivos do outbox mais velhos que isso são apagados
+  max_urgentes_por_execucao: 3
+  timeout_s: 20
+  user_agent: "Mozilla/5.0 (compatible; garimpo-imobiliario/1.0)"
+
+# ---------------------------------------------------------------------
+# Feeds RSS/Atom. Testados em 09/12/2026 (os mortos ou parados foram
+# retirados; o Clube FII também saiu porque o feed dele é só comentário
+# de fórum, não notícia). foco: true = fonte do setor (entra mesmo sem palavra
+# -chave); foco: false = fonte geral (só entra se bater palavra-chave).
+# peso = bônus de pontos da fonte.
+# ---------------------------------------------------------------------
+feeds:
+  # Oficiais
+  - {id: bcb_noticias, nome: "Banco Central (notícias)", url: "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias", foco: false, peso: 2}
+  - {id: bcb_copom, nome: "Banco Central (atas do Copom)", url: "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/atascopom", foco: true, peso: 3}
+  - {id: ibge, nome: "Agência IBGE (economia)", url: "https://agenciadenoticias.ibge.gov.br/agencia-rss?editoria=economicas", foco: false, peso: 2}
+  - {id: stj, nome: "STJ", url: "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml", foco: false, peso: 2}
+  - {id: camara_economia, nome: "Câmara (economia)", url: "https://www.camara.leg.br/noticias/rss/dinamico/ECONOMIA", foco: false, peso: 1}
+  - {id: camara_cidades, nome: "Câmara (cidades)", url: "https://www.camara.leg.br/noticias/rss/dinamico/CIDADES", foco: false, peso: 1}
+  - {id: camara_direito, nome: "Câmara (direito e justiça)", url: "https://www.camara.leg.br/noticias/rss/dinamico/DIREITO-E-JUSTICA", foco: false, peso: 1}
+  - {id: camara_ultimas, nome: "Câmara (últimas)", url: "https://www.camara.leg.br/noticias/rss/ultimas-noticias", foco: false, peso: 0}
+  - {id: senado, nome: "Senado", url: "https://www12.senado.leg.br/noticias/rss", foco: false, peso: 1}
+  # Entidades do setor
+  - {id: cbic, nome: "CBIC", url: "https://cbic.org.br/feed/", foco: true, peso: 2}
+  - {id: secovi_sp, nome: "Secovi-SP", url: "https://www.secovi.com.br/feed/", foco: true, peso: 2}
+  # Portais do setor
+  - {id: imobi_report, nome: "Imobi Report", url: "https://imobireport.com.br/feed/", foco: true, peso: 2}
+  - {id: publicidade_imob, nome: "Publicidade Imobiliária", url: "https://publicidadeimobiliaria.com/feed/", foco: true, peso: 1}
+  - {id: funds_explorer, nome: "Funds Explorer", url: "https://www.fundsexplorer.com.br/noticias/feed", foco: true, peso: 1}
+  # Imprensa econômica (geral)
+  - {id: valor, nome: "Valor Econômico", url: "https://valor.globo.com/rss/valor", foco: false, peso: 2}
+  - {id: g1_economia, nome: "g1 Economia", url: "https://g1.globo.com/rss/g1/economia/", foco: false, peso: 1}
+  - {id: folha_mercado, nome: "Folha Mercado", url: "https://feeds.folha.uol.com.br/mercado/rss091.xml", foco: false, peso: 1}
+  - {id: infomoney, nome: "InfoMoney", url: "https://www.infomoney.com.br/feed/", foco: false, peso: 1}
+  - {id: exame, nome: "Exame", url: "https://exame.com/feed/", foco: false, peso: 1}
+  - {id: exame_invest, nome: "Exame Invest", url: "https://exame.com/invest/feed/", foco: false, peso: 1}
+  - {id: brazil_journal, nome: "Brazil Journal", url: "https://braziljournal.com/feed/", foco: false, peso: 2}
+  - {id: gazeta_povo, nome: "Gazeta do Povo (economia)", url: "https://www.gazetadopovo.com.br/feed/rss/economia.xml", foco: false, peso: 1}
+  - {id: money_times, nome: "Money Times", url: "https://www.moneytimes.com.br/feed/", foco: false, peso: 1}
+  - {id: seu_dinheiro, nome: "Seu Dinheiro", url: "https://www.seudinheiro.com/feed/", foco: false, peso: 1}
+  - {id: poder360, nome: "Poder360", url: "https://www.poder360.com.br/feed/", foco: false, peso: 0}
+
+# ---------------------------------------------------------------------
+# Buscas no Google Notícias (RSS gratuito, Brasil, português).
+# Cada linha vira uma busca restrita às últimas 24h ("when:1d").
+# ---------------------------------------------------------------------
+google_news:
+  peso: 1
+  foco: false        # resultados do Google ainda precisam bater palavra-chave
+  periodo: "1d"
+  buscas_por_execucao: 7   # rodízio: 7 buscas por execução (cada uma a cada ~15 min); 0 = todas sempre
+  buscas:
+    - "financiamento imobiliário"
+    - "Minha Casa Minha Vida"
+    - "Selic imóveis"
+    - "FipeZap"
+    - "aluguel"
+    - "Lei do Inquilinato"
+    - "condomínio STJ"
+    - "MRV"
+    - "Cyrela"
+    - "Direcional Engenharia"
+    - "Cury construtora"
+    - "Tenda construtora"
+    - "fundos imobiliários"
+    - "reforma tributária imóveis"
+    - "INCC"
+    - "IGP-M aluguel"
+    - "crédito imobiliário poupança SBPE"
+    - "Abrainc"
+    - "CUB construção"
+    - "mercado imobiliário"
+
+# ---------------------------------------------------------------------
+# Séries do Banco Central (API SGS, JSON). Quando sai um dado novo,
+# vira um item. modo "nova_data" = série mensal (novo mês divulgado);
+# modo "mudanca_valor" = série diária que só interessa quando o valor muda.
+# ---------------------------------------------------------------------
+bcb_sgs:
+  peso: 6
+  urgente: true
+  series:
+    - {codigo: 432, nome: "Selic meta", unidade: "% ao ano", modo: mudanca_valor}
+    - {codigo: 433, nome: "IPCA", unidade: "% no mês", modo: nova_data, acumular_12m: true}
+    - {codigo: 189, nome: "IGP-M", unidade: "% no mês", modo: nova_data, acumular_12m: true}
+    - {codigo: 192, nome: "INCC-M", unidade: "% no mês", modo: nova_data, acumular_12m: true}
+
+# ---------------------------------------------------------------------
+# Descarte (fora do tema). Se o texto tiver qualquer palavra de
+# "palavras", o item é descartado, A MENOS que tenha alguma de "salvo_se".
+# Itens de veículos listados em "veiculos" são sempre descartados.
+# ---------------------------------------------------------------------
+descarte:
+  palavras:
+    # esporte
+    - futebol
+    - brasileirao
+    - libertadores
+    - campeonato
+    - copa do mundo
+    - atacante
+    - goleiro
+    - tecnico do
+    - formula 1
+    - torcida
+    - estadio
+    - arena mrv
+    # celebridades e entretenimento
+    - bbb
+    - big brother
+    - celebridade*
+    - novela
+    - reality
+    - cantor
+    - cantora
+    - ator
+    - atriz
+    - influenciadora
+    - horoscopo
+    - signo*
+    # crime e policial
+    - assassin*
+    - homicidio
+    - latrocinio
+    - feminicidio
+    - tiroteio
+    - baleado
+    - esfaque*
+    - assalto
+    - sequestro
+    - trafico de drogas
+    - preso em flagrante
+    # loterias e apostas
+    - mega sena
+    - lotofacil
+    - quina
+    - bets
+  # Veículos do Google Notícias que nunca interessam (nome exato como aparece no lote)
+  veiculos:
+    - Vietnam.vn
+  salvo_se:
+    - imobiliari*
+    - imovel
+    - imoveis
+    - aluguel
+    - condominio*
+    - financiamento habitacional
+    - minha casa minha vida
+    - mcmv
+
+# ---------------------------------------------------------------------
+# Pontuação: cada termo encontrado soma o peso (no título vale inteiro,
+# só no resumo vale metade). Pesos negativos tiram pontos.
+# ---------------------------------------------------------------------
+pontuacao:
+  peso_resumo: 0.5
+  bonus_por_fonte_extra: 2     # mesma notícia em várias fontes = mais relevante
+  bonus_frescor_h: 2           # notícia com menos de X horas...
+  bonus_frescor: 2             # ...ganha esses pontos
+  palavras:
+    # núcleo imobiliário
+    mercado imobiliario: 6
+    imobiliari*: 4
+    imovel: 4
+    imoveis: 4
+    aluguel: 5
+    alugue*: 3
+    locacao: 4
+    inquilino*: 5
+    lei do inquilinato: 8
+    condominio*: 5
+    sindico*: 4
+    incorporador*: 5
+    construtora*: 4
+    construcao civil: 4
+    lancamento*: 2
+    habitacao: 4
+    habitacional: 4
+    moradia*: 3
+    terreno*: 2
+    escritura*: 3
+    cartorio*: 2
+    itbi: 6
+    iptu: 5
+    usucapiao: 5
+    despejo: 5
+    leilao de imove*: 6
+    # crédito e financiamento
+    financiamento imobiliario: 8
+    credito imobiliario: 8
+    financiamento*: 2
+    minha casa minha vida: 8
+    mcmv: 8
+    sbpe: 7
+    poupanca: 3
+    fgts: 4
+    caixa economica: 3
+    juros: 2
+    # juros e índices
+    copom: 6
+    selic: 5
+    ipca: 3
+    igp m: 5
+    incc: 6
+    cub: 4
+    fipezap: 8
+    fipe zap: 8
+    abrainc: 7
+    secovi: 5
+    cbic: 5
+    sinduscon: 5
+    # incorporadoras listadas
+    mrv: 6
+    cyrela: 6
+    direcional: 6
+    cury: 6
+    tenda: 3
+    eztec: 6
+    even construtora: 6
+    gafisa: 5
+    plano plano: 5
+    moura dubeux: 5
+    lavvi: 5
+    mitre: 4
+    helbor: 5
+    trisul: 5
+    jhsf: 4
+    # fundos imobiliários
+    fundos imobiliarios: 6
+    fundo imobiliario: 6
+    fii: 4
+    fiis: 4
+    ifix: 5
+    # tributação
+    reforma tributaria: 3
+    ganho de capital: 3
+    # termos que costumam indicar pouca relevância
+    horoscopo: -10
+    receita de: -5
+    promocao: -2
+
+# ---------------------------------------------------------------------
+# URGENTE: vai na hora, sem esperar o lote. Uma regra bate quando o
+# texto (título + resumo) tem ao menos um termo de CADA grupo em "todos"
+# e nenhum termo de "exceto". "fonte:<id>" num grupo = item daquela fonte.
+# so_no_titulo: true = procura só no título (menos alarme falso).
+# pausa_h (opcional) = depois de um alerta dessa regra, espera X horas
+# antes de outro alerta da mesma regra (o resto vai para o lote normal).
+# Dados novos do Banco Central (bcb_sgs) são sempre urgentes.
+# ---------------------------------------------------------------------
+urgencia:
+  - nome: "Decisão do Copom / Selic"
+    todos:
+      - [copom, selic, taxa basica de juros]
+      - [mantem, manteve, mantida, eleva, elevou, reduz, reduziu, corta, cortou, sobe, subiu, decide, decidiu, decisao]
+    exceto: [deve, devera, aposta*, expectativa*, projec*, preve, previsao, analistas, focus, pode, poderia, mercado ve, ata do copom]
+    so_no_titulo: true
+    pausa_h: 12        # depois de um alerta, outros sobre o mesmo assunto vão para o lote normal por 12h
+  - nome: "Mudança em regra de financiamento / MCMV"
+    todos:
+      - [minha casa minha vida, mcmv, financiamento imobiliario, credito imobiliario, sbpe, fgts, financiamento habitacional]
+      - [nova regra, novas regras, muda*, altera*, amplia*, reduz*, eleva*, novo teto, novo limite, nova faixa, portaria, resolucao, conselho curador, aprova*, sanciona*, medida provisoria, decreto]
+    exceto: [deve, pode, estuda, propoe, proposta, pede, defende, cogita, avalia, discute, sugere]
+    so_no_titulo: true
+  - nome: "STJ: condomínio / locação"
+    todos:
+      - [stj, superior tribunal de justica, "fonte:stj"]
+      - [condominio*, condomino*, locacao, locador*, locatario*, inquilino*, aluguel, despejo, fiador*, sindico*, lei do inquilinato]
+    so_no_titulo: false
+  - nome: "Divulgação do FipeZap"
+    todos:
+      - [fipezap, fipe zap, indice fipezap]
+      - [sobe, sobem, subiu, alta, queda, cai, caiu, recua, avanca, acumula, desacelera, acelera, "%"]
+    exceto: []
+    so_no_titulo: true
+    pausa_h: 12
+  - nome: "Grande notícia de incorporadora"
+    todos:
+      - [mrv, cyrela, direcional, cury, tenda, eztec, even construtora, gafisa, moura dubeux, lavvi, helbor, trisul, plano plano]
+      - [lucro, prejuizo, balanco, resultado, previa operacional, vendas liquidas, aquisicao, compra, fusao, recuperacao judicial, ipo, follow on, oferta de acoes, dividendo*, jcp, guidance, renuncia, novo ceo, novo presidente]
+    exceto: [radar, destaca, destaques, resumo, agenda, o que move, fique de olho]   # resumos do dia não são alerta
+    so_no_titulo: true

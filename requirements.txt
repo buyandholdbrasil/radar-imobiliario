@@ -1,0 +1,11 @@
+# Versões fixas (testadas em 09/12/2026). Diretas:
+feedparser==6.0.14
+requests==2.34.2
+PyYAML==6.0.4
+tzdata==2026.6
+# Dependências delas, também fixas:
+feedparser-sgmllib==2.1.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.21
+urllib3==2.8.0
