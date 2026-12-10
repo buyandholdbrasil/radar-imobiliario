@@ -51,6 +51,14 @@ def escreve_urgente(itens: list[dict], outbox: str, agora: datetime) -> str:
         "nota": NOTA,
         "itens": [_item_publico(i) for i in itens],
     })
+    # Arquivo fixo que muda a cada urgente: a rotina do Grok Bot vigia esta página.
+    linhas = [f"# Último urgente: {agora.astimezone(BRT).strftime('%d/%m/%Y %H:%M:%S')} (horário de Brasília)", "",
+              f"Arquivo completo: `{os.path.basename(caminho)}`.", ""]
+    for it in itens:
+        linhas.append(f"- **{it.get('titulo', '')}** ({it.get('veiculo') or it.get('fonte') or ''})")
+        linhas.append(f"  - Link: {it.get('link', '')}")
+    with open(os.path.join(outbox, "URGENTE.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(linhas) + "\n")
     return caminho
 
 
