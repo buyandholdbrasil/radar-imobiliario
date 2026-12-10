@@ -1,0 +1,28 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-10T09:30:31.106905-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Tempo real: Ibovespa reage à decisão do Copom e à aprovação do pacote fiscal",
+      "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-interrompe-sequencia-de-quedas-e-fecha-no-azul-a-espera-de-copom-lils-davs/",
+      "fonte": "Money Times",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-10T10:38:08+00:00",
+      "pontos": 11.5,
+      "motivos": [
+        "URGENTE: Decisão do Copom / Selic",
+        "+6 copom (título)",
+        "+2.5 selic (resumo)",
+        "+1 fonte Money Times",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Decisão do Copom / Selic",
+      "dado_oficial": false,
+      "resumo": "Resumo: Com a decisão do Comitê de Política Monetária (Copom) de manter Selic em 13,75% ao ano, investidores avaliam o comunicado da autoridade monetária e tentam antecipar os possíveis reflexos sobre o desempenho do Ibovespa (IBOV) no pregão desta quinta-feira (10). Além disso, o mercado repercute a aprovação, pelo plenário da Câmara dos Deputados na […]"
+    }
+  ]
+}
