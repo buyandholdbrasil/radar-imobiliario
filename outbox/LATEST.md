@@ -1,55 +1,55 @@
-# Último lote: 10/12/2026 11:04 (horário de Brasília)
+# Último lote: 11/12/2026 07:45 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261210-110436.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261211-074530.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Justiça determina que Prefeitura de Goiânia utilize valor declarado na compra de imóvel para cálculo do ITBI**
-   - Fonte: Rota Jurídica · publicado 10/12 10:50 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxNODZlWlRacWYya2dhMmQ5Q3d4Z2FWSVFpS0xZeGpNbEpLM0tjRFVCN3FIbExBVHdKM3k3cko5blRFZWU0M1YweEZReHpBRkhyWGlBQm5DcXVYNGltTVRic0FjYUdNR3lIclBlemJwcmdKMkpic19acE1OOEEtaGpmaGNzUlQwZS1ETTBLWmxwMmZxNktnNEQ0WDFpUWxTckZuTHdMUUZRaldheGlhYl9KWUJESnQyc3FXYjBMSUNtMzJfTF9kREVGLUZMQWtPRlJNcmZRdk1STnc?oc=5
-   - Por quê: +4 imovel (título); +6 itbi (título); +1 fonte Google Notícias: Selic imóveis; +2 recente
+1. **Sinduscon defende fortalecer construção civil e mercado imobiliário no Amazonas**
+   - Fonte: G1 · publicado 10/12 10:13 · **20 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiggJBVV95cUxNYllpZXhVNmVFNjZJSUJCbnlTbjJiOUJpVkVSXzA3ZF9PeXNpVWdpMmJjMUxkU3d5Nlh4TmZLVTM3NTc0UTIzMVIxV254cEJDLVhoekNyQnpiTGZCcnhYY1BGenFLMnhOMUYxUEQtMG14Q1V3TWVhUFQ1WXd6ZHl0Rm9fdUxqcndPS0dJX2dwY3JoTFBzSWs2Yk9xVkFtaDZTME5ZNGx1cU0tTDZYVk9kbDNzSk9BRG41M2hoeG9VYVRnSGtGeVA5cHpORWVmbEdOQW4tZWNUbzR5OEhaMlYtLTdfRGpIWWJoQklNUU5kdDRHODdDS2lrZTcyLXo3dXZwaEHSAZACQVVfeXFMUElsUjhfM0pQa1ZYejdHbVpQMlNMYXk5blExcXJvbDZzeUVqNTJtaWJDeUpSVmVBLU5yMFB1TEs1Uml1WDV4X0lucDBRcmoxRUVYU1lQY1hfLU9LSUVDbnhKUUs1aFZ2YzQ1RDJrN1ZlcmExQklxaDJoQUJsa0JsU0NVdzBDd3NlOGh6ZVp3NmdSNWcwbXYwTm5YbFVLLUcyRlFpd1NfbWlwaDRmalhZYjNYRDBZaWFfM2RCM1pGa1M3TGx4UVl5czljci1uQlZJLTBQSTE0NjFTeWRxbEZQLUZILWdNZUMzNzZiVm5NSUhRZnVsQ0dtMW9vb19ZZ1pTSmpZWHU4dVBPdU5DZzRPZk0?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +4 construcao civil (título); +5 sinduscon (título); +1 fonte Google Notícias: reforma tributária imóveis
 
-2. **MRV abre vagas para corretores de imóveis na Região Metropolitana**
-   - Fonte: Rádio Guaíba · publicado 10/12 10:45 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxNSWMxUG9qV1l1b243LWdVaGJ5VEE1S0dPVF9vc21SZEdtOW9GaVVTX2c1YWFOZ0ZkQXFXT2Fhc2NlMTNzTEMyVDVlVURtYWtPVVhKMjZTUFRvVzk2RElfUncwSUpVSGQ5ZE1PV2w3RUlKY2VRcjY2MGMzTjBJTks4YkdwOFhaV1F6RkwxNTdLVk9Hdw?oc=5
-   - Por quê: +4 imoveis (título); +6 mrv (título); +1 fonte Google Notícias: MRV; +2 recente
+2. **Fundo imobiliário XPCM11 fecha locação e corta vacância**
+   - Fonte: Funds Explorer (também em: Suno - Investimentos Inteligentes) · publicado 10/12 19:37 · **19 pontos**
+   - Link: https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-xpcm11-reduz-vacancia-contrato
+   - Por quê: +4 imobiliari (título); +2 imovel (resumo); +4 locacao (título); +6 fundo imobiliario (título); +1 fonte Funds Explorer; +2 em 2 fontes
 
-3. **José Fernandes projeta corte de gastos e quer tirar Câmara de Anápolis do aluguel**
-   - Fonte: Rádio São Francisco 97.7 FM - Anápolis · publicado 10/12 10:52 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQOUpTcVJKazhPSURQTEp6OWJRZ2lOa2tZN0QwcEVtUUlkdzhLRk1sSUlqUkxRT0ZxSmJLN2RPb3c2Z2pfaGRZaUFxcldXaUxPUlZUcF9BX2t6NlNGOHhtZlJ2Z3BCcklfYmZVb195R3VUbjVPY2V1akYwdTYzRy1OQVRraHBId0pyX3ZMQVpydm80ekZZQXpRWGhmRHRrM1gtZm1VeHBlV2VYeDYzZXdMbg?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel; +2 recente
+3. **Secovi-SP: mercado imobiliário tem queda nos lançamentos e nas vendas em outubro**
+   - Fonte: InvesTalk · publicado 10/12 18:01 · **18 pontos**
+   - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQdDVwdGZGbG9Kb0F2bXM4OVBGMXJjQTZ1RXlraFoxMG5ReHpQOTR2WkEtZXJVRXg2WmZaUnVuYi16Tks4WklCWnlPM1FkNmN0c0dvSjdlSHNJbGZQUWNraUVBRTlSNVRTUFdfTXJqOEZtOUI0cjhtWlZMZENuUzNDQkFOZTZSRDZmcVB4cFhtbXBvX1QwbVJOUER1TnlkMDRTdUh4OVIyYnhOVXQwdU92eVRjdGdjUQ?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +2 lancamento (título); +5 secovi (título); +1 fonte Google Notícias: reforma tributária imóveis
 
-4. **Prefeitura divulga resultado final da seleção do Minha Casa, Minha Vida em Ituporanga**
-   - Fonte: Portal GCD · publicado 10/12 09:45 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1hWTDI2YnZfenJueXZrRVhUQ2JLOGY4MDVzNlU2Q0w4ekFWcGhPSVhTdVlneDFwRE81WW5wTUtYaEdOZ2taNkozcG4tQjRrQ1pBQ0lVTmpZXzVBbmh4bWppcndlN0paaWxYekhTaVRLcnM3VnZWVGhGejZDemVjVkNCWHozdUZZd1dfRWVUalhfanhFQVFpRTllMmNUMXBOQ3M2QVBNam9STzBPYjM5MFR3Njk5RklycDJJ?oc=5
-   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
+4. **Pesquisa Mensal do Mercado Imobiliário – Outubro 2026**
+   - Fonte: Secovi-SP · publicado 10/12 14:44 · **17 pontos**
+   - Link: https://secovi.com.br/pesquisa-mensal-do-mercado-imobiliario-outubro-2026/
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +2.5 incorporador (resumo); +2.5 secovi (resumo); +2 fonte Secovi-SP
 
-5. **Ituporanga divulga classificação final de famílias para 20 unidades do Minha Casa, Minha Vida**
-   - Fonte: Rádio Sintonia FM · publicado 10/12 09:34 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUVo1TzdTQk56Ni1JdEZOYnlxRHFTY0FkamdlRDJYMnFmdHF4MzBSWkdoTmV5UWM0Z083Ty05WWUwbXJtaWM4bF9iNGlVU3B2czB5QVcwXzJsTVBoNW5MZURsUEZMa1A2QXpwbi1BbERnTFBwSzVYbXlURVU3b09nWWpPNGFYX0RnQTMwQjRBYld2cXdyWkRUdlVFVFJwazFCbFF1SzJZUklMd0w3SHN6c2Zid2xJSXh6NExsWVVTOFBrMmNkVmJacWZiQmduVGl5eS1zVU53?oc=5
-   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
+5. **Como o crescimento da locação por temporada afeta o mercado imobiliário de Porto Alegre**
+   - Fonte: GZH · publicado 11/12 04:10 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMihgJBVV95cUxQZm1sVkw1a095ck9QZHRiemctRzZuNFpaa3pVcnYwNEZrcEVkQ091OFliaThRa3BJRUJGNXZ0RmxoT2Zqal9GQ2V0dUFGV1VieUU2cWFOeEEwUVdGakczTzI5YWNqOHEzYXNkMmJPRXFmOUtnQTBvejNYaVZkbEk3NWdCTHhRYk9BUHlJTWp0NUwtTlg5dlVOY19aNlg5aHF2NERSYVQyZEthaUVwWGR5QzRMOWNZTS0tYmZFQW8tY2lOcXQ2NVlpOU9tY1drdGVwdElsT1dya3gzak9fdE5aUEVzbk9mSWxrekxHOEl1MFFCcXdGbHNGRE1fYXNQR3V3OUhBWVJn?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +4 locacao (título); +1 fonte Google Notícias: reforma tributária imóveis
 
-6. **Taxa de turismo no Rio pode encarecer aluguel por temporada e pesar no bolso dos hóspedes**
-   - Fonte: VOENEWS · publicado 10/12 09:29 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTczZU85Q2RTLUtwVUZXWW9TSHpfZVJtOGFkdV80cXNXQzFFelV2engzSmdFWTJ5SWc4MUdhRlBoRm00bEVuSkdZWm92YkZodFZIV0hrLS1JRGxUc09UQzlmTU1fUzQ2Z3Axa0JiRGQxQ0Z6NS1FeTJCWU5PNGtoY0ZiNG5YS2dqcGx5Q244MVZOZldtMmhpY2JOMXQ1MjB0WWJHaFBLa2xxQkpGZ0Q5VUtUNA?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel; +2 recente
+6. **Fundo imobiliário recebe R$ 3,6 milhões por venda de imóveis na Avenida Paulista**
+   - Fonte: Fiis · publicado 10/12 18:36 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxONEg5QmxCeS1nQjhCUlF5UWlOWGRhZ2dPZmVhU0hnallsU0NVX1IyN01Xd0VoN3FFaXJBMndtUFV2MWJERHR0Y20yQkdQU1JsQkViaWJkZTFUYjdNMUlmalV3WS1QM2JEZE1jV19NczFqZmxNRUJqX3JJMUlUWktWYg?oc=5
+   - Por quê: +4 imobiliari (título); +4 imoveis (título); +6 fundo imobiliario (título); +1 fonte Google Notícias: fundos imobiliários
 
-7. **Ibovespa recua 1% em meio a preocupações com pacote fiscal e de olho na inflação dos EUA**
-   - Fonte: Valor Econômico · publicado 10/12 10:34 · **9.5 pontos**
-   - Link: https://valor.globo.com/financas/noticia/2026/12/10/ibovespa-recua-1percent-em-meio-a-preocupacoes-com-pacote-fiscal-e-de-olho-na-inflacao-dos-eua.ghtml
-   - Por quê: +3 copom (resumo); +2.5 selic (resumo); +2 fonte Valor Econômico; +2 recente
+7. **Fundo imobiliário vende terreno por R$ 111 milhões; confira detalhes**
+   - Fonte: Fiis (também em: O Otimista) · publicado 10/12 10:38 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE5MTnpXOUVsTGctN2R4ZW1pZTRnck1iZjRxNXRVMEk0Q25BcDRqWDZadms1blRSMVFHS1AxUE1nWDZLd2NQUEZSbHBuWkg2a2JtTjVTVnVWNDdBZVFSX3VBemJLYUhCLVFLQjRWRjdnOFZ6U2ZETU00ZTR0am5UQQ?oc=5
+   - Por quê: +4 imobiliari (título); +2 terreno (título); +6 fundo imobiliario (título); +1 fonte Google Notícias: fundos imobiliários; +2 em 2 fontes
 
-8. **Comprar ou alugar ponto comercial? Aluguel de salas sobe 12% em 12 meses**
-   - Fonte: CartaCapital · publicado 10/12 09:00 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxQeU9TZE5iMzE1RlBXSC1lNmhTcnFkaGFxSDNEdjlPR0psTzJKaTlYVDAxekRBZW9oSjdEZy03QU9yNzFKRDlWcEluZ29JRGFTT0FYdnZvbkd2YmQyYjJ5QThBd05wOFRhbFg1dG1mX3lJcFBMTXhmYXk0am9iQ2czYXdiWVZfRWdGcnJtNA?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: FipeZap
+8. **Capacidade de financiamento deve cair de 10% a 12% em 2027, e planejamento define quem vende mais, avaliam Cyrela e RE/MAX — Secovi-SP**
+   - Fonte: Secovi-SP · publicado 10/12 18:20 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQmdUZEctSlkxU2JXLVl3XzYtaUZVekFPR2djT0FNeW1mV0YySW5nQVNvaXp6NVNZUlY2MkQ3TGpEWDM4YzhvalRibGcxTjRrbDhrODlESWVvR3V5LTRjYkxUazVESjR1NzV5ZVBQejNzOG4wYWFHRUFva3MyaGFCRnFjWHZUTXJLTGdhRDIxU0hhQzBhZkVULUVNZ1Q5c3BUQnZXUG4xTlMyNkVEeVpSdlRweF9kY2tELWE3Q1hvZ05WR0lGeVBKcDlYTG5udzU2V2JaNUFmak0?oc=5
+   - Por quê: +2 financiamento (título); +5 secovi (título); +6 cyrela (título); +1 fonte Google Notícias: Cyrela
 
-9. **GCN: TCE multa Gilson por aluguel pago em duplicidade na pandemia**
-   - Fonte: sampi.net.br · publicado 10/12 08:47 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWTJtaWFjWm1DUkpWY2t4YndmZEFzTE12TmdlblRSM0xoR1AtdjZxZERwX2ZGLVZLM3B4RUJMMFNsMV9UbURsLWhvVWdnV3ZpclBoamM4N2R6MnFEd0ZEMklGRkx5eFBZZnBMbzNvRzJwa296YmtTdU5Hb0x0c3dIczBHMVBTN2diNUFFckdzWi15OVdVd2ZJdXNZUjFNdWg0Y0xGbzUwczhmZ2hpZ2ZRU3FwN2FuTTJaRkRKN09GUUhDd3dkOVBYRA?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+9. **Mercado de fundos imobiliários fecha em queda nesta quinta (10)**
+   - Fonte: Funds Explorer · publicado 10/12 18:57 · **13.5 pontos**
+   - Link: https://www.fundsexplorer.com.br/noticias/ifix-cai-fundos-imobiliarios-mais-negociados
+   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +2.5 ifix (resumo); +1 fonte Funds Explorer
 
-10. **Campo Grande terá condomínio sustentável com 164 moradias, energia solar e reuso de água**
-   - Fonte: Folha MS · publicado 10/12 08:40 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxOV1FpbXFTdkdXU0NDX0stSFdmbDFTbF9KZEc3U3FhX1lLZGRRU1IyRVhOWFFyM3U2TTYta29PQ0Rjb1VkYzBMakZNZzhpQnNVZUpPMHB1eUFyeTFTdnFfcGtJci1uUUxpcDJXR0tJaU5JQkstVm5UZ1ppWEhKamVLNEpTU1hkb3pUZnZidXcwYl9WN2JFUlFJ?oc=5
-   - Por quê: +5 condominio (título); +3 moradia (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+10. **Camapuã eleva ITBI de 2% para 3% na compra e venda de imóveis**
+   - Fonte: A Crítica de Campo Grande · publicado 11/12 07:04 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnc2NlVkcUp2YVFQT21UZkUtMkp1Ui1oVTlRNmRaakVPekdlX2NvNDN6OGg5Zml0aHpqNGVnTk1HWkpDYjdWUmVyWUhNMGI3SGhfTnkyZDBtckFrV0NyQVRGVzVEZ0pGOVFGWEtnTXhyVmJEOEFFUm56dVUzeDZMdFNrRGNReGY1U1lwWE5LLU5SVG01OWdBdDIyeVAwaGgx?oc=5
+   - Por quê: +4 imoveis (título); +6 itbi (título); +1 fonte Google Notícias: reforma tributária imóveis; +2 recente
