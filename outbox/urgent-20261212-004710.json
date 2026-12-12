@@ -1,0 +1,48 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-12T00:47:10.542517-03:00",
+  "quantidade": 2,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "MRV destaca alta de 13,07% do FipeZAP em Aracaju",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFhGN3dWNVl2QzhrMDhFdW5YM3VpQ2xQU3VLQ3BhcFl6VHFwTUN5eFEwTUpiZHM1d1RaZjFjYjFqWnJ5MVJmTGkwalE1ZmhaV1RtOW5pVVpTc0I1YmJmekpkeVFJZTY0ZlZPeHUxQjNSb1NRU05IZHk1R0lhaHV3bHdwcDdmc1B1bTZlTm5R?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Imprensa 24h",
+      "tambem_em": [],
+      "publicado": "2026-12-12T02:52:20+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "URGENTE: Divulgação do FipeZap",
+        "+8 fipezap (título)",
+        "+6 mrv (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Divulgação do FipeZap",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "IPCA de novembro/2026: 0,36% (% no mês); 12 meses: 4,82%",
+      "link": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/13?formato=json",
+      "fonte": "Banco Central (SGS)",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-12T03:47:10.542517+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "URGENTE: Dado novo do Banco Central",
+        "+3 ipca (título)",
+        "+6 fonte Banco Central (SGS)",
+        "+2 recente",
+        "novo dado na série 433 do BCB (01/11/2026)"
+      ],
+      "urgente": true,
+      "regra_urgente": "Dado novo do Banco Central",
+      "dado_oficial": true,
+      "resumo": "Dado oficial (API SGS do Banco Central). Confira o valor na fonte antes de publicar."
+    }
+  ]
+}
