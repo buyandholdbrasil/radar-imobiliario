@@ -1,0 +1,26 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-12T15:58:56.501388-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Do contrato às chaves: como o cliente MRV é informado sobre cada etapa da compra e da obra",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUVJCejhVU1liNkVjbm1qNHdwdUVNR25zY2pidmlLRzhVaTFGOTdzMTNiQWxCUTh6TThWQmNCMm5yYU9GQlJES1dySlZOb25VcFcwNUw4SWVwWXYwWWQycU53ZDFJUEM5RWYtZVpkMUgzVnlxMmZtbWpvRU5hNXJ3ZkM3alZGOG9HNnlnVXdnWDBoV2p5NWFMWGpzbzIwSW15Z3ZYUFpPeW9PTmNiQXRpeS11NktEYUFyZ2tMbmRQTW5YN3pUdXBsX0daMlZfajlOeHc?oc=5",
+      "fonte": "Google Notícias: MRV",
+      "veiculo": "Rádio Itatiaia",
+      "tambem_em": [],
+      "publicado": "2026-12-12T15:30:07+00:00",
+      "pontos": 7.0,
+      "motivos": [
+        "URGENTE: Grande notícia de incorporadora",
+        "+6 mrv (título)",
+        "+1 fonte Google Notícias: MRV"
+      ],
+      "urgente": true,
+      "regra_urgente": "Grande notícia de incorporadora",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
