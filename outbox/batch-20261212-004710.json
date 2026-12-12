@@ -1,0 +1,200 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-12T00:47:10.542517-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "‘O brasileiro gosta de imóvel’, afirma Cyro Naufel, executivo do Grupo Lopes, ao analisar os impactos dos juros, o comportamento dos jovens e as transformações do mercado imobiliário",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOS1J0RTJkTDZyVDRhSzJRQ1hlTkJSR2gxRHNUdDJ1N1Axd3EzZjROUWdrRXFsLWlhdWV3Tm5NcWM5N0NRV3N4RmFGWlJWbmIxRHRtR3gzTWNIejM4ZlBkSHQ5ZDBXX3lRQW1MRzNhNzNhcEN6X2w2bU0yZjM4UzRnUzNTZUxkZXFhV19scWpZbHlnOXpmREM0dUN3eVpBa1QyQ3dLSDZMby1JNWFGVVpWSUpVRERpclJ1ZHRQTmQ0UDJhdEM1R0xiNzRrX2RGRW85VnVxS3VlckpqYl9RSUtrUkpiTXRIYmlONVhveHRUaFBqSnk3dEQ2VWhrNEctbFFMRGF6aC1US3c3NFNtNlU1NUhsU3N1a2xxaHBYM1VKX3N0Um9wdHQtR0FidktPYWJQdk9Ddk9Ba0lyQQ?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Gazeta de São Paulo",
+      "tambem_em": [],
+      "publicado": "2026-12-11T18:45:25+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+4 imovel (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida: Abrainc retomará conversas com o governo para criar faixa 5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2VwWGFhajBiTlBlYVdkUXhsLXpfMllvbmNtejlBemkwV2VaQ0FmLTAwVjAzNkIyM1MwbnRBZllwbURnWWRNLWkwb3puMloyamdmYmFjWDBGdHl1VmhCcjJPZ05vQlc0Y0JhUVRmYU5udmxtUjdBcVRESEhiZER5RFJubUZzWjU0YURJemI2RDJuclRTSHZGeUh6Z3dpaloybEpQUUVBbjd5YV82MV9fQ3hKTkRzMWc3dVdVTmdUM3FZMGI0?oc=5",
+      "fonte": "Google Notícias: Abrainc",
+      "veiculo": "Estadão",
+      "tambem_em": [],
+      "publicado": "2026-12-11T15:03:44+00:00",
+      "pontos": 16.0,
+      "motivos": [
+        "+8 minha casa minha vida (título)",
+        "+7 abrainc (título)",
+        "+1 fonte Google Notícias: Abrainc"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "MXRF11, GARE11 e XPML11 superam a Selic de 13,75%? O que revelam os retornos dos fundos imobiliários",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZVDVxQ3BDTU5ZNy1NRV9jaHJ2LTRlS1VoSGZvY2VQOHJicmJBY25KY3FTVjh5dFo4THNJYTNOVjZyV2k0aS14UC1HdFE1QUxQOUR1T3FYSExLYUJnbmhkaFdqbXFRQU1rSGlLcGdsdlhITzlVSlF4b2MyeEczVEE?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Gazeta Mercantil",
+      "tambem_em": [],
+      "publicado": "2026-12-11T14:08:40+00:00",
+      "pontos": 16.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+5 selic (título)",
+        "+6 fundos imobiliarios (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Troca de ações entre Direcional e Pacaembu cria gigante do Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR21VSG5leTNpODVxVUZVMzBfaEp0Z3Y2eHZxVTkwVGNZU3ZRYmcxczlJdFRwSUoyM3Y1QXBrcnIta3NwSDZsUUx5VDh6NFZFQVBVV0g4MjdCZEFaTV9ZaHhpLWVYNDAzUkRpWURMMldlZ1RKbHJ6UENCZ1k5LWlxRFBfRWF6T1k4WmF0TDdBY1ZLUmNVVFpGMDVwRm9lNk9tWHFfaXBYODlQN3VpM2FNVC1CM0Q1alJoVW5yNA?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Estadão",
+      "tambem_em": [],
+      "publicado": "2026-12-12T00:09:34+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+8 minha casa minha vida (título)",
+        "+6 direcional (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Fundo imobiliário muda condições e vende imóveis só em dinheiro",
+      "link": "https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-aiec11-venda-imoveis-dinheiro",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-11T20:41:12+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+4 imoveis (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Funds Explorer"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O fundo imobiliário AIEC11, da Arch Edifícios Corporativos, revisou em novembro as condições de venda dos dois imóveis que compõem sua carteira, avaliados em R$ 367,4 milhões. As propostas, antes abertas a pagamento em cotas, passaram a exigir quitação integral em dinheiro, após aprovação em assembleia realizada em outubro. Sua carteira de 2027 pode estar […] The post Fundo imobiliário muda condiç"
+    },
+    {
+      "titulo": "Naviraí define como pedir isenção de ITBI no Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFhNVXozUnZyWVZ3R0RsMDhrSWtRYlp1M3FmTmcxUWhGc3Bya1pyQkFSWllURWNYdUZsby1qdmFzazAyVFIweEFkVTlLMmM1TXdtb2FiREZ2cWFRSURlbzJoemE1SkNfdnlIOHpqSURxdlVBUmdWeHM2YmJiZHVNSmwyb3hlcUx5ckR4Zg?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "A Crítica de Campo Grande",
+      "tambem_em": [],
+      "publicado": "2026-12-11T18:55:00+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+6 itbi (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Leandro Ibagy está entre os 100 mais influentes do mercado imobiliário e no Top 20 de locação",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdTFTN0ZieXJFRzRnNHlSX3lEblBhMGFtcFEySmJ2b1g0bG9UeE9OdTJhbjRjODJFOXZaVFRvR2RNZ3d5a1U1LXpFU3dVTWhOWWZXd3BmZ1NtQzZ2WFBHRWFIWS1yS1dVdFlNQmJGa3NGbHM1b1FPRUNkblhxWlVaS211d3BWM0RsdzFLWWlMZDE1Q250U2RGem8tYWZERzRnSHVad0JCdk5oUmotanVHRzUzSTduUnE3T3VIejZfVGVIUQ?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Deolhonailha",
+      "tambem_em": [],
+      "publicado": "2026-12-11T18:20:03+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+4 locacao (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "IFIX acumula quedas por duas semanas seguidas em dezembro",
+      "link": "https://www.fundsexplorer.com.br/noticias/ifix-perdas-fiis-dezembro-cartesia-ajfi11",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-11T22:11:18+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+3 fundos imobiliarios (resumo)",
+        "+2 fiis (resumo)",
+        "+5 ifix (título)",
+        "+1 fonte Funds Explorer"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O IFIX, índice que reúne os principais fundos imobiliários negociados na B3, fechou em queda de 0,23% nesta sexta-feira (11), aos 3.506,56 pontos. Foi a segunda semana seguida de perdas em dezembro, movimento que reflete o comportamento misto entre diferentes classes de FIIs no período. Sua carteira de 2027 pode estar pronta hoje à noite. […] The post IFIX acumula quedas por duas semanas seguidas "
+    },
+    {
+      "titulo": "Reforma Tributária: 2027 exige atenção dos corretores de imóveis",
+      "link": "https://publicidadeimobiliaria.com/reforma-tributaria-2027-exige-atencao-dos-corretores-de-imoveis/",
+      "fonte": "Publicidade Imobiliária",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-11T17:26:17+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+3 mercado imobiliario (resumo)",
+        "+2 imobiliari (resumo)",
+        "+4 imoveis (título)",
+        "+3 reforma tributaria (título)",
+        "+1 fonte Publicidade Imobiliária"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Portal Publicidade Imobiliária - O maior canal de conteúdo do Mercado Imobiliário, com notícias, dicas e conteúdo exclusivo para corretores de imóveis bem informados Novas regras de tributação, mudanças na emissão de documentos fiscais e impactos nas comissões colocam a organização financeira dos corretores no centro das atenções. Se você trabalha como corretor de imóveis, já pode incluir um novo "
+    },
+    {
+      "titulo": "Mercado imobiliário corporativo deve passar por cinco transformações em 2027, aponta RealtyCorp",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeC1QbEhRcXhJYVhzaWNaM2pRVEEzU3o3OEZIem9sci1iUWIweXFCYWN4WHJOZVFvWWFwaDVjNGpPY0ZPVG11QW1nUGJTZDNLaW83YTNtcXlCVU1RajNlTk40b01vNURNYWlJU2NBT2s1ODdRWGpXTzFsUTl1LURjb2Z1MnptbU9lWFV1QU84MGsyOEpMZ0hQeEROSV9QdUM5Qnh1TE1DM0cydFctMUVPV1RtUG1RWllnUERvbHI0YkZZRy1mT3BKMndDNFM?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Sou Mais Pop",
+      "tambem_em": [
+        "Nitro News Brasil"
+      ],
+      "publicado": "2026-12-11T16:48:23+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
