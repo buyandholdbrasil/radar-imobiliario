@@ -1,0 +1,97 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-13T04:56:09.045245-03:00",
+  "quantidade": 5,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Mercado imobiliário de luxo dispara em praia com maior valor geral de vendas do Brasil e imóveis valorizam 300%",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcWRxdnYtWFNrNjdwRnQwNWdCVFFUVTlzN0Jqc09wVVRGZHY2Zmp4T00xTVpvVUVReW96SWx1MVVGeHBMTDdocV9QNE83bWJFc1hDUTIwQWE3Q2VtLWVtZm9ONGFFdUhZck0zTVlqRDJJSlJCM2hOM1kzVk1iOTdTMnphQzgtYVczOHZzNkNXTmQ3eUJ2N0YzVjhUMHdYaTVoVGxkeUt4OEpQNmZjSGRvaEZzbHprVUhTV2VYS1E5a1FPa3dsWGlaSTlDcU5PVTVFaUUxSGl1U1FOdw?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "ND Mais",
+      "tambem_em": [],
+      "publicado": "2026-12-12T10:20:58+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+4 imoveis (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Fundo imobiliário URPR11 retoma venda de lotes após fim de obras",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXVwcTBIaFhNSzU4aTEyQVUwektxSXkwMTg5ZVowU05jTnBNODI2OWtCelVsdDdUUUIwblB2RnMtc29Hcnl1ZzVBcmxJUmJ1NFNHdWJUZ1FKRjVLNG5ybVhLVGM1Y3pYTUFQR0VMdHpnMUYxa2lRY0VZVkdkTW9La2pTZ2huVXBtUmtxRVU4RdIBlAFBVV95cUxQWHpkb21nRHViZExkdi0ySXFVUlVnTFc5OXk1eDVZUFF2emtZcWxJVHY4X1ktQkF3UVA4TDgzaWZOVTZpZFZTSk53c0p0a0tGZ2hHaWhua2ItQTBCWml4WkdJZl9ISGU4SUU4ZGU0cVZHaklUaDFHRjJwNFJPVzJJcTlyOVZNRmsteGR2dFJpcXF6eFVE?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Suno - Investimentos Inteligentes",
+      "tambem_em": [],
+      "publicado": "2026-12-12T18:34:08+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Mercado imobiliário da Região Alta vive reorganização urbana e aposta no turismo",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbEhQYTFYbGc2ZGRjb3dDWHJra0FCQ3VPLXlZT3pGSElMMzlLYzRpZzJGT2ZBczhkQzFjS2lPMlVjTk5pblRsaWpISVhaSmFDLXNRXzc4N2trOE0yc1JFWlNnWFlHeGMxenpNcjg2djAwVHhUYnJXU3R6OWFRVWtWT0EtRDRUNVZ0dl9ERG5mRG5QbVNqUXNBS0hiU2dIVDhtRDdUZFMxQXpEQ0pRZDVoNnFHODlMSnNCbkdXM0p2RXBVVE9SbGZB?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "Grupo A Hora",
+      "tambem_em": [],
+      "publicado": "2026-12-12T14:31:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Nova regra estabelece limites para atuação de porteiros e vigilantes em condomínios",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajlSczFybHJ4X0pXWEFWYWZ0VTkzQkZGMHdzNDNVSC10OUNkR3F6ZnRkeEFWSXVLaHFySEhYNEsxaWlnVmNrMEsxZHZDUmhkaHB1X1YtOXk4OWFWanZ0QkQxQVFwa1p3eW1kQ3NHQk9DanVBOFQ5TFkyN2dsWXFoQTN5TzFHY0s5QUpLa0hXZDc5UWg5dVdlVDNoTlB6dkstQ0JaM1NUeHc0dEJ3akN0UkFidk9ZSWNuQjZjckc4eHRUOWfSAcsBQVVfeXFMTTlUZ1pEZEY2b2c4U2RZbGJOclNDM2ozZDBhQ3l5dy10ZTBadmFKNE0tVmY0Y0lHOVRTRDIxNThJWFFOajd4Rk1VbnpBaGxIYW9aRS03bWx6djFnYzFLT2ZzMDNvMnBJaXRkYVprQU1tcTh2Nm5YdklUQ0dGNV9qbV85bm1tNkxFMjJNQTExNE1jZnZ3ZjJYcV9DdVFqVnliMUtzM1k5X0pXZ1hPWG5lUGJLX05PYWVyN3NJc2FLQ3JBSzlMV2EyUmZ6T3M?oc=5",
+      "fonte": "Google Notícias: Direcional Engenharia",
+      "veiculo": "A TARDE",
+      "tambem_em": [],
+      "publicado": "2026-12-12T11:45:00+00:00",
+      "pontos": 6.0,
+      "motivos": [
+        "+5 condominio (título)",
+        "+1 fonte Google Notícias: Direcional Engenharia"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Renan Paes quer frear novos reajustes do IPTU em Piracicaba",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDRfZVE2Z3dvYXU0RDY1QWxMbjNFdC1pN2w4aXdvSzVvZUVhY2lvT0dQVVR3NUZ2VDRmMnNvMG1GN2NNUVFpY2dYLWR6MGltMUtKWFZFdXV6QkMwc0E4cUd6bGdhcnJGc0d5QUJHTVNqd0dQeG1xQzZ6eVpPTUFJakpUYnNJUGxmcWZ0dnRMN21wcHpLSVVuNi01VWpzQlJYSThnWA?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "TODODIA",
+      "tambem_em": [],
+      "publicado": "2026-12-12T11:00:51+00:00",
+      "pontos": 6.0,
+      "motivos": [
+        "+5 iptu (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
