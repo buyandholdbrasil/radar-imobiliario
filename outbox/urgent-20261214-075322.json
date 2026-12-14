@@ -1,0 +1,64 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-14T07:53:22.186259-03:00",
+  "quantidade": 3,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Preço médio dos imóveis residenciais em Manaus sobem 0,33% em novembro e tem 5ª maior variação do ano entre as capitais, aponta FipeZap",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNEZvdjEtMU1GcmI5Y1VmWWNNemxXVWh3TjZyOGg3SWtSbXcxTVF1ZGJmbUp3VE1QQUJMbWo1X2V0eUpVbzVPeHZadnpYazR4X20wS0dBbk5uT1ZyekgyMncwTXR5VW1wcDk2X21qWFkyaTZLa2FZY1ZoVE5OVmZnQVJQemViOUhxTlJJdUczUzcwNkpneEdMUGNuSDNJcTRTUV9QQ1dXazVSRG94dWdldld2LXhIenE0RTUtUkhNVlBmQUJsMVpDM2FJNndwcGp4ZDdnMlNocFpPQ1Y0UktIREtWRFZVLWxtZ0xZUXpmMEVvb0habU1DVQ?oc=5",
+      "fonte": "Google Notícias: FipeZap",
+      "veiculo": "18 Horas | Rádio Mix Manaus",
+      "tambem_em": [],
+      "publicado": "2026-12-14T03:34:48+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Divulgação do FipeZap",
+        "+4 imoveis (título)",
+        "+8 fipezap (título)",
+        "+1 fonte Google Notícias: FipeZap"
+      ],
+      "urgente": true,
+      "regra_urgente": "Divulgação do FipeZap",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Comprador de apartamento na planta recebe boleto do condomínio meses antes de pegar as chaves e descobre que, pelo STJ, a conta ainda é da construtora",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQS3VocXZVRGE0VXJTaGtCNDdGSzBDNTNneHpWSEtBTFhGRG1EREd0Z3gzNnN2WnFlRkZNa0UtYkdzSGxUdkg1aXViWllpTHo3c1R4UjFGNWFSUU9mR0IwWDU5Vmp4MnRSeVhRSkRXbTJoaDJyZHVXMjAtRmxXZGNKbjZld2hGRnEzTF9zSkRySm9VN1U3bjlfdzVPNEtoSS1lTjdZOVJCblVMVGNVTV81b2wzWnEzbzBwMFVnc1FBTVloTkttcl9DNkZwUnIxdzROLUpGdVhEMUlRaFBZamE5bGV4dWxqdTl5WXVOVlVkd1B3WFZDNGRla3I3el9JUUNNcnBkMEJkX2NLbTlUeWQ0MzhSN3NEd1BWQm15bUVGUlNPb05FS1E?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "O Antagonista",
+      "tambem_em": [],
+      "publicado": "2026-12-14T04:13:00+00:00",
+      "pontos": 10.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 condominio (título)",
+        "+4 construtora (título)",
+        "+1 fonte Google Notícias: condomínio STJ"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Direcional negocia aquisição de 30% da Pacaembu em troca de participações",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdllhWS1zTEhXcmJCWmdhS0Jlc0RRdlNTN0ktd1VGdVp5Y3hCYlQ0bXZ0bl8yRnJGVmNwWHlvU2N6Ml8zVk8tdU55OHl5aHdSM0oxT3hiY0wwQjRiS243Y0tXQzRHNTQ0VnM3OUZLNUdKRjlHM2VZQWFQdGdWUmpGZWxiVVZSZ1pfOHE0?oc=5",
+      "fonte": "Google Notícias: Direcional Engenharia",
+      "veiculo": "Diário do Comércio",
+      "tambem_em": [],
+      "publicado": "2026-12-14T08:01:00+00:00",
+      "pontos": 7.0,
+      "motivos": [
+        "URGENTE: Grande notícia de incorporadora",
+        "+6 direcional (título)",
+        "+1 fonte Google Notícias: Direcional Engenharia"
+      ],
+      "urgente": true,
+      "regra_urgente": "Grande notícia de incorporadora",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
