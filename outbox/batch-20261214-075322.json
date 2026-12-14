@@ -1,0 +1,197 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-14T07:53:22.186259-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Comprar imóvel ou morar de aluguel? Os números que estão mudando o mercado imobiliário brasileiro",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ3YwOGhvN1ZHY3hsNEVlcHpnMnpLOHZ5alktZU1WaWpQN3BTc1c5NVR4Szh4eXNscGw4azROOHEwdkhHRWNjMzVqblZKWjVlUlRFUlVyVmtDRGtnUjBSUVFvY05BS0dWQm5OeVVrZVpUQUllMjN0d3BtWjVUNzYySUQ0NVE1UnVFVG1QY1BPSlctY3NCYzNkVUFtUGEwNDUxWjZtTTlSSkpzVGVVbENHQ0I5dlpuX3k0WGgydEJVQQ?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "O Petróleo",
+      "tambem_em": [],
+      "publicado": "2026-12-14T10:27:57+00:00",
+      "pontos": 25.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+4 imovel (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Tempo real: Ibovespa acompanha primeiro Focus após Copom manter Selic a 13,75%",
+      "link": "https://www.moneytimes.com.br/tempo-real-14-12-26-lils-davs/",
+      "fonte": "Money Times",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T09:00:00+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+6 copom (título)",
+        "+5 selic (título)",
+        "+1 fonte Money Times",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Resumo: O Ibovespa (IBOV) acompanha o primeiro Relatório Focus após a decisão do Comitê de Política Monetária (Copom) manter a Selic em 13,75% ao ano. Cenário fiscal continua no radar. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo real:"
+    },
+    {
+      "titulo": "IA pode ajudar a detectar câmeras escondidas em hotéis e imóveis de aluguel por análise de rede",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHBtQjdVRXU0YWtkSjUxMnp3VEJYWFRaQmJNUTVvYWVtYTI2eWNhRXMxZURZTVRIbGw1MDF0bW95VTBYWXVjZXZFa1lYcmNUa2VPeXpMV2NVN0Z0UzJTWXRQZFdQX2dsblplQUlTOHdfY1JHTWdPUjNkNDVwUWRMLXdST0VCSmFtUE11cGp4bEoyUzk1SmhwbnF5dHF6c3JqR0I0RUpZRm8yRlg4OWJfUWN4RzhoVlhHcDg1enZTSlJ5UWVy?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "sentidohorario.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-13T15:21:02+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Aluguel por temporada impulsiona investimentos imobiliários no Oeste",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGcxUGIyOG9KRk5zRUdxRmJfVTg4SmFoeXVfRE9wZXJjM01jdVNRS05fdlJTR0Q2M3FUV3dGSWlTZlJtSHZmQWN6elVwYl9aQzdqdUxRdDd3Sm85T0ZsRjhuNGtmM0JtLWtGQ1VSTk9GMk1tYXd0dnVjRHgxQjJlRzlQR3A2ZUlOMXlGSGNYX2o5NWM3dE1DZmZNU0FicUtZ?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Gazeta de Toledo",
+      "tambem_em": [],
+      "publicado": "2026-12-13T11:32:37+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "O aluguel encarece 5% interanual em novembro e atinge 14,80 euros por metro quadrado",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQUhfQ19NbU0xVDViRjZSaHNtNE9Tc1BPOFpRQnBTZ1NTUS1OaXRXTUR3Q0N2dnlSVzBVNzRkSTFmRlJycjFONjB3T2VhcVlHTm04VDJXLXhHQ1FncFBzZk1vaFRhNHlZRUdQaHM3ZlBoNHFXT0Z4NldvblFOMlYxMFMwdWZ1NnE5ZXkwcWN1Q3N2X1ZEdGFqVWhEQVB3cklNZng0V19vNm15SkFMbU5WTXF3RzVyWHR5NU13RkJn0gHDAUFVX3lxTE5ycHRSc0M4N0hzZ2lTYzB5TmZweWt4cXE4WlFFNG16OFlWWlg5MVNRc0I4VThNVU9PZUs5ei1Vei15SG01MGJMZmJRcEpKY25ZdzZBQ2RPVDBEMjF6SExVS1JsUnIzVS1tZDEtNUE0R0M2YVJZWG5HOGZ5TTFSTUNqUWhuWGVNdC1kWlJBSzFzWlZlazJiUkdhbS04SkFpY0NESEdzMGtBWElhZkkwUGNjdkRkM1lwM2pub1NycmFDeENUVQ?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Demócrata",
+      "tambem_em": [],
+      "publicado": "2026-12-14T09:10:34+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Agenda do dia: Boletim Focus é destaque",
+      "link": "https://valor.globo.com/financas/noticia/2026/12/14/agenda-do-dia-boletim-focus-e-destaque.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T10:48:39+00:00",
+      "pontos": 9.5,
+      "motivos": [
+        "+3 copom (resumo)",
+        "+2.5 selic (resumo)",
+        "+2 fonte Valor Econômico",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Os investidores devem acompanhar a divulgação do Boletim Focus, após o Comitê de Política Monetária (Copom) manter a Selic em 13,75% na semana passada. Veja os destaques desta segunda-feira: FGV divulga Monitor do PIB referente a outubro - O Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV/Ibre) divulga, às 10h15, o Monitor do PIB referente ao mês de outubro. O Monitor do PIB-FGV a"
+    },
+    {
+      "titulo": "Fronteira - Brasileiro suspeito de envolvimento com fábrica de emagrecedores falsificados no Paraguai foi identificado por contrato de aluguel",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRlp5bXdnUkQzZHVhS2FfeXU3cHR5eGFSVm13NERjVG82bm43LWVpcFJsZ1FNNUhjUTJTZWhwNkZqM2Z0UW9fRm5lSDVzZno1UnJQXzZxdTZFQ01ET0g0bGlnTUMxVGEwOUh1Wks3T05lNzU4WUt1a0FOTGJNR3pzLXl0TENQVjBQVGZfaV9sVlQtaGtSTTlEdWJ2c1VkcDBnU1pxNG1acVpjYlF1WlVnYU1CenJkcUJIdUZIcnFycUVLUXVKT0VGWHlJenhpVkxZZHRlb2FaVHp1cTF5TTJTbkFqMjQ3UGNNT09VWER1anFTNFYxTnp4bw?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Portal Guaíra",
+      "tambem_em": [],
+      "publicado": "2026-12-14T08:48:39+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Copom diante do desafio da estagflação",
+      "link": "https://valor.globo.com/brasil/coluna/copom-diante-do-desafio-da-estagflacao.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T08:00:00+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+1 juros (resumo)",
+        "+6 copom (título)",
+        "+2 fonte Valor Econômico"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "A economia está se desacelerando e deve crescer 0,71% ou menos em 2027. Quanto dessa perda de fôlego pode ser atribuída aos juros altos praticados pelo Banco Central, que restringem a demanda? E quanto decorre de choques de oferta que, ao mesmo tempo, prejudicam a atividade e pressionam a inflação? A combinação desses fatores pode levar a economia a um período de estagflação. Matéria exclusiva par"
+    },
+    {
+      "titulo": "Aluguel, energia e alimentação sobem mais que salário mínimo em Campo Grande",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdG1PQlpXZC1lcWxwV21rNUFwajJtUzVwRjVyX0pFYWFWZDNYMVBhcnpaQWVmQ3ZhOGw2VVVlZ1gtaGwwNTJ6aVpyZEhPLVdneHYtOFNBUURSMzRydFRTcEI0dlA0UWN5SnVORFBrNU1jbVNRSklkVEE3M2toRzhuUUN4RmxOSG9sTjkyXzZRTGlTYzFad1o4ZFJoTGF1X25ZZktlWmxYc0pQQnM3eU91UWhqNmtHOWVqa0ZpWkdOUXVhU3VLU01oT0RB?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Correio do Estado",
+      "tambem_em": [],
+      "publicado": "2026-12-13T21:15:00+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Aluguel Universitário de Niterói tem prazo até dia 18",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ25BcUh2em9uOFcxenZ1TkJ3QWxGOE0xeWxWMjhDbmo3bktaeXNtZjY2SVhTS0UwZlR1ZzVKRXBoVmE5N0pUaFUxOFZLSlU5ZHVNV1hUWW9HZnh1Q3Y2cDRJczhtVGpFUXdaR3RaMWZ0MjdDZDlPWnhLV2ZjSlpQclZIWGEzNUpwNWhzNjV3?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Jornal O Fluminense",
+      "tambem_em": [],
+      "publicado": "2026-12-13T21:14:06+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
