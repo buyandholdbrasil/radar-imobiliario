@@ -1,0 +1,196 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-15T05:04:51.371867-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Fundo imobiliário AFHF11 compra 10 imóveis do Banco BMG",
+      "link": "https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-afhf11-compra-imoveis-bmg",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T22:44:56+00:00",
+      "pontos": 18.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+4 imoveis (título)",
+        "+3 fundos imobiliarios (resumo)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Funds Explorer"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O fundo imobiliário AFHF11 (AF Invest Real Estate Multiestratégia) fechou, nesta segunda-feira (14), a compra de 10 conjuntos comerciais do Banco BMG, em São Paulo, por R$ 20 milhões. A operação marca a entrada do fundo no mercado de imóveis físicos, até então restrito a CRIs, cotas de outros fundos imobiliários e ações. Sua carteira […] The post Fundo imobiliário AFHF11 compra 10 imóveis do Banco"
+    },
+    {
+      "titulo": "Exclusivo: CMN pode votar nesta semana adiamento de novas regras de financiamento imobiliário, dizem fontes",
+      "link": "https://valor.globo.com/financas/noticia/2026/12/14/exclusivo-cmn-pode-votar-nesta-semana-adiamento-de-novas-regras-de-financiamento-imobiliario-dizem-fontes.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T21:47:00+00:00",
+      "pontos": 16.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+8 financiamento imobiliario (título)",
+        "+2 financiamento (título)",
+        "+2 fonte Valor Econômico"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O Conselho Monetário Nacional (CMN) pode votar na próxima quinta-feira o adiamento em um ano das novas regras de financiamento imobiliário, que estão previstas para entrar em vigor em 2027. O setor bancário tem negociado com o governo e o Banco Central (BC) a proposta. Segundo o Valor apurou, o Banco Central é favorável à medida. Matéria exclusiva para assinantes. Para ter acesso completo, acesse "
+    },
+    {
+      "titulo": "Como ficam os fundos imobiliários e os Fiagros com a nova tributação de isentos?",
+      "link": "https://www.infomoney.com.br/onde-investir/como-ficam-os-fundos-imobiliarios-e-os-fiagros-com-o-fim-dos-papeis-isentos/",
+      "fonte": "InfoMoney",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-15T08:00:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundos imobiliarios (título)",
+        "+1 fonte InfoMoney",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Impacto do imposto sobre papéis imobiliários e do agronegócio será gradual e dependerá da carteira de cada fundo; gestores já buscam alternativas para reduzir os efeitos da cobrança The post Como ficam os fundos imobiliários e os Fiagros com a nova tributação de isentos? appeared first on InfoMoney ."
+    },
+    {
+      "titulo": "Após R$ 1,3 bilhão em vendas, fundo imobiliário vai ao mercado em busca de até R$ 850 milhões; veja o porquê",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/apos-r-13-bilhao-em-vendas-fundo-imobiliario-vai-ao-mercado-em-busca-de-ate-r-850-milhoes-veja-o-porque-igdl/",
+      "fonte": "Seu Dinheiro",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T13:01:35+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+2 imoveis (resumo)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Seu Dinheiro"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Após vender imóveis alugados a grandes redes varejistas, Guardian Real Estate (GARE11) aprova oitava emissão de cotas The post Após R$ 1,3 bilhão em vendas, fundo imobiliário vai ao mercado em busca de até R$ 850 milhões; veja o porquê appeared first on Seu Dinheiro ."
+    },
+    {
+      "titulo": "Fundos imobiliários chegam a 2027 sob desconfiança dos gestores, mas com um segmento ‘de ouro’ no radar",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/fiis-chegam-a-2027-sob-desconfianca-dos-gestores-mas-com-um-segmento-de-ouro-no-radar-igdl/",
+      "fonte": "Seu Dinheiro",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T16:42:42+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+1 juros (resumo)",
+        "+6 fundos imobiliarios (título)",
+        "+1 fonte Seu Dinheiro"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Após ano de perdas na bolsa e juros elevados, executivos ficam mais cautelosos com o setor imobiliário, mas apontam oportunidades em meio aos descontos das cotas The post Fundos imobiliários chegam a 2027 sob desconfiança dos gestores, mas com um segmento ‘de ouro’ no radar appeared first on Seu Dinheiro ."
+    },
+    {
+      "titulo": "Fundo imobiliário BLMG11 compra conjuntos comerciais em Barueri",
+      "link": "https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-blmg11-compra-imoveis-barueri",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T22:24:33+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Funds Explorer"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O fundo imobiliário BLMG11 (BlueMacaw Logística) assinou nesta segunda-feira (14) um compromisso de compra e venda de dois conjuntos comerciais em Barueri, na Grande São Paulo, por R$ 9,12 milhões, conforme fato relevante divulgado pela administradora Vórtx e pela gestora BlueMacaw. Sua carteira de 2027 pode estar pronta hoje à noite. Assine agora e em […] The post Fundo imobiliário BLMG11 compra "
+    },
+    {
+      "titulo": "13 fundos imobiliários avisam cotistas sobre dividendos de dezembro",
+      "link": "https://www.fundsexplorer.com.br/noticias/fundos-imobiliarios-alerta-dividendos-dezembro",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T22:16:47+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundos imobiliarios (título)",
+        "+1 fonte Funds Explorer"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Cotistas de pelo menos 13 fundos imobiliários precisam ficar atentos aos comunicados sobre distribuição de rendimentos na reta final de 2026. Um levantamento feito nesta segunda-feira (14) apontou avisos sobre a ausência de pagamento ou de divulgação de proventos em veículos de segmentos como galpões logísticos, escritórios, desenvolvimento imobiliário e crédito. Sua carteira de 2027 […] The post "
+    },
+    {
+      "titulo": "IFIX encerra segunda-feira estável, perto de 3.507 pontos",
+      "link": "https://www.fundsexplorer.com.br/noticias/ifix-fecha-estavel-3507-pontos-fiis",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T21:46:01+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+3 fundos imobiliarios (resumo)",
+        "+5 ifix (título)",
+        "+1 fonte Funds Explorer"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O IFIX, índice que mede o desempenho dos fundos imobiliários negociados na B3, fechou o pregão desta segunda-feira (14) em leve alta de 0,02%, aos 3.507,25 pontos, após oscilar entre a mínima de 3.489,95 e a máxima de 3.513,63 pontos ao longo do dia. Sua carteira de 2027 pode estar pronta hoje à noite. Assine […] The post IFIX encerra segunda-feira estável, perto de 3.507 pontos appeared first on "
+    },
+    {
+      "titulo": "Fundo imobiliário RZAK11 confirma pagamento mensal de 1,57%",
+      "link": "https://www.fundsexplorer.com.br/noticias/rzak11-dividend-yield-mensal-157",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T20:46:19+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Funds Explorer"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O fundo imobiliário Riza Akin, negociado sob o ticker RZAK11, anunciou nesta segunda-feira (14) a distribuição de R$ 1,05 por cota aos seus mais de 40 mil cotistas, mantendo o valor pelo sétimo mês seguido. O pagamento ocorrerá em 21 de dezembro, com data-com encerrada no próprio dia do anúncio. Sua carteira de 2027 pode […] The post Fundo imobiliário RZAK11 confirma pagamento mensal de 1,57% appe"
+    },
+    {
+      "titulo": "Contratos de locação que nada dizem sobre a Reforma Tributária",
+      "link": "https://imobireport.com.br/imobi-report-opiniao/contratos-de-locacao-que-nada-dizem-sobre-a-reforma-tributaria/",
+      "fonte": "Imobi Report",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-14T17:14:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+4 locacao (título)",
+        "+3 reforma tributaria (título)",
+        "+2 fonte Imobi Report"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Em 2027, milhares de contratos de locação assinados sem uma linha sobre IBS e CBS vão exigir um número no boleto e na nota fiscal. Há caminhos juridicamente defensáveis para isso, mas o que protege a imobiliária é a forma como ela conduz a carteira. A discussão sobre os contratos de locação em curso tem […] The post Contratos de locação que nada dizem sobre a Reforma Tributária appeared first on I"
+    }
+  ]
+}
