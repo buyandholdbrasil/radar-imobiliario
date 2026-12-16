@@ -1,0 +1,73 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-16T00:39:15.844495-03:00",
+  "quantidade": 3,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Itaú anuncia entrada no Minha Casa, Minha Vida e amplia opções de financiamento imobiliário",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWJCaW4zbXdYWVg3WmZoMVMxcHZweHB4cEQ4S0RJQXhLMURMc28ycmpMbHJoNGNINFZWTUY0YlREeFo0OGNGQzNWdUpGTERHWFJlellLRmh6UlowQjRsYjYxZ0xQYXhmS29KZVBJZC01cXJFWlZ2U21qUlhsakdHZURqendJYkFiRFZVUmxMRmNoaFFPOUxGVTNxamMzemt5ZE9WcnFvb3RoSGFVR0NtOHBWbWJJZw?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "GO In Foco",
+      "tambem_em": [],
+      "publicado": "2026-12-15T18:17:00+00:00",
+      "pontos": 23.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imobiliari (título)",
+        "+8 financiamento imobiliario (título)",
+        "+2 financiamento (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Riva, da Direcional, compra imóvel do Patria no Brás para três novos empreendimentos imobiliários",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/riva-da-direcional-compra-imovel-do-patria-no-bras-para-tres-projetos-imobiliarios.shtml",
+      "fonte": "Folha Mercado",
+      "veiculo": null,
+      "tambem_em": [
+        "Folha de S.Paulo"
+      ],
+      "publicado": "2026-12-15T19:24:00+00:00",
+      "pontos": 19.5,
+      "motivos": [
+        "URGENTE: Grande notícia de incorporadora",
+        "+4 imobiliari (título)",
+        "+4 imovel (título)",
+        "+2.5 incorporador (resumo)",
+        "+6 direcional (título)",
+        "+1 fonte Folha Mercado",
+        "+2 em 2 fontes"
+      ],
+      "urgente": true,
+      "regra_urgente": "Grande notícia de incorporadora",
+      "dado_oficial": false,
+      "resumo": "A Riva Incorporadora, marca voltada à média renda do Grupo Direcional , acaba de obter aprovação da Superintendência-Geral do Cade (Conselho Administrativo de Defesa Econômica) para a aquisição de um imóvel do fundo HGRE, do Patria Investimentos , no Brás, bairro da zona leste de São Paulo. Leia mais (12/15/2026 - 16h24)"
+    },
+    {
+      "titulo": "Aluguel continua subindo acima da inflação e acumula alta de 8,64%, mostra FipeZap",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPelhHbG1ETVowMTBQeS0xQ3ViWVhfeGJHczdCcHAtRy1oM2NSY1Y2X2pxY3pVUk1IaVh2cy0xRVJPU0FNam1KTzJEUFJkRERMUVFyTVFRWGtmQlRETlMwLUs0YzV6Y2VITDNURXk5UGhGVm01dV9yZTZ3U3hVd1lORy1R?oc=5",
+      "fonte": "Google Notícias: FipeZap",
+      "veiculo": "Revista Oeste",
+      "tambem_em": [],
+      "publicado": "2026-12-15T04:54:00+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "URGENTE: Divulgação do FipeZap",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+8 fipezap (título)",
+        "+1 fonte Google Notícias: FipeZap"
+      ],
+      "urgente": true,
+      "regra_urgente": "Divulgação do FipeZap",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
