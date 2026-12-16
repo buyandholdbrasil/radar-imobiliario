@@ -1,55 +1,55 @@
-# Último lote: 16/12/2026 11:52 (horário de Brasília)
+# Último lote: 16/12/2026 19:25 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261216-115236.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261216-192504.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **A nova corrida do aluguel: por que donos de imóveis estão desistindo de vender e gigantes estão de olho nesse mercado?**
-   - Fonte: Seu Dinheiro · publicado 15/12 17:00 · **15.5 pontos**
-   - Link: https://www.seudinheiro.com/2026/financas-pessoais/a-nova-corrida-do-aluguel-por-que-donos-de-imoveis-estao-desistindo-de-vender-e-gigantes-estao-de-olho-nesse-mercado/
-   - Por quê: +4 imoveis (título); +5 aluguel (título); +3 alugue (título); +2.5 inquilino (resumo); +1 fonte Seu Dinheiro
+1. **Fundo imobiliário XPLG11 tem seis inquilinos inadimplentes e alerta para risco nos dividendos; IFIX recua**
+   - Fonte: Money Times · publicado 16/12 08:11 · **21 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU3pWOG5VaDVKVmt4UUQ0VU9vUDFYRXltek12NHZFdktHZV9hTE1UMTA5Sm5scVpQUUtRSTJ0bHZMMFYxTGJZOTVfTm9RU0o2QUtEZElMRF9hT19LQU5hQ3p1R05IcEozRVRkLTliS1RvSy1lZ29nZmNoMXdVRHZTc3p4elpmOXBPeU52S2FYX1JDb0xlUzlPWEV3MDJKX0pYdURBTkxTOGY0UGNGQzB0VklDY0NfQkY4UzZ2d3FPMXNBRjRseXp6Q2xrT3BsM0tITEtRb3NmNA?oc=5
+   - Por quê: +4 imobiliari (título); +5 inquilino (título); +6 fundo imobiliario (título); +5 ifix (título); +1 fonte Google Notícias: fundos imobiliários
 
-2. **De Jurerê à Praia do Rosa: quanto faturam os imóveis compactos voltados ao aluguel por temporada**
-   - Fonte: Economia SC · publicado 16/12 10:38 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOb3NCYVFIWEhXMndpaU9QVDZzR1RsUnZocGduWHpoOE41OERBelJfN0swSF92M0tqS1B1S0hPUHl6dkRUaEJQMmhHQ1RfUXNGeVVzWUpUMzRma1pkY0RVeXdfVEhBLVM3NGxtWnFpSmN6YjVZaTZ5cTA4ZG5Pd0IycGZHR2dyMWFaUmFNaGplLUpBaFNYMjAzOTJKb1MwWTRJalZ5WHlXTmQ5NDAxYUY4bzdsVlFCbEt3MFdJQkgtUDRKUnBjYzRodnpB?oc=5
-   - Por quê: +4 imoveis (título); +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel; +2 recente
+2. **Especialista escolhe 7 fundos imobiliários (FIIs) para 2027 com descontos de até 31% na bolsa**
+   - Fonte: Seu Dinheiro · publicado 16/12 14:38 · **16.5 pontos**
+   - Link: https://www.seudinheiro.com/2026/bolsa-dolar/tijolo-ou-papel-os-7-fundos-imobiliarios-fiis-que-o-bb-bi-recomenda-para-2027-igdl/
+   - Por quê: +4 imobiliari (título); +1.5 ipca (resumo); +6 fundos imobiliarios (título); +4 fiis (título); +1 fonte Seu Dinheiro
 
-3. **Fundos imobiliários hoje 15-12-2026. Veja as informações dos Fiis**
-   - Fonte: Portal UAI · publicado 15/12 11:19 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDdXNXVrb3oyQm1rZ3ZyMkI1Q2xXUUdUdXJKY3hGcXhBVEk4WEx1NE1hcEVnaVh4bEVNWU41MnZiTWllWlJGVWx3M3dlT3I1NE43UGx6ODZ1S2txVF84YkVvMWdhbTFRemUxT0ZvTjhlSlZ6Z0QtME5oWEh4QU9SZkk4d18?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +4 fiis (título); +1 fonte Google Notícias: mercado imobiliário
+3. **Com escala 5x2, será necessário readequar limites do MCMV, diz Abrainc**
+   - Fonte: CNN Brasil · publicado 16/12 15:46 · **16 pontos**
+   - Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWU2MWp3RnE2andUUHVlWFhSWnl6V3htNndOc0Z1SDR1dzFHODQ5NVJDOWd5cjZlNjBTU1l5bXl0cmZRNUxZZlJWaU42eTI4VnpZcEpUb1NFb3JiNlJKbk56QUlaSEFMS3M1NHVtV2hlNkpPN3hlb3dadzY4c29rNlk4OWt6QXN0cHF6TVFxVXg1NGJ3bW1uOXlCSi1aNDZlUVZQRkVna2VOR3ZsRFBILXZLcDJiTzgxdlVEZGlodWdMQXZLS0E?oc=5
+   - Por quê: +8 mcmv (título); +7 abrainc (título); +1 fonte Google Notícias: Abrainc
 
-4. **Aluguel pode pesar mais no orçamento em 2027 com a retomada da inflação do IGP-M**
-   - Fonte: Diário do Pará · publicado 15/12 19:10 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc1l5d09xTnQ5bjc5QzZmSUFEZUtqWld1QmZPajg3YmJhMlM1UlZqVTlvdkQtU0wyN0Q0dXZabXF3eldnbF91QnJLS3UxTTd1d3pmLU94RzF5dm50NkhDM0djMUZwQ1lyT1NDTnZLc3JhUWNoblFxX2tTeXFPR2phamZTdXBOaW13VzBQQlFJSVllZ2toeDdTcUNMY0YxeWZTY0RrU2NUYmJ1UF9qQU9zaGljRGN3VjRvdWF6NnpzRF9vVXJ1YmtJUkNfS0dTaTFxTDVEeDlJMms?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +5 igp m (título); +1 fonte Google Notícias: aluguel
+4. **Construtora oferece vagas de emprego em áreas da construção civil em mutirão em Salvador**
+   - Fonte: G1 (também em: avozdocampo, A TARDE, Bahia Econômica) · publicado 16/12 06:00 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2dZak9Na3c0ZEJ4a1pIa3ZUTmlYOEtIZjJ6cDdyRnhaMGZXTGhwUjRsVkdLdVlaR0d5OU9ZM0JCUDg2UDgwbjJGa01nRTFqbVNySF9GZ0FmTnJEY29nWkd4OEV5UEUzWEFoaHVtcmlhNURKOEdVMWYyQy1JSEdFQU1VbDNPV09GVVpzX215cmk0dXFkQnpyWDVscnVqM2dyM2w1OU96aWpxU00tcldRYUlMNndBNF9G0gHHAUFVX3lxTE84R0hreXBaZEFScC1DUFVJb2ZqQVRNODZ2V3N0YU10alY4YWNNamRJVUgzeDBsdTJmRWlNd2pzTU1YR1UtdS1lcERhSkluTzBpVmpUTy05VjNxc1YxWTk5cDRuX0xKY2lTZTZjeGhMOFZSQXZfd3BsWlRLdVZMM3oyV3VSNE1VSU1RU0hNelUwdjZjN05ZVTl1VzFyZkpHaEVYaVFMT3FCR0ZCWmtnV09NYXQ2R1o5QTNyRGgwVUZGTWttaDNyNXc?oc=5
+   - Por quê: +4 construtora (título); +4 construcao civil (título); +1 fonte Google Notícias: Tenda construtora; +6 em 4 fontes
 
-5. **Com foco no "Minha Casa, Minha Vida", Grupo MDNE lança em AL durante almoço com a imprensa incorporadora Ún1ca**
-   - Fonte: Cadaminuto · publicado 15/12 16:00 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVDNzVHZ3UzVLTDVHejRPUmY0OElvYmVYNXNkRGNmRENMRG1YNmU3M1dJSkd3R0x5T3Jya0NBVnE5NEtsNDhqZ25TZVpUbnZsZDRNNm9zN194cFVtRUEwV20yMmRtV3pZMFZENUFwUHdNcE1NLVotSWh6UHRNRlEyaWNPa2l4V3BIT05jOTMycXQ0bXJpQld5YXdicExHYkVEWF9fRG9MV0RYVTZ2dlM5RVA1QmxDTmhUVzJYN0ctell4TGFBZFRoRnAxN0lKbXpCOHF4ZFdHeGhZcUJJdDlPam9EaVhjSzJJMC1Z?oc=5
-   - Por quê: +5 incorporador (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: mercado imobiliário
+5. **Dividendos de FIIs: veja 4 sinais que mostram se o valor se mantém**
+   - Fonte: Funds Explorer · publicado 16/12 15:20 · **14.5 pontos**
+   - Link: https://www.fundsexplorer.com.br/noticias/dividendos-estaveis-fiis-quatro-indicadores
+   - Por quê: +2 imobiliari (resumo); +2.5 selic (resumo); +3 fundos imobiliarios (resumo); +2 fii (resumo); +4 fiis (título); +1 fonte Funds Explorer
 
-6. **Beneficiários do Minha Casa, Minha Vida podem solicitar isenção do IPTU**
-   - Fonte: Capital News · publicado 15/12 14:35 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQWNjLXdxVzA5MDIxTVAwTm5GNVYya2pJV2NlVWJqY1NTcTdNbFV4MWx5eG9LYWZuUmVaRGFrT0p5dzdNaXhpb182Wmw3VWF0TERXNUxZeExFYTYzMWI5NDdXWnJRVDNHbTdzRmF4dWEzUUo0WDdMRVR3QUZGS2t2ZVVHWXBUMFZpdnF3NWVFQlJTSUF4X25mRHVweURRMXZianE1Q1JIb250QUZGNVpXcTh1YWp4WVpJUnhxQ0ZTVGdCdjVaQnROQ2RnME85WjM0?oc=5
-   - Por quê: +5 iptu (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: financiamento imobiliário
+6. **Fundo imobiliário vende ativo em Fortaleza por R$ 32 mi**
+   - Fonte: Fiis · publicado 16/12 19:07 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE9uVmdzM1VYUV9ZWHNPZm5JRWtDUlpIdDF2WlFibll0VDlQYXZhY3IwYXd4S29Ta1R3M0dBcU8xWDZOQWFiXzNzWXFjSENtRnVGNEpDVXh5RmVzVWtOQVNTczJlaGQ5b3g4QkU4aFY1SllDZm5R?oc=5
+   - Por quê: +4 imobiliari (título); +6 fundo imobiliario (título); +1 fonte Google Notícias: fundos imobiliários; +2 recente
 
-7. **Mora em casa do Minha Casa, Minha Vida? Saiba quem pode ficar isento de pagar IPTU**
-   - Fonte: Primeira Página · publicado 15/12 11:20 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVoxN1hDM2VlXzYxYzlCTGpHTjNnUDRMV0R1Q3QyWm9jd09EMndwSFB6YW54My11UDE1UTlXWExRU2x1b0xoVkFZc3NHVldNMWpWOVI4cUh5eDB5ZkNjWWFEZkNrR2VvalpMQmN5a3oybzdnMms1SlJsYUtORjdqOTdFTE12TTZjUjA2dlFGelczYk9rbkZPODVFUTRmUGRHYnM5d1J0a1JoZw?oc=5
-   - Por quê: +5 iptu (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+7. **Fundos imobiliários: inadimplência pesa sobre XPLG11, que vê cotas caírem mais de 5%; como ficam os dividendos?**
+   - Fonte: Seu Dinheiro · publicado 16/12 14:55 · **13 pontos**
+   - Link: https://www.seudinheiro.com/2026/bolsa-dolar/inadimplencia-pesa-sobre-o-xplg11-que-ve-cotas-cairem-mais-de-5-como-ficam-os-dividendos-igdl/
+   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +2 fii (resumo); +1 fonte Seu Dinheiro
 
-8. **Minha Casa, Minha Vida: mais 2.112 moradias aptas para contratação — Ministério das Cidades**
-   - Fonte: www.gov.br (também em: AtualMT) · publicado 15/12 10:37 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE1LS1hvRDYtd21yLW9fbEYzRFFtSlNERGVFbnhORmJIemhDenkwejBRd0dwUWJnNE8wdzh2QTVpTnF5WmJRazFUdUhzWXFpRklsT0RPS1VxUWtjTzdrSE5Edm00X3FVZGlweU5kNWRvaWdXSV9VSG9MUzRQcUs?oc=5
-   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 em 2 fontes
+8. **Reforma tributária vai pesar no condomínio e mudar decisão de compra de imóveis, alerta construtor**
+   - Fonte: PBNews · publicado 16/12 14:05 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxPOURCNWkzNkJRMlk1Q295VjI3WGdjcFJXYllaYzhiZU5VVURRWEtpMkJzWlZ2ZWowVlp0aFdWcWhvSmNfMC11Y0pEbkFTdnRWM3RzNG40S3E3WTljRXJTUUFoOGZlVW50NkNfMHYyS2t6M3BiYTdUdTVKUUlMdlFmd1dLSlFlR1RsYU44bnEyYUpGaU5aaERmVklaamlNTXpOZnBjazNWalh5X0ZMWFJCNWZwczdIU3NHUGtJVE9lZlh6V0duTlFZUnVLSTJjQQ?oc=5
+   - Por quê: +4 imoveis (título); +5 condominio (título); +3 reforma tributaria (título); +1 fonte Google Notícias: reforma tributária imóveis
 
-9. **Alagoas terá nova incorporadora voltada ao Minha Casa, Minha Vida**
-   - Fonte: Jornal Extra Alagoas · publicado 15/12 10:31 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR3pScGRna3pNYm1OM3Z4RWROSlBVSko3eEVDeEJxSVdkMTNla2lUQXl2aVRVTnV4M1JjQWlYYzJ5RjVKbEtmOEY3ZF80dkgzM1NhMjJvVEpXWWR3emlCWEUwcDdEN0w0U2E5VFB6aHZwVndXWkFvazVIQWloVVJMckQ4R2ozSElZU0RwaXJhNUM3UVRGVWxidzd0M2E4NTFHZDdQMzQwekc5RzZId2ZlWW5rWThDRXYxa0o4S0RGWklrZw?oc=5
-   - Por quê: +5 incorporador (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: mercado imobiliário
+9. **Substitutivo ao PL da tokenização imobiliária acolhe propostas defendidas pela FNDI/CBIC**
+   - Fonte: CBIC (também em: CBIC - Câmara Brasileira da Indústria da Construção) · publicado 16/12 11:58 · **13 pontos**
+   - Link: https://cbic.org.br/substitutivo-ao-pl-da-tokenizacao-imobiliaria-acolhe-propostas-defendidas-pela-fndi-cbic/
+   - Por quê: +4 imobiliari (título); +5 cbic (título); +2 fonte CBIC; +2 em 2 fontes
 
-10. **Fundo imobiliário troca dívida por participação em shopping no Mato Grosso; veja ganho de capital**
-   - Fonte: Money Times · publicado 15/12 08:31 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxONmZLcTFWSG50UjRiNlNpeGx1eE0zR2VsYlUtTjdWcnVRWV9MY1AwdF9PT3RZOWpmakV0VHZNLXJWNWZac1NZTkVjSVF0WG5pZEFKZkJvdF9aX2FMb05RQk1sb1l3cGlrc3hMS29GV3A3STh0VGZQLWoyQ05mNHN2bzNuc19iVExxYkRaeEY1V0ZMUU1PMGQ2dVhDY0xBNmN1bW9zRzYyUC1NVUdHZEhwVU1PV0Zwc3NGeXY1dW5KaFZaSjMweHFGQUoyaGM?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundo imobiliario (título); +3 ganho de capital (título); +1 fonte Google Notícias: mercado imobiliário
+10. **CMN pode adiar 12 meses novo modelo de crédito imobiliário**
+   - Fonte: SpaceMoney · publicado 16/12 11:32 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxNVGRXUUhKOS1WRjRNakE2ekl0Sk1QdkhQMlhwQTktMWlDcGdyXzFvWnQtSXVyZmZXQ2xpbU0zb0U1UmNRdDZQQlBJOVg2SjRGTmo3QzhkV0FTcVlqc01PVHM5TjlSUUxnVXNWc2hfb0JvNjJNS3hwU0tNbjYzdXV5UElCM0tDN1pYM1ZWVVREeXozdDREZm9oa29PZzBnQQ?oc=5
+   - Por quê: +4 imobiliari (título); +8 credito imobiliario (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE

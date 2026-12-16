@@ -1,6 +1,6 @@
-# Último urgente: 16/12/2026 11:52:36 (horário de Brasília)
+# Último urgente: 16/12/2026 19:25:04 (horário de Brasília)
 
-Arquivo completo: `urgent-20261216-115236.json`.
+Arquivo completo: `urgent-20261216-192504.json`.
 
-- **Irmão que mora sozinho na casa herdada dos pais pode ter de pagar aluguel aos outros herdeiros, e o STJ já decidiu que a cobrança vale a partir da notificação** (Super Rádio Tupi)
-  - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxQNnlycFowOC1mWWIwaEk1WUVqS0tmai1VajJoT3lBd2ZqUzYycENWUHh0WE5wbnAzdmlVU3pUVmR4NmNsRWRsLWhyU3NobWctRzRwZUMwa3NoMm1McmY0ZWIwb05Ia3BUNEphWXh6dHNKU1gwcDRDRkRWdjJXaWFCaA?oc=5
+- **Tenda prevê vendas líquidas entre R$5,95 bi e R$6,45 bi em 2027** (BOL)
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQNTkxQi1Gd1E5U0tZdy1xd1FRQXkxTFVKSDdBcHVFWDA2cmQtcUFINExKWDcxZnlQbHBacHhjX0NHdEJwOEFFejlMZ25vc0xqVXl6M3loUHRtSWQ4aG9iclZ2eXpZSEh5ZFpRMTZSNDM4Y2ZsRzVzQlR4NTA3VnFlRlo3aDBBQ1BXMmJiSU02cFNOLXhYM2JMTFlQWE9PWWxLbzM0RV81SU5qT1k0VkVr0gG0AUFVX3lxTE1QTjhmUVZpWTkxTThYby1LOEEwYWNidlNzb2p6RHVWSzgzV3BZcU8yMHZtMWwzSHpER0xBcDFObmRuS0hFYnFxelR5TV9zUWpTQTd1aHNzUTJYay0zNW9oMEpQVWtzLWJ6UFpLeDFZSnItME9Pa2xBeVJzeXBEeWlPY2l0SlQ2S1ROc0FSeDZYbFZRem5HeGFZcW44UGVJV3VhcDExTmhQTTM1STkxMy1iX2hWZQ?oc=5
