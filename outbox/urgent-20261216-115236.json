@@ -1,0 +1,27 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-16T11:52:36.594072-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Irmão que mora sozinho na casa herdada dos pais pode ter de pagar aluguel aos outros herdeiros, e o STJ já decidiu que a cobrança vale a partir da notificação",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNnlycFowOC1mWWIwaEk1WUVqS0tmai1VajJoT3lBd2ZqUzYycENWUHh0WE5wbnAzdmlVU3pUVmR4NmNsRWRsLWhyU3NobWctRzRwZUMwa3NoMm1McmY0ZWIwb05Ia3BUNEphWXh6dHNKU1gwcDRDRkRWdjJXaWFCaA?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Super Rádio Tupi",
+      "tambem_em": [],
+      "publicado": "2026-12-16T09:48:50+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
