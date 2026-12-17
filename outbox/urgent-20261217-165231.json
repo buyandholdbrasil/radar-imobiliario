@@ -1,0 +1,47 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-17T16:52:31.795595-03:00",
+  "quantidade": 2,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Minha Casa, Minha Vida reduz juros para a classe média e amplia teto de imóveis",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT01Yb0NIMHVpNndSN01VbzRONm13VVllbUZjd3I1MjBOS2V6cnMtQ1ZKMEg1bmRPUWUtYmRnYTZqSDRZVUFFMG5QYmJoS214TUlDeXV6ZXJfeFBfM0Z3MlhoLVZsTk1FNDlVdVV5c01iX1JIdWRGVlpnQ09ycjc3dGVwdWZoSmRBeG5yOFpvSzQtemNvOWpGUFZiSHhidjVxbWJIRGwyMU1PQVhDQzN1Ny02NzI?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "Brasil 247",
+      "tambem_em": [],
+      "publicado": "2026-12-17T19:27:23+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Tenda (TEND3) sobe quase 12% na B3 após projetar lucro de até R$ 670 milhões em 2027",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TNE91U1AyWHM3YzlucHlJUWYyMVpDRlhzaWdSaUhTU1lmbE1xaEZTSXdValdkLXFuTjRkU2YySFJHc0Vzd05MN2ZsMkl2WEhvSWNZRHMxMlhPVzBweVAtTC0waGdZVW9vMWJvc1R2TEhWeFA3MzlN?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "Gazeta Mercantil",
+      "tambem_em": [],
+      "publicado": "2026-12-17T06:34:29+00:00",
+      "pontos": 4.0,
+      "motivos": [
+        "URGENTE: Grande notícia de incorporadora",
+        "+3 tenda (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": true,
+      "regra_urgente": "Grande notícia de incorporadora",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
