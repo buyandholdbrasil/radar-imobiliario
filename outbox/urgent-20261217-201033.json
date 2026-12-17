@@ -1,0 +1,54 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-17T20:10:33.568628-03:00",
+  "quantidade": 2,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e reajusta valor máximo de imóveis",
+      "link": "https://www.moneytimes.com.br/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-reajusta-valor-maximo-de-imoveis/",
+      "fonte": "Money Times",
+      "veiculo": null,
+      "tambem_em": [
+        "g1 Economia"
+      ],
+      "publicado": "2026-12-17T21:22:41+00:00",
+      "pontos": 27.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+4 mcmv (resumo)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Money Times",
+        "+2 em 2 fontes",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": "O Conselho Curador do FGTS aprovou nesta quinta-feira (17) mudanças no Minha Casa, Minha Vida (MCMV), incluindo a redução das taxas de juros praticadas no programa para famílias da Faixa 3 e da modalidade Classe Média. O limite máximo de valor dos imóveis financiados também foi elevado nas faixas iniciais atendidas, com reajustes que variam […]"
+    },
+    {
+      "titulo": "Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe",
+      "link": "https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/",
+      "fonte": "Money Times",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-17T23:06:17+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "URGENTE: Grande notícia de incorporadora",
+        "+2 construtora (resumo)",
+        "+6 direcional (título)",
+        "+1 fonte Money Times",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Grande notícia de incorporadora",
+      "dado_oficial": false,
+      "resumo": "A Direcional (DIRR3) vai distribuir R$ 259,4 milhões em dividendos intermediários, conforme aprovado pelo Conselho de Administração da companhia. O montante corresponde a R$ 0,50 por ação, considerando as 518,9 milhões de ações em circulação, excluídos os papéis mantidos em tesouraria. Para ter direito aos proventos, os investidores deverão manter as ações da construtora em […]"
+    }
+  ]
+}
