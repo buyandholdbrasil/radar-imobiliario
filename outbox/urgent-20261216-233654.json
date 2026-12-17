@@ -1,0 +1,27 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-16T23:36:54.823132-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Senado aprova prioridade no Minha Casa, Minha Vida a famílias com crianças e adolescentes com câncer",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWNrenAzNFlnQWk2Sk54VHNibHRyMjhSNEd3V3lhczBOQWhNNDlELUdqbzFfVVdRNWFqVm9TOExhdll1VlNfTGU5cnZiZWtSaDI1STFOQ21EbFhQeWZQQ1NUSHJ0Rnp3MnN1ZTJNcFNac3AzQndIbVVoNGNLSWMyVnlCUVluZzRnRTBWZnotSjJjS0xaLTNKZFpHWndaX0xKdHdpd09XV0JqMmZkQjNxcVVGMGtEcnBPYkFHNWg3TUxTUDkw?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "PT no Senado",
+      "tambem_em": [],
+      "publicado": "2026-12-17T02:12:50+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
