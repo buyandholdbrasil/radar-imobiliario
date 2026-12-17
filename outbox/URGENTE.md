@@ -1,6 +1,6 @@
-# Último urgente: 16/12/2026 19:25:04 (horário de Brasília)
+# Último urgente: 16/12/2026 23:36:54 (horário de Brasília)
 
-Arquivo completo: `urgent-20261216-192504.json`.
+Arquivo completo: `urgent-20261216-233654.json`.
 
-- **Tenda prevê vendas líquidas entre R$5,95 bi e R$6,45 bi em 2027** (BOL)
-  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQNTkxQi1Gd1E5U0tZdy1xd1FRQXkxTFVKSDdBcHVFWDA2cmQtcUFINExKWDcxZnlQbHBacHhjX0NHdEJwOEFFejlMZ25vc0xqVXl6M3loUHRtSWQ4aG9iclZ2eXpZSEh5ZFpRMTZSNDM4Y2ZsRzVzQlR4NTA3VnFlRlo3aDBBQ1BXMmJiSU02cFNOLXhYM2JMTFlQWE9PWWxLbzM0RV81SU5qT1k0VkVr0gG0AUFVX3lxTE1QTjhmUVZpWTkxTThYby1LOEEwYWNidlNzb2p6RHVWSzgzV3BZcU8yMHZtMWwzSHpER0xBcDFObmRuS0hFYnFxelR5TV9zUWpTQTd1aHNzUTJYay0zNW9oMEpQVWtzLWJ6UFpLeDFZSnItME9Pa2xBeVJzeXBEeWlPY2l0SlQ2S1ROc0FSeDZYbFZRem5HeGFZcW44UGVJV3VhcDExTmhQTTM1STkxMy1iX2hWZQ?oc=5
+- **Senado aprova prioridade no Minha Casa, Minha Vida a famílias com crianças e adolescentes com câncer** (PT no Senado)
+  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWNrenAzNFlnQWk2Sk54VHNibHRyMjhSNEd3V3lhczBOQWhNNDlELUdqbzFfVVdRNWFqVm9TOExhdll1VlNfTGU5cnZiZWtSaDI1STFOQ21EbFhQeWZQQ1NUSHJ0Rnp3MnN1ZTJNcFNac3AzQndIbVVoNGNLSWMyVnlCUVluZzRnRTBWZnotSjJjS0xaLTNKZFpHWndaX0xKdHdpd09XV0JqMmZkQjNxcVVGMGtEcnBPYkFHNWg3TUxTUDkw?oc=5

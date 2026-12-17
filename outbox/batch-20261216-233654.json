@@ -1,0 +1,208 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-16T23:36:54.823132-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Fundo imobiliário SPGM FII aprova 2ª emissão de R$ 28,6 milhões",
+      "link": "https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-spgm-fii-emissao-cotas-bangu",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-16T21:15:10+00:00",
+      "pontos": 19.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+2 imovel (resumo)",
+        "+2 locacao (resumo)",
+        "+6 fundo imobiliario (título)",
+        "+4 fii (título)",
+        "+1 fonte Funds Explorer"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O fundo imobiliário SPGM11 (SPGM FII) aprovou, em assembleia realizada na terça-feira (15), sua segunda emissão de cotas, no valor de R$ 28,64 milhões, destinada à aquisição e ao desenvolvimento de um imóvel logístico em Bangu, no Rio de Janeiro, que já conta com contrato de locação assinado com a SHPX Logística Ltda. Sua carteira […] The post Fundo imobiliário SPGM FII aprova 2ª emissão de R$ 28,"
+    },
+    {
+      "titulo": "JHSF conclui venda de ativos a fundo imobiliário por R$ 5,235 bilhões",
+      "link": "https://valor.globo.com/empresas/noticia/2026/12/16/jhsf-conclui-venda-de-ativos-a-fundo-imobilirio-por-r-5235-bilhes.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-16T23:42:38+00:00",
+      "pontos": 18.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+4 jhsf (título)",
+        "+6 fundo imobiliario (título)",
+        "+2 fii (resumo)",
+        "+2 fonte Valor Econômico"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "A JHSF concluiu a venda de estoques, lotes e produtos imobiliários no valor total de R$ 5,235 bilhões para o fundo JHSF Capital Desenvolvimento Imobiliário FII. Nesta quarta-feira (16), a JHSF recebeu R$ 1,74 bilhão, referente à segunda parcela da operação. A primeira, de R$ 3,491 bilhões, foi recebida em 15 de dezembro de 2025. Os recursos serão destinados à conclusão do desenvolvimento dos empre"
+    },
+    {
+      "titulo": "O que acontecerá com o seu aluguel se Feijóo revogar a Lei da Habitação: as mudanças para inquilinos e proprietários",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUjB2cmxHNHBVZWdoQ2lQWXlyWmdobHBXNXNZY0pkNVduUXNmYzIwR3B0cXBXMHdDZHFnRF85cjNsM2pDcEdmeXB1a1JweVNzRF9QY2s5enlpdTNYeC1WSlk4OEEtMkd4YmVrYTdsOTRjYmZPZnZOODFxZUVrSzR4WjJxMmFhQk5kUEtGbHd2SGRQRDZ3cEY2NllsYkRkT0JPTV9qUWVhSlJ2OW5ETTRDUFBBcTJadGJMVFVBVGRySXU4cEdQZHNVV2VncVkxdFFyTXV4cTJQUEZyNVNZaU95TkF5QjVsM3Bm0gHuAUFVX3lxTE83MUl1c2E2OGRJRjJ2Umpidkc4QldGQjVYWjVtMlpEaWlxOGU2T2ZHdkJ4SzlyVUlUQ0xybWMxVTY0MU1DTVlQWHZOYU12bHNNN2dYVkpKOWFqQnhNbmJrd2NyU3ctRS12cURRMWJBUTVZX0F2MVJhR2hKU1NuMktwX3c0Mzh1Y21ZeTFWUUtqUzZYb2VXYnFIWk9DRE5Rb2daeXNYZzNTX1c0Ti1Pc1hoNUlFcDNCLW5JXzQwWUdSMFNpdmZZb0lmd2Qwd1BJd3BfNXZhRDBrakR3S0hxQVdGZmpGb1JNSWp1ZDNDdmc?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Demócrata",
+      "tambem_em": [],
+      "publicado": "2026-12-16T15:08:30+00:00",
+      "pontos": 18.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 inquilino (título)",
+        "+4 habitacao (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Duas cidades do litoral brasileiro vendem R$ 24 milhões em imóveis por dia e mercado imobiliário quase dobra em três anos",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOUxJaVNyM1RfdnliSnhQNEJSSng0MllIQ202NEs0WWU5VXdCYU94Slhpc0JGVF96THZTcE9qOFJCT01OZE9ibVVDSVAwVDVScDYwd0dPV1NmWG5UaGlTWVpkWUF1X0RLbWFYQ0RlQlRnbDgwc3dsekJFeW1fZnRRdV9KZ3Z0anNObFozalU3d180T1FBTGpTWDJaZkV5WUQxbTNzd3o3WGlLUno3YXoyUi1EZVZ0M0c4c0lpSTB2My1xak1ocW91SEhLR0VCWHNUZWx2Z2hjVy13aXBHMnFqUkNaaHhucjVYZlFvYnM2ekVaM1lUdkE?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Diário do Litoral",
+      "tambem_em": [],
+      "publicado": "2026-12-17T02:26:43+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+4 imoveis (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Construtora deixa dívida de R$ 63 mil em aluguel e devolve imóvel sem chuveiros e portas em MT",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMG9oUzhMOEwtdjRfeThHb1h6bndjclBHem8xdExVSHA1bkJPTUEyVDMtdDI5N0JKdHhNd29QVmw2VWtseGJ2bmRoUFdUeUVzWEZNQVpvVUdCYUFkTUNWVkJ3cVFWT3BkMlFkTFBXTHJjdERzbnJsUF9hNjJUcThPZXctS0x5U2xsY1k3MDhlUDl5SEg2VHFidkZMaFM0RU5XTllTS1d0N1NmeGZ1S1NWTDFMUnI0clBMdWZFSzV4LW4tZ19vOUItVXUwQjU5SjJPMWtWbEYxNDJQRTVqSkFGb05B?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Estadão MT",
+      "tambem_em": [],
+      "publicado": "2026-12-16T21:53:00+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+4 construtora (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Lei do Inquilinato: conheça direitos e deveres no aluguel",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbTFPNGxfWTYta1JTVVNDbTFnQW5TS3dhUTBsNDUzdmU1UThyN3hBOUFGVGhiLUVPc0tIbld4ZWY1TzdzX1dFTU5KRGRlSVNLR0tCbTZRN3hjNm9EUzFhbllyZnE2cXRzLTNmV2tjaXlkdVpKUVdEMFhlcjZjMlp3UVY3QTdPZEt6bEpwR0F4d1EtTEVGMVJ4eFZ6NHpURzJUOTlSbnh3bTRXOHR0eUllYV9zZ2NveFNHY1RkOXJZNFRkVFFUUWRBOE05bXl5UdIB3AFBVV95cUxQcUNMZzI0SWFJSk9RdjBSZlY4WjVxSHh5a21ET0tpeTJudV9fVmJFSFUySUpoTkdkaDI1dm5NLVB3MGdxZTFyeTVYVFkyV01SUmZLcERpbTZuYW05WWVNb00zTmlRTmRNcjE4S3VWTUpBeHFYbGFUS1lEQURqTUdiMEhnR1FTQ3JISkJFZFFqQ3FDSzZ3Y1RwS2NrWE44T3Z0dWVVSWNJeFRYWXVsSmhuMUdYM1FjSndWTzJscVJTUDdMdi1XcUZYVlFuZjFlN3BkTWNiUzdjTVpfRXgw?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "G1",
+      "tambem_em": [],
+      "publicado": "2026-12-16T18:19:05+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+8 lei do inquilinato (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Juros altos e inflação podem apertar o orçamento dos baianos em 2027, aponta especialista Redução do poder de compra das famílias e o crédito caro podem afetar o comércio, a construção civil, o mercado imobiliário e a geração de empregos na Bahia",
+      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQLVhwVHROekhqZTNLLVItdFpuUlE2bkt1ZThiVk1qY2ctanR0M3VFenhhaUhHTUN1NEJudkxDVHhvQm1ybWlmQWRJSUNMWlpnSjJRU2RQMWpzQm4tLWx6NlBYV0M4ZjZOMEt1RVBmRW9yMWRSMUVkdFp5RW1MYVdIaW5MUGF3TkszS25CMHNsRm1xcnZhd3g5MUprY3NGZURBTG1kcGlLNm9wQU9FQ2hTU09DNmlNby12SS1EMWI0RWN5ZmJ1RHRna1JxTC12LUVFakFNMUpZeXd3MTVoa0JIZXVTZFVOSm1lQlNHT3BRX3cxeXl3cHZMdVBYTjJlcEp3elRsZ0RtYWlYODRsaE5OZ1pZcDVYdnRYUERncWRDd3RUTllSYVlqcVJ2VERodUJSMzZmenBnbTlyZll1LTIyMnJVeWMtZUxrXzIzWHV3SG1EUW5ab2F2ZHBVWjRKcTRtTUpvZTR3ZHYtc2JyREwyMG8zRFUtOGVybnlKbUR4cXgwU29GRnFoT3k4MkdibUVWMUhWbmhOQTVYams?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Galego Notícias",
+      "tambem_em": [],
+      "publicado": "2026-12-16T17:10:44+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+4 construcao civil (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Maricá: Locação Social beneficia 64 famílias em vulnerabilidade com auxílio para aluguel",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONEprbmI1eFRUV2lGemFaUnN3MTJKS0VJOXlZMmt6OTE5Zjh4UFRFZDJ6bGhoY1Zpd0ZWc1FrUS1jam90VGtDcDZzTUZSZk40MkcxV2d3RTkzUUkzcmZmZmJYYkJlU21WMkVvWTN6RnlqS2xKaUhfWW9yMkdDeDJFRDVqSXF5Rk1xek9MTWJaN1BvcmRGWF9EbGVEQ1pGNEQ4X0JackpzYjFMQnowWUk3QjdhRmtTbktHcUlkNHVrWkhjeXJVQnNn?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Conexão Lagos",
+      "tambem_em": [
+        "TV Prefeito"
+      ],
+      "publicado": "2026-12-16T18:04:38+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+4 locacao (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Governo estuda reduzir juros do Minha Casa, Minha Vida para imóveis com construção inovadora",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOHB2Sy1GV3U4TzV1b05KVEJTMGxFR2J5R1VrXzUteEdQRFF2MnVJSWlMYXhWc2w5ejB0Q2phT3FGVGdBYWtUWFF5Y29aTTVMYU1BT0t1TTJ1SGRSSG56RlUwVjBfNDRHVUJEam42VzhCdUt1YjNsQ3lVY05MZHRtaHBxVkVOb2RuYkxKWDFHNVY4TVJJNzczQ3lJX2lwcHNPc2FoXzc5UUFsMnk1ajVxWWVRZWJSS3VWWDh2ck45TERmaWpQb29XWWxGdFQ1cFBYSEg2Rl9MUkE0OFJy?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "JD1 Notícias",
+      "tambem_em": [],
+      "publicado": "2026-12-16T17:37:00+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Sol Imóveis celebra dois anos de modelo boutique no mercado imobiliário pernambucano",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRV93YkhRaThiVFJyQ3lINS1GUUl0aXgwX2RGNG01aXUzQ2N0Ym5NdktvdVFBTldCSEhoanJJZzVOS0NhTFpPYXFWRXZIUjc5aUo1ZVZvejVkblJFMlRtazZ2UkhNaDB5cjR5eTVhTUtfS0FQcEhjZ2IyX1psMjdEZ2ZtUElmSHRwWlhyZ2JGM1VzM0NiQVlyanFWd3FaenZqRkhVTXh3eWlaWHRZdXgweFQ3TTNXbXp0TjRkZHc5ZGl5SWV2d2lJ?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Jornal do Commercio",
+      "tambem_em": [],
+      "publicado": "2026-12-16T17:09:38+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+4 imoveis (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
