@@ -1,0 +1,29 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-17T23:17:37.946578-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Conselho do FGTS corta juros do Minha Casa, Minha Vida e eleva teto dos imóveis",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmlsNU1kM0Zab3k5ZFBQUUVyVjNuVFItVE4za01ZcmVkb3N2ZUYwQ3VWSnl1NlRpX3RXaERKT1NMa2cxb0JfSS1FcVJEQlpBWGxXSGVCbzhWVGxZbG5kSzhaaTRxMDRuVnNra0dRMG43U0tfZmZuNlhjZnFJUncwSnE5TVo2WTVFOURFSTYyamZOR2JsdzFlQkhaYmdZQjJpMl9N?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "BPMoney",
+      "tambem_em": [],
+      "publicado": "2026-12-17T22:00:00+00:00",
+      "pontos": 19.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
