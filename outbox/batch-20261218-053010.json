@@ -1,0 +1,222 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-18T05:30:10.029782-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Minha Casa, Minha Vida: FGTS corta juros da Faixa 3 para 7,5% e eleva teto do imóvel a R$ 290 mil; veja a parcela",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHNyQjU1bGZfd3FMSUxiZjNYaXR5SmgwNVNza0cyY3ByX29lM0VIc3h3b2VPN204dl9JeVRrcUFIS2l6c2MyVExsSEZ3X0JjTXduQ2kwekpFbXJueUk3dXVLZjVneG9iTjFwWWxyNjRMckxzLU83WUdDTHlnclBEdHRsc3EzNjItZTFmeHJMLWdSUQ?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "melhorinvestimento.net",
+      "tambem_em": [],
+      "publicado": "2026-12-17T21:49:31+00:00",
+      "pontos": 19.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+4 imovel (título)",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Conselho Curador do FGTS aprova redução de juros e ampliação dos limites de financiamento do Minha Casa, Minha Vida — Ministério do Trabalho e Emprego",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTEZvRU1DNnJxWXp0Q1MyTzVsVGQ5YnhMamxhM01oVmNSdHhsdEdubWc4WjBZeThiS2xFYUdtbjNEZzhELV9RbHQwcmtRWC1qcWRpbHRRTENtS0R4MktNMW9ZNjFsc1RxaV9HMlBKR1R1dzYwMk1JLXdESGtjOVprX1gtd0lkZzlhV1RKZ2J6b0JlSGNKUWhpbFl1cXFRWDFtRW9qTnZtWHM3cXpkakdoY2l6YmY0NkFuX3pGVHVEZTQ4NTYtYmVfN0pteVJ2V2hHdGRVaU9GRHNrM1JZZ2tqeG5DMWJaM2swZmJQZlhNMkQ5eW42eE50WWtsWWI1QWh6Z3pWdWFrcXlKSExRcDRRMGNGT01yQV9BbHhHRQ?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Governo Federal",
+      "tambem_em": [
+        "O Imparcial"
+      ],
+      "publicado": "2026-12-17T19:55:00+00:00",
+      "pontos": 19.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+2 financiamento (título)",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+2 em 2 fontes"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Conselho do FGTS reduz juros e amplia limites de financiamento do MCMV",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMGpqZFBHaUVsWm1BZUtMME1JUmRfcFY0WDBaUVpVUEVqNkEyazh1Z1oteTBxUzBzUUlsREstOFRoSUNOYW4wOVNnWVhKWUxlcDJxbUh3U1NkSGlxY3RFNlBFRFJkVjhYZ1A4YlBHbUFxTGwzeWlnNGx2VjJ6NlowWWdSOGpXeTlzc19qbjQ1cVkteDVSX3dKUlBsdUp6cU5DanB2aDVxQndhVnhIcU94M18wNGpTU2dCUVJFaWNaZFhLYnRvNkhwRXRwaFFWU18zeERPalVNcjhWTV9pQ0tQa0RR?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "UOL Economia",
+      "tambem_em": [],
+      "publicado": "2026-12-17T20:09:07+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+2 financiamento (título)",
+        "+8 mcmv (título)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida terá juros menores e limite maior para imóveis; veja o que muda",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ1U2eHFybDJ5VG5lOTZ3X3dQeTJRMk9VV2hBTXY2X0lxcFhoQVVXX2VreDhvWC0zYWdfSVAxd3RZbDRyR096ZEpMUDVTeGJnZzViODRrNG4xWEkydFpKZmRMaVRsdmFTaGJRT1JnVFh2LVJINFNNSm15dXFZZTNJMjdMa0pyNVBqVnMxMlRWdE5YekVpQlptMFJoZ1Y2cTNucVRBclBWdzhGMGJqY0ZkbTN6MHZMZG9NTDdRZUhkYw?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Rede Onda Digital",
+      "tambem_em": [],
+      "publicado": "2026-12-18T00:47:00+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida terá financiamento mais barato e novos tetos de imóveis",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdW56Q252SlBrNWpPbDIzWDZFemxXS3FMenFTQXlvczBHM2hraUVmZUNrUTR2YzA1UDBVSERMN1ZfekJTMGxPZkYzcmtOV0NjeFhabUVxWmdxS3hwUkFuMG1TM200RFhNY04zM1VTNDF6RnV0YzhIY0pBS2R5X0NUSlM3T25LY2laU2xHbUNXd0R3VUJnYUlSdWdMZUFQeWJzLVFvdkd3WnY3QkJvU1ZHZzBwbUhTcVVFejhMOE9oQ21DUdIBxwFBVV95cUxOaEdTZlFQVmpnSml3VUtBYXlLOUtXNF9xRW9LUUxpTl8yZEd3U2JQVi1UbWJnSzRjSTNFQWptR1ZlT3B2bEJtUU01NVRIWEpfU3VwR1Q0eDd1NlVaV19aZk9Dc3JUR1N0N1VfSmVIcjJ3alBadl9CM1UtY3hXQm9UWkpXcnFRenZKTGJVZzFDVXI2VWVfdmlnYWZCMGtXMjlnTVA2U18tdjhxSHh6THp5Snp1OGFJWXBOQXFzVWkxTnYwVFhTVjNV?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "Diário de São Paulo",
+      "tambem_em": [],
+      "publicado": "2026-12-17T21:52:58+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+2 financiamento (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Novo ciclo do MCMV terá reajuste dos valores dos imóveis para faixas 1 e 2 e juros diferenciados nas faixas 3 e 4",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13WTloWFVpUmpleEJpZmlYbmZrV21ZcWRUQzR4M0VqdWsyWkhRMy1rNU1rWnZvRXNXby1Ha3RUbUQ5X2s2RjBQNV83RGFDTnlqOTVBb3VrM0oyZy1ISXI1TEZHOWx2YnpLQzZCWFJTeGszdVM3eFBsbjF3cUI?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "www.gov.br",
+      "tambem_em": [],
+      "publicado": "2026-12-17T21:34:04+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+8 mcmv (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Conselho do FGTS amplia valores financiáveis e corta juros do Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdG1MQVVlb2FBTzdIa0xEc2p6c3k3N0QzcFdra0R1bVpMdjM5MnVxZkMwd0pDOVV2eDFPTWFKMEt2a213QWJVYXJEODVwRzg3NDU0SmwySmhKTTBSXzR0Mjlabjl2MkhuRldVTXNFNlJ6dFFLM1pNX0s5b0xEeFJiWDdTQWZKcURHenJjMUpGZFhldlJHeHM2Slc2Rm5FWUFmMmhLX04wbHNZX1U?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "83 Agora",
+      "tambem_em": [],
+      "publicado": "2026-12-17T21:33:47+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "DIRR3 dispara 7% após FGTS ampliar financiamento do Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGlIbFd5Z0pGU1d6LW5sVDFjbVJ4VjhXMWlDaHRqR1Y1a2NBRzYxc0w5c3dROW5ibDBEQUhMZU5FRjBET1Rsay02OWt0ZDNNU1pKem9LZDFSQzVQVU1KUldjYW1WbzNnSnVmN19ZZ1FXYzlIWlFEWlE4eUkxMThfNEVGdXhxVUpnR2FyNDR3UGY5SFlHNE1JeklVcVpSNmVDdnoxX0hNZzJuWG1Rb2NMc0FvTQ?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Guia do Investidor",
+      "tambem_em": [],
+      "publicado": "2026-12-17T21:18:15+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+2 financiamento (título)",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "FGTS reduziu juros do Minha Casa, Minha Vida? Entenda quem se beneficia",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMDVyeEFWLXZJNDBfdEM5UTBQRDBMbUNuRXM3TmwyR1c5VGFaemRpRTdQUmFSZjIzdDFaSkxlR0pVam84bmFWOXRFYzBpel8tNTVHWkxwMjk5ZmxYSGFnU0NBZjJlZjFJWl9ZYVBjRWx6RzFUM3lqSEk3SUo2ODVZWVF1ZHMzSmJsb2o2V0dCTWZKcC1uOHVEVDdiRnFZYzRjaEJxLThmaEYwYXRpdlNCSXVReUl2UQ?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "O Tempo",
+      "tambem_em": [],
+      "publicado": "2026-12-17T20:50:46+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Além do Airbnb: imóveis sociais seguem sendo vendidos acima do teto legal em SP, apesar de CPI, multas e novas regras",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/18/imoveis-sociais-vendidos-acima-do-teto-legal-em-sp.ghtml",
+      "fonte": "g1 Economia",
+      "veiculo": null,
+      "tambem_em": [
+        "G1"
+      ],
+      "publicado": "2026-12-18T08:00:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+2 imovel (resumo)",
+        "+4 imoveis (título)",
+        "+1 fonte g1 Economia",
+        "+2 em 2 fontes",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Além do Airbnb: como imóveis sociais são negociados acima do teto legal em SP Um apartamento de 26 metros quadrados na zona sul de São Paulo, reformado e mobiliado, é anunciado por R$ 755 mil em uma plataforma imobiliária. Sem vaga de garagem e a 20 minutos a pé da estação de trem mais próxima, o imóvel custa R$ 29 mil por metro quadrado — preço elevado até mesmo para uma das regiões mais valoriza"
+    }
+  ]
+}
