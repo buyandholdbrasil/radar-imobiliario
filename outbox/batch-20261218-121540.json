@@ -1,0 +1,212 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-18T12:15:40.625728-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
+      "link": "https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/",
+      "fonte": "Money Times",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-18T14:33:46+00:00",
+      "pontos": 20.0,
+      "motivos": [
+        "+4 construtora (título)",
+        "+8 minha casa minha vida (título)",
+        "+4 mcmv (resumo)",
+        "+1 juros (resumo)",
+        "+1 fonte Money Times",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "As mudanças no Minha Casa, Minha Vida (MCMV) aprovadas nesta quinta-feira (17) devem ajudar as vendas das construtoras de baixa renda, segundo o Itaú BBA e o Santander. Pelas contas dos dois bancos, os juros menores nas faixas 3 e 4 aumentam o poder de compra das famílias em cerca de 7% a 10%. Nos […]"
+    },
+    {
+      "titulo": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXl6bGZDS1NTWWxjNWdQWkRraHpKb0ltU0VIYzl5NkFvUGRHVlBQR2tvUjA5N1lQNThCb1BzNDh2WldZQ0JKaTJjQm4wYTZpcEhaYnlEak93NzYweDlQVWp1RGdkLVRSSm50RDRka3JVcUFPZ3RyQ08xeUZ1d0NIWnRHVklFd0NrcjRIb1IxWG9WOWpia21kUHhpN2NGUmZwaWJUbUlySG9ZTGZoY1ltZWJB?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Money Times",
+      "tambem_em": [],
+      "publicado": "2026-12-18T12:09:00+00:00",
+      "pontos": 19.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Fundo imobiliário cancela emissão de R$ 280 milhões após cotas despencarem 32% em um mês; IFIX recua",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT3c2M0RoYi1uaF95SlAzN3hrSW9wN3RTV0FmS2poSU0tUlZ4blkyN2g4Z1VnQkdqNDBVaDV3UWV4UFhyT3ZfLVZyRmpHWW5aQnRXR0Z6aTE2VnpOZTJtb2JWZ2FwaVZhejdIRnRaSkIwdkpvZDRhNDRKR19UMVYzam4xN2tzaVBQcVlOZnpodWJfYXFWeVd5RlVPTWlQelZnUms3S3preHpfLVdaSVFjMGJhOEUzYjF3QzlhdEFNY0NuZ282eHlFUUlrR2VHQQ?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Money Times",
+      "tambem_em": [
+        "Kinvo"
+      ],
+      "publicado": "2026-12-18T11:15:00+00:00",
+      "pontos": 18.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundo imobiliario (título)",
+        "+5 ifix (título)",
+        "+1 fonte Google Notícias: fundos imobiliários",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Mesmo com mudanças no Minha Casa, Minha Vida, esta ação pode se beneficiar e gerar dividendos",
+      "link": "https://www.moneytimes.com.br/mesmo-com-mudancas-no-minha-casa-minha-vida-esta-acao-pode-se-beneficiar-e-gerar-dividendos/",
+      "fonte": "Money Times",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-18T13:19:35+00:00",
+      "pontos": 16.5,
+      "motivos": [
+        "+2.5 incorporador (resumo)",
+        "+8 minha casa minha vida (título)",
+        "+3 direcional (resumo)",
+        "+1 fonte Money Times",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Aproveitando as recentes mudanças no Minha Casa, Minha Vida, seguimos vendo oportunidades entre as incorporadoras do segmento econômico, especialmente naquelas que combinam estrutura de capital adequada, novas avenidas de crescimento e múltiplos atrativos. É o caso da Direcional (DIRR3). Mesmo diante de um ambiente comercial mais desafiador, a companhia encerrou o terceiro trimestre com margem […]"
+    },
+    {
+      "titulo": "Incorporadoras extinguem rotina aos sábados com fim da 6x1, mas estimam atraso no cronograma de obras",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/incorporadoras-extinguem-rotina-aos-sabados-com-fim-da-6x1-mas-estimam-atraso-no-cronograma-de-obras.shtml",
+      "fonte": "Folha Mercado",
+      "veiculo": null,
+      "tambem_em": [
+        "Santa Portal"
+      ],
+      "publicado": "2026-12-18T10:17:00+00:00",
+      "pontos": 14.5,
+      "motivos": [
+        "+5 incorporador (título)",
+        "+2 construcao civil (resumo)",
+        "+2 habitacao (resumo)",
+        "+2.5 secovi (resumo)",
+        "+1 fonte Folha Mercado",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Diante do fim da escala 6x1, o setor da construção civil resolveu ajustar o cronograma das obras no Brasil. A orientação de entidades como o Secovi-SP (sindicato da Habitação) é de que o trabalho aos sábados seja extinto pelo setor. A decisão leva em consideração a escassez de mão de obra disponível, mas pode comprometer o calendário de execução das obras e aumentar custos. Leia mais (12/18/2026 -"
+    },
+    {
+      "titulo": "ALUGUÉIS NA MIRA DA REFORMA TRIBUTÁRIA: O QUE MUDA PARA PROPRIETÁRIOS E INQUILINOS EM SANTARÉM COM A LEI COMPLEMENTAR Nº 214/2025",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdjQ0WXFsY1ZVQlByV3BHc0tXU2hjOGM2ek9rWDVBbTNPb2dTZjhtRVlrYW9fZThWaHlCaGFsSWJnckYxVml3OHhvRXg2WUxNU2JPVGhWbEZJTGE2T3FPM0Jld1lralhuR092QnVBUks2QUdLWXdDZl9tQVpYY1lRbXlBYlh3VnlCTmx6NFoyeVluVXVEMXZhZ3BzX2xHVzlMcjVvaEJwVlRTRFV2ZmhINWlraHJJTmViU0VuamF0SVotdXhaMWZzS09BX3ZjcTYtZXVWRzZvbXJaaUtRWEVuM0ZwcThBMDJHQmhoME9wRXpBOEk?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "O Impacto",
+      "tambem_em": [],
+      "publicado": "2026-12-18T13:34:58+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+3 alugue (título)",
+        "+5 inquilino (título)",
+        "+3 reforma tributaria (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Fundo imobiliário propõe abertura a investidores em geral; entenda",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMUNoMGFJa0RsbmN4SlR0d0xPektoT1RlVVlMWTRWYXA0R2xpb04tZlFZWXRWYnIxdDFTVU5UTl9Jb09DWEZSNllNMFhpSGlTTy1wZkVzYTEyQk03WGlTX3BzYjRudU5fWGdTZEVyc3hVdGJmSkNZYjFzbV9hekRRSjd6ZFRKdmozdHZpT1F1OFI?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Fiis",
+      "tambem_em": [],
+      "publicado": "2026-12-18T14:44:09+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Google Notícias: fundos imobiliários",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Mercado imobiliário de Caxias do Sul registra retração nos novos empreendimentos",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GS01kN0x1UEUxV29ybHB1SUY1Ti1La0E0SDlobWRGeW1LdTEwaHpoNXdjaHNKSmY1ZURWeWJYcktCTDVDaDJn?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "Leouve",
+      "tambem_em": [],
+      "publicado": "2026-12-18T14:30:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Vereadores da base do prefeito rejeitam projeto de Sol de Verão que amplia a transparência dos gastos com aluguel de imóveis em Jaru",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWkQwUEMxVkY0SFJxZjNtSGlpb0NEN2xqZVFQU0RCTTF1b0RMcWVzaERVVF81NnhfQTFJekduTEh1UktIbDVqNDZ6Qms2bDRMa2NHSDd2d1FYWElRMGtZb180RzlkRHpzYmZGSFVBb09PUVlvVnQzYVR2RHU3bzJ3RFRuNGRIUkZoSFdGdkFiN0wweEozN2MzUnh6Vm11cUhId0tob1FSQzRVM2UydU1nMWRFQ0NSMWU5SzVBREdPUGhfQ2VsdHotd0gydDl5anhFMlI3OXJlTUNuUjBzaThxV3J4R051S0dCbHVlREt4eDE?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Jaru Online",
+      "tambem_em": [],
+      "publicado": "2026-12-18T01:57:25+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida tem novos limites de financiamento e juros reduzidos",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ3NoQ3o3OU1hT0d2bTZjX2hRNDgxd1NzYUZLdXREamZEWmVTVnlDUHdRVVR4bXJaMWpjcktqZXEtM3hCN1E2UXZiX2l6ZEZRc2lQc2ZfdmZPMXQ1b3Rha09yTGdPQW5LWHhzUkpIai1RVXZPU0xkbmR6NjZtOVUwZUROZWh1UDd3Mkd1dXVpblZ5eEd3SmVBODU5U3lmWlQ0dmNBT21YWUtiQWFZNnc?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Página 1 MT",
+      "tambem_em": [],
+      "publicado": "2026-12-17T21:31:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+2 financiamento (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
