@@ -1,0 +1,47 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-18T12:15:40.625728-03:00",
+  "quantidade": 2,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Novas regras do Minha Casa, Minha Vida ampliam poder de compra e facilitam acesso a imóveis em todo o país",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUVFtaUdVQ0x0dlBEMnNJXy1vdFhHZzdJNV9YTmc0UDkwT2cxWDZvWmZJVmdVSFRaZERONnk2WEhyWGRSZU1seGlLaHlnYjE3UHJWeW9tcjVzVmdNV3NBcWQ1S2JESEx3MS1SdzVXTVU0ZU9fa3MtWUVkb0lWaXZKWlphUGFhaGNZanRlWWhZbGpZbzNySV9qU0RhdDVJNkR0ZXo2enNYS3JCT1pHRk50b1M5UFJRQXZjWGxFMWNDdFRlV2pnZEtMNUtqTHlHUXBfaVFKMHgyZEw5QndfazRYSDV6anRmNEFEUWc3eHFmUno?oc=5",
+      "fonte": "Google Notícias: MRV",
+      "veiculo": "O Bom da Notícia",
+      "tambem_em": [],
+      "publicado": "2026-12-18T14:58:00+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: MRV",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Direcional aprova R$ 259,4 milhões em dividendos; veja quem terá direito ao pagamento",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbXBpaTF1SHdjVXYtQU4xODRwdk4zV1pqTFlfWEpYNm43YUpMMDE3ZDR2RGlWd3pwZmhYWXgxYk9SZGlqdGt4STJCVUROVHRYUUU3Q2M2M0dkblhxZHR1b2NOS1pnZF9saFJmanRHc2x0SHpLSTRHdFVXYXZMRW9vMFJfYVMtY2JDM2xwN3FlYVhBLXYxMUc1MUlhbXRjNkYtM2xVMG5wYVU3ZTFlUG5sV3p1MUotZjdLcVVz?oc=5",
+      "fonte": "Google Notícias: Direcional Engenharia",
+      "veiculo": "ADVFN",
+      "tambem_em": [],
+      "publicado": "2026-12-18T13:47:03+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "URGENTE: Grande notícia de incorporadora",
+        "+6 direcional (título)",
+        "+1 fonte Google Notícias: Direcional Engenharia",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Grande notícia de incorporadora",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
