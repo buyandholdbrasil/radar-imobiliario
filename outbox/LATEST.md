@@ -1,55 +1,55 @@
-# Último lote: 18/12/2026 16:46 (horário de Brasília)
+# Último lote: 18/12/2026 20:08 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261218-164645.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261218-200814.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **MCMV: novo teto pode estimular mercado imobiliário em Pernambuco**
-   - Fonte: Movimento Econômico · publicado 18/12 16:11 · **21 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa2laWU9veU03QVdsMmItUkcxeGRWN0dMbXJNYXAzWHdTTVllZFpJTUt3RU1mRmhCVlF6NTg4RHVSVXZ4MnBONDhQRzdaUlJVSkRTQTk4ZWc0TkphNGFXaWx0V0pSWjF4cHE0YTQ2TVNHUUxoVHVTbFpidFFOdGxKSkpfenEyS08zZTBaM0hxTnJzSVZXMGRNYTFxLVd6ci1oeXU4VUpkSE84NWVrRUZqdTRfcFBTb1h2TDhz?oc=5
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +8 mcmv (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE; +2 recente
+1. **Setor imobiliário cresce em 2026, mas prevê recuo em 2027**
+   - Fonte: Valor Econômico (também em: Fala Piauí) · publicado 18/12 18:11 · **25 pontos**
+   - Link: https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027-1.ghtml
+   - Por quê: +3 mercado imobiliario (resumo); +4 imobiliari (título); +1 lancamento (resumo); +2 habitacional (resumo); +4 minha casa minha vida (resumo); +4 mcmv (resumo); +1 juros (resumo); +2 fonte Valor Econômico; +2 em 2 fontes; +2 recente
 
-2. **Redução dos juros do Minha Casa, Minha Vida pode ampliar acesso à casa própria em Mato Grosso, diz incorporadora**
-   - Fonte: HiperNotícias - Você bem informado (também em: Estadão MT) · publicado 18/12 12:23 · **18 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxObTB5OTYyd0R0MXNUQklaR2xDS0ZIVVdEUWlmZ3dkX20wWV9TLTR1RjEyWDNlNGZpOGUzTUtRaERuMHpiMjY1UExHbW5PNkRneGdtTU9KbTRrWWp0cGxkN25oM1ZrbDM4SV9aOUZxWlB0NEIyU2dDVE9MWGJVTTFiaHd4Ti1rTWNYN21JbGFwdlJrSDhYcjAyeXYxOHAxaWhMbzFLSExTbHF4cUNad0RfcmJhQnF2bmZQbWs1Q01Vek1CQWh6YWJrOGg0cnA3cXRmUmk1ekdYWmhaMGhBdW43TkRR?oc=5
-   - Por quê: +5 incorporador (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: mercado imobiliário; +2 em 2 fontes
+2. **Minha Casa, Minha Vida terá juros menores e novos limites para imóveis**
+   - Fonte: Regionalzão (também em: OCP News, Gazeta do Paraná) · publicado 18/12 05:00 · **19 pontos**
+   - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOZDFlbDBGdzRvbXVZUVd1OEZPdldaN1RRcmFpRjNiNDdZanNZWXJHdmktRWZTbzA5VUsxMmNOcW92NDdfZTFhcnV5VWNkTDZOV2otdVFKZV9DOTZ3OGZXN2hxNXNYT2tHNEVQU0RmU1JueThyY01SbVFJYmhZXzNNbVZuOC11ajN1c0I5Y0pPaVVCQ2s0Xzk0OFpnakJNdw?oc=5
+   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: mercado imobiliário; +4 em 3 fontes
 
-3. **Minha Casa, Minha Vida reduz juros e favorece ações de construtoras** **[URGENTE]**
-   - Fonte: Mix Vale · publicado 18/12 16:02 · **17 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDBtMTZROFVmSkhZQjhIMnA0MUhPRmxoU3pGdkxoTTI3aXpPUnJ2ZWJ3YVg4bW9sUy1hSzVBaTMyQTBTQnZZQWVOUlQwYzlWZE1jdkNOaTNpQm1aMnJxYWVoSFZUVUFyblZkTE9MNWZrVEF6V0NIOERwd1hzQlhYb053d0lyeXdYaUpTRmNWX2Zuc3FXSEx1RTVpZlFZLXdvSzQycS13Ym8?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 construtora (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: financiamento imobiliário; +2 recente
+3. **Proprietário de imóvel é preso suspeito de matar inquilino por dívida de aluguel em Goiânia**
+   - Fonte: Poder Goiás · publicado 18/12 09:16 · **18 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV1pjUGlRWDAyXzJsQWNrSE9rc1pzemE3ZDVLMUVSTmRDUXJfOUIwLVV6UW9OOWV2WERfVDZiOGYweVBCd2dkRl9rZmFqazVRX3NXVVpqOC16cEQtU1NGTXNPU2l3TzFUeXAwaVJZRC1Odzd1dHRxQjNpbjJheHZCUzhrYTZvem9lUlRpNko2U0JGQXBhRHo5TTFibG16d200SGxoX1VfbTcxeHNlMncyWGxCZEREd2stOE9iR0hFaWZsZmgyOXRKa2xmYTRVNkN4?oc=5
+   - Por quê: +4 imovel (título); +5 aluguel (título); +3 alugue (título); +5 inquilino (título); +1 fonte Google Notícias: aluguel
 
-4. **Minha Casa, Minha Vida pode liberar até R$ 28 mil a mais para financiar imóvel; veja o que muda**
-   - Fonte: JETSS ENTRETENIMENTO - (também em: BPMoney) · publicado 18/12 15:41 · **17 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGI1czBJTEhZZGRsWWlSb28zSzhoOTRNMG1KN1dyeXg4OXhWazdKcms2YXp2RmptMllXcHBaR1hEdWNYbTlwTVp2M0hWZV9vcndWQVhkSWdYbjJaSEY0Q1JXU1pwYWN4bXVlWGJ1MUNmbWFYZ1ZqTUY2dWtnTUFZQkdOLVRNZHoxMEU2Z2JEOUh3dzVWeWo3TXRHOTE0a3NyRC0zMHNmTkVRQnZrR1pKLUdqSnczQmhESkE?oc=5
-   - Por quê: +4 imovel (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Abrainc; +2 em 2 fontes; +2 recente
+4. **FGTS amplia limites de financiamento e reduz juros do Minha Casa, Minha Vida; veja o que muda** **[URGENTE]**
+   - Fonte: NOTíCIAS DA HORA · publicado 18/12 11:19 · **17 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNclpwb091akZyYUpMRmNhcTRSa2k1TnBNUE83LU9wakpna24zSDNWaXFYeHBiZXByeUFhQTh1RDY0SUgyeWw5Z1NaRGIwdDZVMWYxTkFvQlZWUFdDN1BubV9SLUV5ZmpoNHNVRldpd3VUR0NwOHZrN2RRUVdRYTIyVGJIMFliMXpaQjU2aUtHV3NDUW5XdHpybjV5T2ZueWtvLTYzcWJmSGFsNWxJX1RyZmJkOThac1BoYjBFeDBnb2lXRGY0NGJFMUJxY1hHWnlGSDU5NzJ0RzY5Qy1acVk0?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +2 financiamento (título); +8 minha casa minha vida (título); +4 fgts (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-5. **Minha Casa, Minha Vida: quem poderá financiar imóveis de maior valor ou pagar menos juros em 2027?**
-   - Fonte: Valor Investe · publicado 18/12 15:23 · **17 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOWYzdzBuRzVSVVBsTG1mbDljQVhKTHFraEwzOUJaLWtxa2xFeUxhTmN3b0V0ZU1vdlJQbGF2MFVFT3d4R3RiS2hHazlWNEZGaW1nc3hoWTFzcFFWVk0yVy03cFZLTkJDNDE5Vmd1ZkxINjNJaDZpVDVWbkdFdGc0MjNZSDM3TnpYT3JBTHMtQXd4TU1BWEt6bGM4eHM0emtxT29KWUgtR29nemRYNTBKTy1VNXR5UE80YnNLZUhLM0N6OHFUWThNOWdKd1ZzTjRhbUdKRFFsLXBLOEV1c0s1Rnp2TEp0aDMxSHFuOXR3ajdWVnVnNGY1ZVFhb3PSAYsCQVVfeXFMTTlCSEY1eWpaQVVKQVUwNDZrZVFHMlAwc1UzXzYtNU5EcFVuQUZCUlZlbnRsekIwcWNwUk84NkVkX2FRUXBIN00yQmV6bEc4b2Y3eTFkeGVJa1JteWZuQWpZU254bWhSOGY3WFJ2T3RvNm5xejBGSzhfRjFJU2cwRkVzaUkzQ0w3RF9ZZnRlUVFjUk9CN3VJRklfZFJHbzMyMWxWY1VrQVo2QWMwVmNTWlFvbXF2V1RhSFEydTlQMzR5OUMzei12VlFOWlRpRDdXTkxwZ281dTBDVWg3UzZEUHltTnQ4QWJZTDgwUGVSRlNPRWd5aE9xU3VYTE1pSmJIdlpWNGx2emNUVmg0?oc=5
-   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: financiamento imobiliário; +2 recente
+5. **Minha Casa, Minha Vida eleva teto de imóveis e reduz juros; veja mudanças** **[URGENTE]**
+   - Fonte: A TARDE (também em: Cariri em Ação) · publicado 18/12 10:19 · **17 pontos**
+   - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNbTduM3RKempMWEpTT0pMNDA5WjZGN1VzWnYzTmdrVWp3aUtfbzA1cndBa1FxWXRDYWpPQkJwQkRLUUw0UFNQVVBPOXZFTm1lcVViVDdyWlR6bXR1V1c4bWtSSjRPRHFtZFVtazNJaWZWc1NvNkU4VGdLLVVoUmFHRFNaZjdfUmJSWS1wRmx4aUZNeXdhODhYS2p6N2lqWks4RHJhUmxSdGdaazV3QzBJ0gG3AUFVX3lxTE9TT1Z5OWdQV3dlVng0UloxVjZVRmV4c1hJb25wY3hURWRiSUtmREdNRjZpNVZjcmZyaHpqSUFYbUl1ZXRkeEVaODUwVk56M3BuczlxbEhCNFdWeDg3azRiV0xlMW5MYUNiYnV3YVMtRGNkUENXQ2xtRjRnMGdFaEp3c1hSOW1XQ0pPOVE0eEIwRE5CRm1ta3U0LXg4NjFpS3ZxYWNtQXRpQWFUanItaHFvS3h3U2FhUQ?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 em 2 fontes
 
-6. **Adiamento do início de novas regras de financiamento imobiliário ainda pode ser discutido em 2026, dizem fontes**
-   - Fonte: Valor Econômico · publicado 18/12 13:45 · **16 pontos**
-   - Link: https://valor.globo.com/financas/noticia/2026/12/18/adiamento-do-inicio-de-novas-regras-de-financiamento-imobiliario-ainda-pode-ser-discutido-em-2026-dizem-fontes.ghtml
-   - Por quê: +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +2 fonte Valor Econômico
+6. **Minha Casa, Minha Vida reformula faixas, reduz juros e amplia valor de imóveis; veja regras** **[URGENTE]**
+   - Fonte: VEJA · publicado 18/12 17:41 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxONWRGRS11SElYdjVrNVltT0lGLTdZMmFZT0UyUmdWVFdQclRDQkNvWDV6NWdlZVZwc3VrSFpoLWN6TjI4UlhhMkNMYWNmVjc3Sk5KbTVtNHhUS1Jaa3RVOUwzUi1vTFBxT1pFOTJyczlmdVhsQmk0Y3k0dXpFT0JSaWNwTkZTMGNGakxFM3dWRVhjNTF6M1haaW1CMTB6ZXBSZmdrY3dBeWtRTFRab0Y5b3Y2WUtIQk5SaWpxV1kwQk5TQQ?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-7. **Adiamento das Novas Regras de Financiamento Imobiliário em Debate** **[URGENTE]**
-   - Fonte: Jornal Brasília Capital · publicado 18/12 13:45 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTZ2M2NmbGxTUTF3azgzOFVyYzhfVThDdWVVRTVubGM2NGxVdXhBa285TmpSdk54Qk5XQ1RoMVBUNi0zeFpaT2JxbHJKR0tUZmh2WGU1MXBLbnBGLVBvQXFIUU1qLUxCcjFZdkkxRDdsOEhVeG41TW96LWtFWlpNUWxTZkpJZmpWV1R3SzFnb1ZQeGR4RExR?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE
+7. **FGTS eleva teto do MCMV e reduz juros para famílias de classe média** **[URGENTE]**
+   - Fonte: O Otimista · publicado 18/12 16:04 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmNqamxvMmVYYlJCMzFvVTVINGNKUmZRZUlhZDBHcVpQLUNHZFBKWEFoQm5wUnNvQzh3ZGxVZzFsaXo1d0czUDhoNGZ6eXBtSHZSNV9VSjVWLWk1Z0xDZ1c5b3l2ZFNQZDN2NzI4Z2Vjc19Vd29YWE1fVUFlcFJRalQyQTZXNEJma2hUN0VTNm1kX2pnaGJHNTFRal9CZlRWQmRTVldndG5DUlNMbklSU2tRZmoydTZvMW9ZWEpBMVM0R0k?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +8 mcmv (título); +4 fgts (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-8. **Fundo imobiliário informa impasse na venda de imóvel em SP; confira**
-   - Fonte: Funds Explorer · publicado 18/12 13:20 · **15 pontos**
-   - Link: https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-hofc11-aguarda-resposta-compradora
-   - Por quê: +4 imobiliari (título); +4 imovel (título); +6 fundo imobiliario (título); +1 fonte Funds Explorer
+8. **Minha Casa, Minha Vida terá novos tetos de imóveis em 2027; veja valores e mudanças nos juros** **[URGENTE]**
+   - Fonte: ND Mais · publicado 18/12 12:24 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPekFjdHhQeDMwR0xzOENIVi1XVzJJV19VV0t6RXZDYldrUHQ2eGpDTGcxTkxYSTNONnJaQk1kaHhWN0Q0OXVRVVQwcm15Y25aNl9pWFc2TzFyWWdPdGs1VlBKN2RqdXVxUDRRbTdqMm15VEYwVEFEOHV4TjF3d3ZsNjJR?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-9. **Mercado imobiliário de Maringá aposta em imóveis para diferentes perfis**
-   - Fonte: G1 · publicado 18/12 12:13 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPamxyd3ZGR2NGenhsRG8zWnAzNnU3T0wxSkN5ZVVPNHJqMHBTbFhnYW5zaFRRdUpWcS1hNTV6QWtua3F5VVVya3hkMnROYTZQcDVtY1VnM216emNHUWQ4dXBFRVo3UlZ4cXIwNXZENF9BM3RqeU5yTFllYUlERFNkNHpUbV9Yd0lSbFdqMHU1RU5zZ19lN2lvSGZvOGFaMktoY2k3S1lvcFIxUEFHb0tVb1R1VEVla29jbmVvZXVZc2txNEdBM1JxWnRZMUY2OFpaOGN3TFNXNGlGUkw1dmfSAewBQVVfeXFMTi1rbUNndmtqbWpjbXhweHdqWFJicC1TSFRmc0U5MU5FQ2szbFlmWDhBaGU4VHR6LURQaXZ1Uk1zUXMwQnlsSUVlS0gtcTR5Z3pReHdoMjdqQUVuU0ZwQmFVeWtMczFISlJ3X3Z3eERkaGlVZlBhOUpoYVJGMEljaGt4YlZGZ1N5OGRVVUxmTFVMUFBDSjc2S2xvX19GdWhvQVhqdXlQQ1ItYjRQdk9oNnFpVzJvZlpVXzhaMDJETE5uOFJvdXB1ejd1U0lyQU03T0EzbHRQZlJ1TkxmR3VRSGNzZURrZHI3cTdlSkg?oc=5
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +4 imoveis (título); +1 fonte Google Notícias: mercado imobiliário
+9. **Paulo Figueiredo: imobiliária vendeu um imóvel em 11 anos**
+   - Fonte: SpaceMoney (também em: MT HOJE, Notícias ao Minuto Brasil, NCNews) · publicado 18/12 09:08 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3BYSnpTTzByN0toOElXdENaU2F4YV96UVdsQ2ZZM01SMkZ1SmFOaWRuRzlmMkd3ZlNMNXFaQW8wckRpTVY0RXJqRmoxZ0d2SElYZlVianJheHd5V3dTblNpMmRLdTdDeTg0QzVtb0lZQWVXblpLQ3VhOXFtNGNjMENHRlRGSk1MYkxjbHVkSmREYWhE?oc=5
+   - Por quê: +4 imobiliari (título); +4 imovel (título); +1 fonte Google Notícias: fundos imobiliários; +6 em 4 fontes
 
-10. **Juros do Minha Casa, Minha Vida caem e limite dos imóveis sobe para R$ 290 mil, abrindo novas possibilidades para quem sonha com a casa própria**
-   - Fonte: Gazeta de São Paulo · publicado 18/12 10:00 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiigJBVV95cUxPMlVIM0dRYllqWWlDMTRxU1ZmeVBpM19YTXBVdTNzWkhrUjB1MUE1cmxVSFFTRWRIVGlfdFRLdUpVUFBsNnlQa2lkd2wwZHRIVWVNaTdiRDVIbXVmVTc1SFBpakg1MDFDWEVPUldXbHBmN3lHTmtMUGVQNkhIT1ZEdVpyMWw3LTh5V1MxeklydENqZXFRaXhCY3ljNVFKakJad0wtMHo0VVdSQmZObGhqNWMwWFlEazNzdTJ3b1RQQ1Q0NTc4MkdwSkdxc1BBNEtJUGtHbGlSRzEySUlsR000c2xSTnozZ2JVbzdsUGlHaVh0bFY4UXBZaC0yQ29fQ0NSRDNBWWRBaXVjUQ?oc=5
-   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: mercado imobiliário
+10. **Avanços no abastecimento de água em São Gonçalo viabilizam entrega de moradias para 500 famílias do Minha Casa, Minha Vida**
+   - Fonte: TV Prefeito · publicado 18/12 19:38 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPclVSVVZ0aDFYR2F6SjJ5S3hRQy1XUzJhZ3JKU2tRM1FEc0JNTkxLLXZYS01mTy1CdXJhNWJ4MXNEcGtpOFFVODBxSGFIdHUzenl3N1VCSlhQb0JFRVZoMkZHblMxc19rV1k3YXJmR0RtOGt5dFpSRjlTdEdIN0E3LUNtelRkcUpwVE9DSWtDQ1hENU5Oc1c3MnFiYkRPeDNaQy0tVXVsdTBCLXo5bkVldHBsR1IzdmZ6OWNhN1BiVEVGM1E1VFo4WmU1S09RaGNNTHpYdV80REp6QlEweVE?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
