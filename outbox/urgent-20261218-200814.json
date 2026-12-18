@@ -1,0 +1,47 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-18T20:08:14.667255-03:00",
+  "quantidade": 2,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Conselho do FGTS amplia o Minha Casa, Minha Vida com juros menores e tetos até R$ 290 mil",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkVhMkdvOVpZcWJwZWhvTC1uWG5CU3ljVEtTZEhUOXZpV0NWMjQ1X21XOUNlUEtTN3lDMG9pU2ljLVdmS0NlVTUwYUdtV1JTT0RCZ0wxMU8wUXJKTFJrMUdtUTA1RTBVV1ZZRFp3dkVHbVY1ZkprRVhjLWZoY1FNR3YxNURQTVZ4VG1teE5FUmU2ZV80b1ZNTWg0UkFUak1SdEVZT0J4R3gyVW5aQ01VdDNmSlRObU1sa01faFpxa0lKMnc40gHKAUFVX3lxTE9ZRnRJZXRPOW5kYm1UM3ZsM1EyRmYzU21FdHktLUc1VC1wUUQ5VDlqeEd5b3ZmUVJjTWJrWG82clgzaDVYeXpWZjJGVUprenhOdjdnZ21ySnFPcGsxWG84MmwwLU40QjJyUzVGSDliRm42RklVbUFvVnNoZmg4OUVRaFU2eEJDN2FKQTlDeVZRWDluMFFYMjB6ZlgxVEpzWFQybVN5cG40QTdBMmJ5MUd0bnJkNEdDeE5Lb1F0U1Bld0hjUmRxYkZ5ZFE?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "O Cafezinho",
+      "tambem_em": [],
+      "publicado": "2026-12-18T21:25:00+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Família perde acesso à piscina de condomínio no Guarujá após ficar devendo taxas e o STJ põe limite à cobrança da dívida",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qelBqMG80SG5Ddk5jWlloeloyZk1SVFlVNUFRMG1MOXlPYUh3VFRPdTU5eDhSTnJvSjdoUElfZ1FKN2VZSG5sX09KOHl4ODdxVE8yUS1nVFprM2VwLWtqcjZaWmk0bkpXUUh4UmZ5eU5HZTRnNmsyZXp2aHE?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "Crusoé",
+      "tambem_em": [],
+      "publicado": "2026-12-18T12:48:00+00:00",
+      "pontos": 6.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 condominio (título)",
+        "+1 fonte Google Notícias: condomínio STJ"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
