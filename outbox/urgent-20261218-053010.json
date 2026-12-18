@@ -1,0 +1,43 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-18T05:30:10.029782-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2RqM0o4bVFib1lkMWVYQ1QtS21JQ2JiVDhJcjZMX215VVBDUWVuU0NablRBRjNocjhtZW45Y3pyNXAycWhfWkM2TXRoTHRNWlR5cnRhMHlsSlYycjFJTDFZbF90Wi00TWdFemdfeWh3MXllbjM1OG0yTlFuVTZZc05uYXVoeXlld0tGemhUVzgxdlFiUGVyOWJCUVVubGd0akI3NUZMVHlVMm9CdVpmNHo5dGhvekU0VnlwYWF3MENKMVFK?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "Agência Brasil",
+      "tambem_em": [
+        "Gazeta News Guarulhos",
+        "conexaoes.com.br",
+        "Diário Goianiense",
+        "Nova Era News",
+        "News Rondônia",
+        "Aliados Brasil",
+        "SBT News",
+        "Portal Revista Kdea 360",
+        "Vila Rica News",
+        "Paraíba dia a dia",
+        "Portal VV8",
+        "Portal News",
+        "Aratu On"
+      ],
+      "publicado": "2026-12-17T21:11:00+00:00",
+      "pontos": 41.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário",
+        "+26 em 14 fontes"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
