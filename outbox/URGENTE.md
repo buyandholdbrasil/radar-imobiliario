@@ -1,8 +1,6 @@
-# Último urgente: 17/12/2026 20:10:33 (horário de Brasília)
+# Último urgente: 17/12/2026 23:17:37 (horário de Brasília)
 
-Arquivo completo: `urgent-20261217-201033.json`.
+Arquivo completo: `urgent-20261217-231737.json`.
 
-- **Conselho do FGTS reduz juros do Minha Casa, Minha Vida e reajusta valor máximo de imóveis** ()
-  - Link: https://www.moneytimes.com.br/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-reajusta-valor-maximo-de-imoveis/
-- **Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe** ()
-  - Link: https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/
+- **Conselho do FGTS corta juros do Minha Casa, Minha Vida e eleva teto dos imóveis** (BPMoney)
+  - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmlsNU1kM0Zab3k5ZFBQUUVyVjNuVFItVE4za01ZcmVkb3N2ZUYwQ3VWSnl1NlRpX3RXaERKT1NMa2cxb0JfSS1FcVJEQlpBWGxXSGVCbzhWVGxZbG5kSzhaaTRxMDRuVnNra0dRMG43U0tfZmZuNlhjZnFJUncwSnE5TVo2WTVFOURFSTYyamZOR2JsdzFlQkhaYmdZQjJpMl9N?oc=5

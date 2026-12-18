@@ -1,0 +1,214 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-17T23:17:37.946578-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida para famílias com renda de até R$ 11 mil",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY25NQVBoMU4yUzV2RDBDXzlOeVExbERzVzR1a2t3QmEwLWxlSWFoNXh5ZnhJeU92RElEdVAyZS1Kb3l2b3AxTkcxcnZuLXlNeHNVdHAtVWNSbmVtSjE1eXd0NTFaWkhXeU9xZjdrUXNVRGZzR1ZjMTBEYjM4dno5bVFTeHFHMHZxcnJwNHVLaGYzNlhpRHRYSE0tT1Jfc1BQdDFLbkVzRDA4M3pZMXVDTXh5V3UwcTdNQzlGZm5KWURvUENKRXBVNEk3ZkljUzJF?oc=5",
+      "fonte": "Google Notícias: crédito imobiliário poupança SBPE",
+      "veiculo": "BH 24 Horas",
+      "tambem_em": [],
+      "publicado": "2026-12-17T23:52:41+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: crédito imobiliário poupança SBPE"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida reduz juros e aumenta limite para compra de imóveis",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbzZCVUEzcDJRTmc2cDFiVEoyWmZRLVZiamY5MkExN0gtWmtGSlBwYnVkS0hLaHBiS09KbTllbWp6TC1GdlpJZWNOSHJpNy1CVWo0eXVjTUR2ZFJnWWZXUUdnMmtSUG9Lc1RvSV9pZmtWek5ZT2RVVUc3MkpkSnV2b3lBT19rWnVtdl95TjJPOENOcElmVkxKaGpQNGViaWlwbHhtbHFB?oc=5",
+      "fonte": "Google Notícias: crédito imobiliário poupança SBPE",
+      "veiculo": "Agenda do Poder",
+      "tambem_em": [],
+      "publicado": "2026-12-17T22:18:00+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: crédito imobiliário poupança SBPE"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida Rural autoriza contratação de 190 moradias para famílias do Acre",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWIxdng2VWRRd2xuZVE0cjRwNVF3SlN2c0haM1BqU2M0V2ktT21MQWZDUTVPZ1NieVo0UHRhLWVPbUthN2NLS0JhYXhHUFZabldlcGRwc1VIUzdhdnJMLWJqNjN5ZldaWUhpUWM1RkNzLUpPbXhGYS1VT1RpRUdMYXh4YV9vQ29fM0laMWYyRE45VU5mMGoxZlBRZjc0b1RPX3JSZG5FbGNxRTRTcTRlN19mQTE?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Juruá Online",
+      "tambem_em": [
+        "Ecos da Notícia"
+      ],
+      "publicado": "2026-12-17T13:06:38+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "CXCO11 pode reter R$ 5,95 milhões em lucros; cotistas votam",
+      "link": "https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-cxco11-retem-lucros-votacao-cotistas",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [
+        "Suno - Investimentos Inteligentes"
+      ],
+      "publicado": "2026-12-17T21:02:36+00:00",
+      "pontos": 13.5,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+2 imovel (resumo)",
+        "+2 imoveis (resumo)",
+        "+3 fundo imobiliario (resumo)",
+        "+1.5 ganho de capital (resumo)",
+        "+1 fonte Funds Explorer",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O fundo imobiliário CXCO11, batizado Caixa Imóveis Corporativos, convocou uma assembleia geral extraordinária para que os cotistas decidam sobre a retenção de R$ 5,95 milhões em rendimentos do segundo semestre de 2026. O valor é fruto do ganho de capital líquido com a venda de um imóvel em Cascavel (PR), conforme edital divulgado nesta quarta-feira […] The post CXCO11 pode reter R$ 5,95 milhões em"
+    },
+    {
+      "titulo": "Quais os fundos imobiliários favoritos dos investidores? Veja ranking",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2Y0ZkNNam9jSUpuMTA1SkZpVmJKb3JMRkVBMmVtekh4LWE2U29lYVM3RUpOM20wMXRjZHhUTWtRUHI2SlhpNUdGXzZVMXNRaEVKQ1JfNUYwZkdueERUSlNSZ1psQmRJMUZLcExSYjItRkZvWUc3WjJ3NERCRExUZzUzejB4NjhfRmxoQjY2WGYxc1BTRE1jRWlSTmNBQV9pemVJR04tSzNfVnRKamNhS2dXNNIBuAFBVV95cUxPZVlVX0VPUnZfemxGZE9ZeFQyVnZWYkdJLXBlSXJITk9oWE1BSGxBeHBVbzQ5M21QVExxanJYUUdhLTgyLS1OeXZ1bEkzZnpnYm1oQlNjaENhNUlseXhUNVBCUE9Dal9UNkl6N2dwTVI1OVJBVWY4QjNybkV0WWdjQjBEVm9JVGFzUGphVVNDMGxQUUpvTEI1elJiNlNwRWRlTGdoTWo0YXdOS3pnN2R0OWRVWEpOcWVJ?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Investidor10",
+      "tambem_em": [],
+      "publicado": "2026-12-17T21:32:04+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundos imobiliarios (título)",
+        "+1 fonte Google Notícias: fundos imobiliários",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Quem recebe aluguel de quatro imóveis em 2026 pode precisar de CNPJ em 2027 conforme o total recebido ao longo do ano",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93RE1mbXRGWnUtem1OU2JIZUx5UUhXdFlOTXl3UDFDRm81ODZnQXVURWZyNVo2MWJOMXB0ZG1qZlN1RVRCOTBiMFRPemg3QnFXalZzMkxVLTZCdF9MQXZ5aUNaU2s2bzhrQ3c?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "www.brasileirao.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-17T20:36:23+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Ceagesp pode ter fundo imobiliário de R$ 180 milhões",
+      "link": "https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-ceagesp-sp",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-17T19:50:41+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+2 imoveis (resumo)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Funds Explorer"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O BNDES avalia lançar um fundo imobiliário para administrar imóveis da Ceagesp avaliados em R$ 180 milhões, no Estado de São Paulo, como forma de reduzir custos de manutenção e abrir espaço para investidores especializados. Sua carteira de 2027 pode estar pronta hoje à noite. Assine agora e em 15 minutos você vê quais ações […] The post Ceagesp pode ter fundo imobiliário de R$ 180 milhões appeared"
+    },
+    {
+      "titulo": "CRECI/SC se reúne com representantes do Uruguai e do Paraguai para abrir portas ao mercado imobiliário",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT050ODM0Z1FGQlVnZjFHX3FUZlNTSnlZV25JOFNhMS1YRFlFdGo1ZHZkMTBrTFNBTTg5WDJEakVqdW5NQ1lRMmxTb1VyRGhCTmZBbnppYTJuOWVxT2thZWF0SF95cGRDRnJGX042cFVmOTMzN0U1ZlpRVzFjLWdJeHBrQWpvcjRJTTl0Y09MY3hYWFlvVjd5VTZ5bGhjbTVzUzJOM2ZEV2lTTFdackU5UzBVUWhjc0MwSzNrakZ0cHpKTzgtVEVsQzN6QQ?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Agora Floripa",
+      "tambem_em": [],
+      "publicado": "2026-12-17T19:43:53+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Governo Lula amplia acesso à casa própria com juros menores e novos tetos no Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTFFEX2dNbUFPbUdub1podlJpdEpNY2lScjg5ai1XbGZJMFcxVzdDVEwyWjVGei1hY2Y4M09FcG1KRkhEelNiS0FlTFZSc1Q5WDlyR1dZR0RHeDBpMkJ6QWRKalRzcUt1NVh6Z1ZFVDRmZ2ltUUNpUlg3R1pTN3B2SlduWERLNVN6OFVzRlUwNEFzZXA5QzQ0QzR3Z1BRMUhtZ3JsVWtrMTRMMk5yN3pzN04waVNkUG1NY2xpWDNmUmJrWG1UcGxDZ0ZFalVoVElfUmN6cDJJMVh5MjRu?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Plantão Brasil",
+      "tambem_em": [],
+      "publicado": "2026-12-17T19:32:31+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Aluguel social para mulheres vítimas de violência tem regras atualizadas",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPclc2Z0RvR0RqZ25MU3VhMFpmdU43dmVRVUhqZXhJTGVxS0ZLX3JMVnFLdHR1SGVhbzY1TXhlZTJ3T2pYRVA4bjFmcGU3eGEwX2lhRXVTQzN1bzYySmhVSHN4c1VpVUY0V2tMVlFpSmp2bm56b2FkTUZ6WnhNcWExdmlpZU1jRVlYeWJTQzZHRVFScXpyRjBneUVjUGtFVHR5TUNveDRwVDhqUUUzbmxtSHpySXIzcGdXVXlVQkI0akVNdUpyQlNwMkthdnF2ZlJGX1VvNTZvbl9sd9IB3wFBVV95cUxQM1EzWTNHWkQ2NnZVOGVOUjZsYU91a0xvSWtlSUN6czNaUm5rY2VZY0VvN1dwaWlaM3ZsQXFlZ05Pb3hrUGkxa0lvVkk5RTlxR0ZyTkh0QWxuZS16MC1zQ2xiYm9iR05hWjEzVE5GdHVfSGItVVJ4X0dIRXdHbFVhcG9MU2dJT1Bqc1kyUkJkME0zbjEtWjNzRmtZZXFnSUJ6b09YdzVrNnZ0ZnFWdXFuMjVJWHQ4UWgwWVlxUUZ5RXYwa2dreGRQNFdHN0VVQmZvRlRoWHpqMTZSMVhMWi1Z?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Correio Braziliense",
+      "tambem_em": [
+        "Agência Brasília"
+      ],
+      "publicado": "2026-12-17T19:07:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 em 2 fontes",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
