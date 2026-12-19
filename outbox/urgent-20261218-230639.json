@@ -1,0 +1,26 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-18T23:06:39.593257-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "DIRR3 - Direcional Engenharia - Resultados, Dividendos, Cotação e Indicadores",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yLUR1Zi1uMGhwMXlYWk5EckFXMVBMMk8xb0FxS3N2TlRLNlVyM1dDVEdpd0Y3MnVoV3RkTVJBVUZuSlA0U2d5NTdjQzl0Qm8ycEE?oc=5",
+      "fonte": "Google Notícias: Direcional Engenharia",
+      "veiculo": "Investidor10",
+      "tambem_em": [],
+      "publicado": "2026-12-18T23:10:40+00:00",
+      "pontos": 7.0,
+      "motivos": [
+        "URGENTE: Grande notícia de incorporadora",
+        "+6 direcional (título)",
+        "+1 fonte Google Notícias: Direcional Engenharia"
+      ],
+      "urgente": true,
+      "regra_urgente": "Grande notícia de incorporadora",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
