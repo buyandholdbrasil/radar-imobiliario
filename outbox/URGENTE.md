@@ -1,6 +1,6 @@
-# Último urgente: 19/12/2026 04:47:13 (horário de Brasília)
+# Último urgente: 19/12/2026 10:37:53 (horário de Brasília)
 
-Arquivo completo: `urgent-20261219-044713.json`.
+Arquivo completo: `urgent-20261219-103753.json`.
 
-- **FGTS muda regras do Minha Casa, Minha Vida e mexe no bolso** (O Republicano)
-  - Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxPTmhkREJtazM2aU51aGFVVzJsc1NNV2x0a0hEU09JWEZiT3JMbU45NEtUWTg5Q1VZc05kM1B3bzdYQ3A4QUcySU9vYlExSndtU1FzSGRIaFM2LUFlY21FNGpicmRmNGd0eDF4QmFtT1RuWVBWZ1BIdXJkbVdET2RWVmFqZ0NYdDZqMW1EalhfNk5DV3g0SVl2OU9DVEhiUzlNREN1LTQ0MNIBrAFBVV95cUxNelRTRjh3SUFJNXF5NkZGY2NCNDRjcEZPaWNyNmdTMS1iSE5OVWJoOTJwOUVuVjlrbkp2QmlNZ2gtUEVYc2dQZXlwSFd2ZkU1V2Rwa2w1NUxNVmJJTk0xQ1oySHhYYko4dHVGU3RoSVkxVkhZVXpCWGFHSXJrQ2VZdnIxQnJVbV9ubkQwbE5HSmY0QUtJR01UbXY4dnVzTGRkTVNEdGdLcnRRXzNl?oc=5
+- **Minha Casa, Minha Vida tem juros de 7,5% aprovados para a Faixa 3 e novo teto de até R$ 290 mil para imóveis das faixas 1 e 2** (FDR - Terra)
+  - Link: https://news.google.com/rss/articles/CBMikAJBVV95cUxPeWZsdkJmRW5uVXJ6V041cVUxM3g3SnFpMUM3Q0xabjhseTJBYlN1cEkyc0hTa2Z5OVppTzFaWENoV0tZUDdTY3ppQUNkaktkeDY1MU1KTnZHa2F0dXVtNGRqdkZFaUQtaThTN1VVbF9ORk1Ca1RQUUl5YmlBM3Z1YjBwNnNZbWU0S05oMjBfb254blZ4MWh2R1ZRTmU1bEExb1BncnRYdGhDZDhjaWRiOEsza01fZ0ZrSXlzVE9aTnZJUjNoRlg2aHkwUTN0WE5xdlFDc0psMFFtanU3RWxTMUlqZi0tNTdQYzVqWjc2X0tYWTY0ZHU4eW9WRks1NEkwcWl1b2h2Qjhkd0VmMmdlLQ?oc=5
