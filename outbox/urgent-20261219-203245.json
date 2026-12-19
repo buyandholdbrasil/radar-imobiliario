@@ -1,0 +1,27 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-19T20:32:45.673202-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "A taxa do condomínio fica em atraso, as crianças querem ir à piscina e uma decisão do STJ esclarece o que o síndico pode fazer",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ZHB1Wm0zckNRWDkzTEF0d1ZxRHBYNWJpMWkzUWF2d2RCV1JIQU1MMG1MQU5pQTN5WUxBNkIzRm1UVV9HVUU5WUhlektyaFktRVZWdVVVWlh2T19KMGhPQ3hwSDhHSGlaMWJ3eElNX1k?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "brasileirao.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-19T20:23:31+00:00",
+      "pontos": 10.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 condominio (título)",
+        "+4 sindico (título)",
+        "+1 fonte Google Notícias: condomínio STJ"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
