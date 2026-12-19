@@ -1,0 +1,28 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-19T10:37:53.396072-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Minha Casa, Minha Vida tem juros de 7,5% aprovados para a Faixa 3 e novo teto de até R$ 290 mil para imóveis das faixas 1 e 2",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeWZsdkJmRW5uVXJ6V041cVUxM3g3SnFpMUM3Q0xabjhseTJBYlN1cEkyc0hTa2Z5OVppTzFaWENoV0tZUDdTY3ppQUNkaktkeDY1MU1KTnZHa2F0dXVtNGRqdkZFaUQtaThTN1VVbF9ORk1Ca1RQUUl5YmlBM3Z1YjBwNnNZbWU0S05oMjBfb254blZ4MWh2R1ZRTmU1bEExb1BncnRYdGhDZDhjaWRiOEsza01fZ0ZrSXlzVE9aTnZJUjNoRlg2aHkwUTN0WE5xdlFDc0psMFFtanU3RWxTMUlqZi0tNTdQYzVqWjc2X0tYWTY0ZHU4eW9WRks1NEkwcWl1b2h2Qjhkd0VmMmdlLQ?oc=5",
+      "fonte": "Google Notícias: Selic imóveis",
+      "veiculo": "FDR - Terra",
+      "tambem_em": [],
+      "publicado": "2026-12-19T01:00:53+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Selic imóveis"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
