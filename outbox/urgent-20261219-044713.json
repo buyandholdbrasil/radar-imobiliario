@@ -1,0 +1,27 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-19T04:47:13.804235-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "FGTS muda regras do Minha Casa, Minha Vida e mexe no bolso",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTmhkREJtazM2aU51aGFVVzJsc1NNV2x0a0hEU09JWEZiT3JMbU45NEtUWTg5Q1VZc05kM1B3bzdYQ3A4QUcySU9vYlExSndtU1FzSGRIaFM2LUFlY21FNGpicmRmNGd0eDF4QmFtT1RuWVBWZ1BIdXJkbVdET2RWVmFqZ0NYdDZqMW1EalhfNk5DV3g0SVl2OU9DVEhiUzlNREN1LTQ0MNIBrAFBVV95cUxNelRTRjh3SUFJNXF5NkZGY2NCNDRjcEZPaWNyNmdTMS1iSE5OVWJoOTJwOUVuVjlrbkp2QmlNZ2gtUEVYc2dQZXlwSFd2ZkU1V2Rwa2w1NUxNVmJJTk0xQ1oySHhYYko4dHVGU3RoSVkxVkhZVXpCWGFHSXJrQ2VZdnIxQnJVbV9ubkQwbE5HSmY0QUtJR01UbXY4dnVzTGRkTVNEdGdLcnRRXzNl?oc=5",
+      "fonte": "Google Notícias: Abrainc",
+      "veiculo": "O Republicano",
+      "tambem_em": [],
+      "publicado": "2026-12-18T16:00:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+1 fonte Google Notícias: Abrainc"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
