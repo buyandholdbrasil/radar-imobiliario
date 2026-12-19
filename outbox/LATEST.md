@@ -1,55 +1,55 @@
-# Último lote: 19/12/2026 14:54 (horário de Brasília)
+# Último lote: 19/12/2026 17:39 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261219-145445.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261219-173947.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Reforma tributária sem juridiquês: o que muda no aluguel, no Pix, no cartão e no empréstimo a partir de 2027**
-   - Fonte: Painel Político · publicado 19/12 09:58 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1dFeHlfWEJTZmY3SEo5cF81Y0E1c2xPcnRhVERrc0F0NFk3NTZPd2FJSG1Zdy1ncUF6cVZraDNZcVVXUkZNeXZ0REthb2FLRzgwWXo4Q1Y0bjhNbDBjekg1UUZwWEdpRUNlR2RjNzhodlNFRm1mcWIydGU5ZFo0MThER0hROTBUcThhcjlRcGI?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +3 reforma tributaria (título); +1 fonte Google Notícias: reforma tributária imóveis
+1. **Aluguel por aplicativo pressiona locação residencial e diminui oferta de imóveis**
+   - Fonte: A TARDE · publicado 19/12 09:16 · **17 pontos**
+   - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWw5a1JHeEhVdm9LTjRTc1pxTHJvR0dQTzhSMjhjM082dDc3WjdEV0w2amduUXRRdW9icllBUnFGODRVOC1TR0p4NjlWMHR4WWhQdFR0SnVUdko1Q0JudDk5QXNKRjBKSlRpR3JiQ3FMaHUtRHg4Ylk5UmlQMmc3RGpwSlZnU083dV8wZ1BOVEsxQVN0NjJ0dnNYZmVtbEJqaUdONUU3UTlfbENwRFBTbGFaM3NweHRtQmE4cFZuRdIBxwFBVV95cUxQa09ZOElMUHJKQmx1azBtVzRBdE5wLTV6RXp0SFA2Q1NRQVZTN0RvVmxpS1pGNGhiOXpWMkZPd1lsc3pXV2VVX3dxYnVXcEh6c0VrME9LRmZXTlBtd192eVVOdDRrSXpONngxOUNuQkctTkhodFZIMkxMQi1ncjBTaDJ5Q3BpVnozb2hiLTcyZVc1bFRfVEEwYWJjNnU1UldzN3hmR01fTk84LWE5U2p5cVJlN3ZwZG1pYWtzY0IwNWQtY29lcWxR?oc=5
+   - Por quê: +4 imoveis (título); +5 aluguel (título); +3 alugue (título); +4 locacao (título); +1 fonte Google Notícias: mercado imobiliário
 
-2. **BRCR11 tem yield de 11,30%, alcança aluguel recorde e revela novidades**
-   - Fonte: Fiis · publicado 19/12 14:30 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxNYXVReGxuYVdxc281LXdVckdNN05IenJHaV9aLVpFTUdPOS1CR0JCdklVTXl0a0NJdDR1ekV5bXk2WkE2bVM4ZGUyaC1hM3kzTFZ4bXB5U0N1Ml9McGJQNVczWUZsWld1N3JjOWFYUWwxeXFUWnNCOEZoOFF5eUdRYWxwWl9tSjA?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: fundos imobiliários; +2 recente
+2. **Minha Casa, Minha Vida terá juros menores e aumento no valor máximo dos imóveis financiados**
+   - Fonte: Impactto News · publicado 19/12 14:17 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxOSGpraUJaRU5oX1FQcG5hVmQ4VjdaVnFVbWF6YUpDTmJlTFpEYVpFQWx1SDlLNmFZdlZCcW9Tb0t6aC1XZ1JCazNsQTJtSmxTTW9rcGFDbU5FcVJZT1RPTUszNzJHcnFBWFRUdDVqRjAxeUFULVN6VklkSi1WeXN4UjFpaG9ZbzJRUmo3WG5PNzNDWWQzLV9HeW9ndHJ4Q1REV0hXQWczR0hYYS1WUVpjVkZlbGdVU1ZyalVlUF8tbUo1RUF6d3MyVXJFMU95QXM?oc=5
+   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-3. **Fundo imobiliário convoca investidores a integralizarem 58,8 mil cotas**
-   - Fonte: Suno - Investimentos Inteligentes · publicado 19/12 12:10 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE81QU5jV2hPb2dFZFJHemlRRDJtcnFlRWpEcy1fUVl3eFE0SnItajV5OTk1WGp6elBjZTZ3dmIxY09iOVdRMXBRcFRQbUtrbVBEUnBNbllJMWI0Q09RUE5WWWVBZ01namR6UXVucWJxc3NVbFUxS20xRElmYXFjUFnSAYQBQVVfeXFMUDBMUFo4TWsxZHI4engzUmEyUmNUZHRDNnBnNEVDd2RQX3ZRZEhzSm9tdEd4M1owWVZzTXVKRHl2QXBGYmhJYTQtVmc1RThPNUFrd0hta0QyTU1LRUNLanFRRVZCZkNLTkxna1VjQnJrMXljQ1ZuREFHVHVxR0k4WGNpUUdF?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundo imobiliario (título); +1 fonte Google Notícias: fundos imobiliários
+3. **Mercado imobiliário registra alta e construtora catarinense amplia planos de expansão**
+   - Fonte: ND Mais · publicado 19/12 12:30 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3BmOXd2TldxZFkyRElFYUpyVThleUlJQTc3SlZCcHpmU2xzSnZYTVRVMW5QcWdpbmI4YU1qNF9hSkNHNFJkMzVUbVZ3LUlCUHlfaW44dm9kbFBlSXg0UEpPNmJnRUViSUpVSTF0RUxYdUlWYjF4LXoyUzd5OTVIWEhhRmV6c2RqNGdZNXAtd29RVWw2amFiUG9JcGR1SHVrY3lfcWRiQ09ERGpjQmVKaVluOGM?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +4 construtora (título); +1 fonte Google Notícias: mercado imobiliário
 
-4. **ITBI nas holdings imobiliárias: quem pagou poderá receber de volta?**
-   - Fonte: Estadão · publicado 19/12 08:30 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxOUjNtdXZPRXU1UXBWa01SaV9vZzluUVE0YkZQOWlwVmhmNmxqR3RWbzlmODFwWU5rUTFLNXJ5al9FNV9tdFdSWmREbWlLNkxHYkhJM2hBUDJlbDBFZE1VNDFiTWN0VTFwLThMMTFaUlJBYkRFYktRbXV0OGh6bjJ1ODRocWhRal9YQVcxVE91MzdUanJsNk5xZHhtTmhHaVFRcGk3Y0VlSWgyTVhySzlaQnRTR0I1NklYY0HSAb8BQVVfeXFMTTVaWUw2MHNSSTlwQkFqelhjNkc0dmNRbVhMRUFYWFFlM05OUlh5U29TMGFOOFdILUc2V0pLVlE3TGpnZjR3Z0ZTbmpxU2ZPbEt5dFQ5VUtrcjZkTlJwNi1XUS1wdTVqTXYtUXNCNElDdEptOUx6bXhONElld1B5WGNSU2dDNjN4ZVFiZDczVFNCNWNudURoa0VzdEs1bkV2MUJVU2xsR3drWkRULUFlRVdFb01IeVJaNkFPZ0NmejQ?oc=5
-   - Por quê: +4 imobiliari (título); +6 itbi (título); +1 fonte Google Notícias: reforma tributária imóveis
+4. **Venda de imóveis dispara e movimenta mercado imobiliário no Vale do Paraíba**
+   - Fonte: Portal AquiVale · publicado 19/12 10:00 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdGRId3JpX19UWkJhbmRPOVRrdE05NXowNjNUb3dRbW5QZG8tS1d5aUNkSTBmM3JzcXduNGd1dDJOb09qT18ydG11Smc2RG40R0otejI2WldpZE5fOFhtRlpvMmRJUmpmZnRycmxWM1ZJNzRxOTZRZUh6SXVuTXBwekRlbE9ndlVMb3hJUE8xcU50eVNPV0U5N3czSTZzeTlfMkdELTRiSHY?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +4 imoveis (título); +1 fonte Google Notícias: mercado imobiliário
 
-5. **Perdas com fundos imobiliários: saiba como evitá-las e investir seu dinheiro da melhor forma**
-   - Fonte: A Tribuna · publicado 19/12 06:36 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMG14WDQtRFJIby1ISnF3SGIzTU5sTDhDVjFvbTNPaGJ2ZnVtM0hQSEloenVkaFppUlNXNWFzT3cyX2wxVjJPamR5d3ZhSDF2U1BPbDdDUk9Ka3lrVXItdDgzRndTcGhCU0YxcWd1WGFPY1lNTEdoVEdYNDR2VWtNSXlRVTAwclNFcTRnWE44a3BaeDhGYWJpQ09xMC1NcEVMOEJ5cC13S19qdUdLU2ZuU2tlUGhQNDBwRHJ6N2JJaGFZbU9zbHoxM3FUa2Rza0ctMXd3TE5XNlNNM28xeUR4VWV4N2kzdw?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +1 fonte Google Notícias: fundos imobiliários
+5. **Juros do Minha Casa, Minha Vida caem para a classe média e imóveis de até R$ 600 mil entram na regra**
+   - Fonte: Por Dentro de Tudo · publicado 18/12 17:50 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxORU40MG1Remp1ZUNFLW5Ick5TbU5hTE5GRFJSSHIzUDN0RUVFWjJaa28zZ1BGZmFYMkVPcEJqZ1JMNGJjWUtIYU51NVJDcmozMlRLWFVNSHJkcGloWG8tc01yeFdKWU4ydXI5X1FOVzhzQkZ1ZEYzdjh6NFBRTUk0RURKOHVYT190QV9TUWVIWXpIbTlyU2VubEZ4TEowY08wVHRKUTBObUU4T0tnNnBhT2EteDAyeTllWXdqaEdLVGFzWFhKNHcxOXFn?oc=5
+   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-6. **Minha Casa Minha Vida 2026 muda faixas de renda e juros** **[URGENTE]**
-   - Fonte: Mix Vale · publicado 18/12 14:38 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPekdoTTJuQ1kzUzdyMHRLTy12T1h4S2R4TTBJOHlibi1xUVNTRF9WSi1TMVRsVmFpR2swbkh1TGw4MEdiNWFzTFpnVTN4Z2EzS1Rkc3FIWWhCRHVwVUVvbVVrVUZ2SF9KdEUyclhwbWhRcG40a205MnNmV1dIYzk3UTQ0WGp4UmdZeC1jSzVXTzdEQ2ZEZnZaWndR?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: financiamento imobiliário
+6. **Lula projeta expansão do Minha Casa, Minha Vida e Washington destaca 15 mil moradias no Piauí**
+   - Fonte: 180graus · publicado 19/12 17:09 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxQMGFuWGlGRUJWWThlOEo1VEh2WG01dXd3N0VzV1ZMMlJkUmg5RDZWNS01aWR1SEdlenlVWFZOcnEyQUhIZVVxbUpJZ3gtRE8xMnV0bFR5WW9Fb3NuQ3I0UVU2WW9reVNDYWFyMjg1d0J2U002cHEyVzk0VkFrZkF5aERJVHlMcXVmZEx1SmFWR1pjTW9aNWVjN2FRdWlxWnB4SXFTWGxsV21kcFZaUHB6V0xpN1NyVlRBY0dPMWp6T2tDLVJ2?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
 
-7. **Famílias com renda de até R$ 13 mil terão juros reduzidos no Minha Casa, Minha Vida** **[URGENTE]**
-   - Fonte: Diário do Comércio · publicado 18/12 12:16 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2RjTGs2SmNRZ250c2R3cktqSThlZ0N6LXI5b3JOU0tJZmhFdmtNSmY3SEhQMXM3YjFqQWg3X3hubmc3TmdkMm85ZzFidjAyY19QMEhFRDFRS1hHYjgzbkdDTlY0UmFYZW5PcmlWeE5jdjkwTUpGV3I0aHdHeDZiU1d0ZjNxVDA5d01zMFlsOVRGTldBc3dsU3hKVUhQc1VJV0pVUHVKcGFFNHplal9BaHNVTHlCUmttck1MNUZB?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: financiamento imobiliário
+7. **Antigo terreno industrial de 26 mil m² em São Paulo é descontaminado e deve receber moradias do Minha Casa, Minha Vida**
+   - Fonte: O Antagonista · publicado 19/12 13:43 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNVdNc0p1OEpmTjZqOWVlRmRvaHhHOUhfYWtTU0hHWnV1WGpFNi1Ra1FnWU1pMkVDRVp6bDdVYVY3VDVtb1FZdDIweE5mOGFiWnRTT1F0bTF1a1VvTm9mX25EMi13VzdfY0xiUnJaU3MxX2t6aUhWMmlPakRSa2JJbTN0cGkxcGNSLVpwb1JBamZaY244clVDSUwzc2g0Q3dlY1JUd1lwQlp0eE1XLXI0VVUyVXd0WVFSc0hfbnBRQ3h3aUZ3X19TbXJDMFBEWW9UaWtpWWtIV0YtTExTRU5Qa1pUbXFnY1dFRUtoT0hCdzBPSzhjMkVFR2R3?oc=5
+   - Por quê: +3 moradia (título); +2 terreno (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: mercado imobiliário
 
-8. **Porteiro não é vigilante: Lei define limites da segurança em condomínios e alerta síndicos e moradores**
-   - Fonte: Jornal Grande Bahia · publicado 19/12 08:00 · **10 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdF9YbUI2b0ZpcGtpeUJtU1VQX3drbXR1ZjBuQ0FRa3FLeHJzQ1c1R0R3aXZ1NWRxRzN2cTlXZ2t0ZDI2STB3ZGNtb09jYVJ4c0pnZl9pM0gzbGJLMHRGV1hMd2RSQldzWTNvcEJzVnZLcE1LWXVQMW15Vl9TdlluNnFmdm1obFBEbWJjbGVrWklwOE9JMWdLNldLb21uNDRUc1RZLXhmVk1GenJYMURYZ0p5TGdyalZiWGVYSGk2enhVOUMtQkFFZHF3LVpscW0wY3FySDV0N2JWaWc?oc=5
-   - Por quê: +5 condominio (título); +4 sindico (título); +1 fonte Google Notícias: Direcional Engenharia
+8. **Valor: BC é favorável a adiar regras do crédito imobiliário**
+   - Fonte: Let's Money · publicado 19/12 10:44 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWljYklZdHBYVHlVR0UySUwyWjVGSjdCNy1LM3RuV2FnWE15UkUyZ3J1NzdSYUZaQWRMaEEzQWJueTJYejluZ2JpSzRSbWZwU0lzNU5IWW8xUThXbmdsWEJXYkotbzlaalRZdTV6M0VmTGwta2NwNjF5NzN5VjRvMEVSdkJWQTU3dmpkUTN3?oc=5
+   - Por quê: +4 imobiliari (título); +8 credito imobiliario (título); +1 fonte Google Notícias: Selic imóveis
 
-9. **Venda de imóveis em 2027: o que muda na tributação e quando vale a pena fazer uma avaliação imobiliária**
-   - Fonte: Olhar Direto · publicado 19/12 11:04 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSmc3eWFiZXoyRFJQWDVqck0xR2NxX1htaXRwRW1UWGZ3Q0pVSWFUNDBXazZlNmwySjlnR1djWFhpbXRqdXpjSkcxaWRlYmVGMnp3a1BZa2JkQ3U2b2wyQUlRcDhFd2pJalJzZWpzaVRvckJ5OE1aWnNPQ0RKS1R2OFQ5NDZnQ1NEWFBDOUd5V3R3X2JfMTFEMGZGWHp4dUFEVm11Z05ESTA5YkRfbHVuMzR4cjYyOGZrbmNnM2lkR0hjM3NmbUtqTWJacnA1SHlQZ3IzQlctRl8?oc=5
-   - Por quê: +4 imobiliari (título); +4 imoveis (título); +1 fonte Google Notícias: reforma tributária imóveis
+9. **Feirão Casa Paulista prevê 618 cartas de crédito imobiliário**
+   - Fonte: Jornal Diário do Povo · publicado 19/12 09:18 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3dTNmVFRVFKRHJ6YmRBWVBocS1TTTJQb1RRSnBFWmxtSWZzUGVEWmZLQi04ek9qVXFpOG9KaEZoMGlzOTRlMnlxb01WcS10b3BwbFNyLXJjZENmTTh2VlZkUmFicWNMazJmZWRkVlZ5Qm50ZjBkU2UtV1JYeVVmS0pzMlBQX2Z4TmozREdZZks1X0ctM2kzVktneXdWV0hmcWRaUkpnYWU3Zw?oc=5
+   - Por quê: +4 imobiliari (título); +8 credito imobiliario (título); +1 fonte Google Notícias: financiamento imobiliário
 
-10. **JHSF conclui venda de R$ 5,2 bilhões e mira desenvolvimento imobiliário com potencial de R$ 28 bilhões**
-   - Fonte: revistabusiness.com.br · publicado 19/12 08:55 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2NTWUQxWkV6dG1rSVhqY1ctdWlMaEJlX2ZISDVnY0F4Ykt0SDF2aUtaa0hJclpIbDViMkNmTmxBMVA0YkxZN2JoMHJOTTJrVXBMUmtmdlpjNjFuUnhNREsyZ0xidDhmcDEyRC04aGZEX0p6TWpyNkpIbnpBQzVFaUlOYUlEUjEybElZUW54QzRGMGE3V3NKTTJfRkpnVTE0MlVseVgwNk9lcWV5MjZoRkZJOFpDclI1cDZTNEpLcGVSUVdlMU1GTHR1Z01nWEpjYmJocHNuMDZLQQ?oc=5
-   - Por quê: +4 imobiliari (título); +4 jhsf (título); +1 fonte Google Notícias: fundos imobiliários
+10. **Lula acompanha entrega de 196 moradias em São Bernardo e de outras 2.254 unidades pelo Minha Casa, Minha Vida**
+   - Fonte: BH 24 Horas · publicado 19/12 11:03 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWkFQdERUY21sa0VzeGpKdnUzRDRDMS1nMkI4ZzhLc3Via2Z6c2RSSWNuUGlXZ0haM1VOMG1PSjNXLVYzX2pqT3M3SE5KTnJqQ2xGelNTZWpBdzNNMjdteXFDQ3F5N2hqeTRIUlhlU2N4LVlodWp5V0lndU1vd2pTMFhoRGxHTzB4WWF6X3Qxcmdnci1ka09fbEFkazlFS1k0NVBLQVY0bWVFMU9PS3F5Qk9Ba2JQWHB1V0NHbmZXQldzN0N0YkdRMFo4bWttTWllR1pqVmQzenVKaUE?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
