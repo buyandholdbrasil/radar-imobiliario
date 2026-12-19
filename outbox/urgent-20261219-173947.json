@@ -1,0 +1,26 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-19T17:39:47.813097-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Agehab e Caixa formalizam alteração em acordo do Minha Casa, Minha Vida | Notícias de Campo Grande e MS",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXpsOWhDdFV4RkxPZXN2cWh1RzBVT1F5d3JkUnpXUVhiM2RBUVppNzFCWTF2RHUxY1M5bDUzQ2hLdndvbWFvT01sVGxsZEtrOS1OSWt2Y1dnc0l2VXhUY25oRWRmV1gtYWNrX1FFSGs2cFRLUHNtSGtiRzhWNkN3T09SYWNBelZCbzR3WlZFLXBYNEpnQ3ozTWJYcFlrdldCVkJCLUwtX1MyeVZ3RDhIOUJUbVJDeUVnd2VTWXlkRWZiQXFGM0JXd3VHbUlSWVE3?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "capitalnews.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-19T12:50:34+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
