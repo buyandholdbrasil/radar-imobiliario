@@ -1,6 +1,6 @@
-# Último urgente: 18/12/2026 23:06:39 (horário de Brasília)
+# Último urgente: 19/12/2026 04:47:13 (horário de Brasília)
 
-Arquivo completo: `urgent-20261218-230639.json`.
+Arquivo completo: `urgent-20261219-044713.json`.
 
-- **DIRR3 - Direcional Engenharia - Resultados, Dividendos, Cotação e Indicadores** (Investidor10)
-  - Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yLUR1Zi1uMGhwMXlYWk5EckFXMVBMMk8xb0FxS3N2TlRLNlVyM1dDVEdpd0Y3MnVoV3RkTVJBVUZuSlA0U2d5NTdjQzl0Qm8ycEE?oc=5
+- **FGTS muda regras do Minha Casa, Minha Vida e mexe no bolso** (O Republicano)
+  - Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxPTmhkREJtazM2aU51aGFVVzJsc1NNV2x0a0hEU09JWEZiT3JMbU45NEtUWTg5Q1VZc05kM1B3bzdYQ3A4QUcySU9vYlExSndtU1FzSGRIaFM2LUFlY21FNGpicmRmNGd0eDF4QmFtT1RuWVBWZ1BIdXJkbVdET2RWVmFqZ0NYdDZqMW1EalhfNk5DV3g0SVl2OU9DVEhiUzlNREN1LTQ0MNIBrAFBVV95cUxNelRTRjh3SUFJNXF5NkZGY2NCNDRjcEZPaWNyNmdTMS1iSE5OVWJoOTJwOUVuVjlrbkp2QmlNZ2gtUEVYc2dQZXlwSFd2ZkU1V2Rwa2w1NUxNVmJJTk0xQ1oySHhYYko4dHVGU3RoSVkxVkhZVXpCWGFHSXJrQ2VZdnIxQnJVbV9ubkQwbE5HSmY0QUtJR01UbXY4dnVzTGRkTVNEdGdLcnRRXzNl?oc=5

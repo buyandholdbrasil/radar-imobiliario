@@ -1,0 +1,206 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-19T04:47:13.804235-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "“É o mais importante programa habitacional da história desse país”, diz Lula na entrega de 2.254 moradias do Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxONFZUNjVQd3dPWUVVWHZ6SWNWTXFVdWt5ejdpX0kyT1FZLTJrdEdtVjdtU0ppblVjbU80X2h6UnczX3FCcTBtcTNuNkh6YVBLeUx2Ry00TnhfRUNYOHppQnNoUkhNdzdaQ2dnZVpuQ2ljaGhaMW96NkRSbWNwOVdGRkZIdHYxcWRNN0poZzVVbS1nSzhtWUNNbVUwdEkyMUlYc3NtNTBMd0d3S2tGdWd2N1d1TVlPN3IybGIyTm1MRnN2SC1uemhjSGJXTWZNczEzOHVVbExkb0d1X1ZVS2tLV21uSjY4T3h4bWVveGFsVFk0MFZxb3VzTXU4SVppUm5IQ1dtM04yUlpfSzNmTXI3VUp5WkpkZTJDYW1fWS1NdU5QZTJrQU9JSHlhTWFOaW83?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Governo Federal",
+      "tambem_em": [],
+      "publicado": "2026-12-18T22:46:24+00:00",
+      "pontos": 16.0,
+      "motivos": [
+        "+4 habitacional (título)",
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Ministério das Cidades entrega 87 moradias do Minha Casa, Minha Vida Rural em Cametá e Igarapé-Miri, no Pará",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcEpjM0pJcTkxcFgtRWJKcGltQ2VYSUZxc2FGeVFYX1diVVhIdGZKY2NtRDljVnRCaFo5TEplWkNPWnlicFY1ZUVwelgta05TZ0hYQjBVUDFRUDhDSkwwRzNva0pVOEtkbkgtMlgzRHc3Z1plZzBQY1BVdzluUmdLZWFtcl9JTnJEY3pNS0JyTkxjcWowaVh6TW1meGZJTHNLUE9lQkxhNmI5emtTaUJvOXlzTEFrUkl1b05yVDJUc2VSVEpTVTl1NWYwdUNuNkk?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "plantaonews.com.br",
+      "tambem_em": [
+        "www.gov.br"
+      ],
+      "publicado": "2026-12-19T01:42:36+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Registro de imóvel: construção civil e cartórios entram em acordo",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDVya3FYdDdOUUhEU2gwWDE4b09ua3BNLUR1MGF6WUdCNTZJREw0aWRJQUZVZlI4clltbmdLNEtWSlNBakZtLVdBdUNQNjhnMDFQYU5TRmd3T2Q4MWdmYW5zR0ZIMHdoeldtQzBKUmJlYm0zWWtvRVp2WWwtd0RHSWVwNE9sNVhKV1N0SFZEYWg0N0F2U0t4X0lIUVJQUTdzQXdkNWNhSDBfTGJmRGhtUUVwdjBzZw?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "A Gazeta",
+      "tambem_em": [],
+      "publicado": "2026-12-19T06:00:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+4 construcao civil (título)",
+        "+2 cartorio (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "IFIX sobe na sexta-feira, mas acumula queda na semana",
+      "link": "https://www.fundsexplorer.com.br/noticias/ifix-sobe-sexta-recr11-dispara",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [
+        "Suno - Investimentos Inteligentes"
+      ],
+      "publicado": "2026-12-18T22:17:42+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+3 fundos imobiliarios (resumo)",
+        "+5 ifix (título)",
+        "+1 fonte Funds Explorer",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O IFIX fechou a sessão desta sexta-feira (18) aos 3.468,77 pontos, com alta de 1,27%, impulsionado principalmente pelo RECR11 (REC Recebíveis Imobiliários), que disparou 11,92% após o cancelamento de uma emissão de cotas. Apesar do avanço diário, o índice de fundos imobiliários encerrou a semana com perda acumulada de 1,08%. Perguntas frequentes sobre o IFIX […] The post IFIX sobe na sexta-feira, "
+    },
+    {
+      "titulo": "Governo reduz juros do programa Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjdwMnRhZWtBMjJIbkpLZUpZeUF6ZTVXOHRFVDN0QUtIeWlnMGhBcGxvVHI4RUxXWW16MXo0UFpta0FhT0lyYzFYbE1iSDNEV0c3Z2d5VXIwMXlCX0lJNTZaTzgzT21Td1hzSmgxT09MSEJVMVJ4SU1Ga1RORldBemxKLVRwaU0?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Hora do Povo",
+      "tambem_em": [],
+      "publicado": "2026-12-18T21:59:22+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "BRM Asset lança fundo imobiliário de tijolo e fecha compras; veja",
+      "link": "https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-brm-renda-imobiliaria-shoppings",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-18T20:20:13+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundo imobiliario (título)",
+        "+2 fii (resumo)",
+        "+1 fonte Funds Explorer"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O fundo imobiliário BRM Renda Imobiliária FII (BRMR11), gerido pela BRM Asset, encerrou na segunda-feira (14) sua primeira oferta de cotas, captando R$ 340,6 milhões, principalmente de family offices e investidores institucionais. Parte dos recursos já foi usada na compra de participações minoritárias em quatro shopping centers administrados pela Terral Shopping Centers, em Goiás e […] The post BR"
+    },
+    {
+      "titulo": "FII de logística sobe contrato de aluguel com Heineken em 35%",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1Nsby1PS19kajJuSVVmVkt0RTVnMktYMXoyTkh6UF8tbTNPM243SUF6cnpGa3VlMkUydHVmVnVTM0hIVFBqRk1VdlAzelFhZzZvWm01UllocVppbUlwTFVRQW0tUWhsREZDWDBmaEVUeDA4UXJMOS1LaVlETWxlWWo4aHplSFNNaXRFWEoxMG5DR3R1c05LV0RyTDBicGxzeUhlaWRMR1DSAa4BQVVfeXFMT0dtd2ZETklaRllVUXZUZ3ZJZEFZeXI4cWxxSWxtd01sWl9Yd1FFdU9abUx6R3ZJSUxfUlU2Yy1GVExONmpQbVo5WmJsSE5RY3piRS03bFlkd0E0S1R1Ni1WRVYtZ1dqUEdWN3JjNHN3T2t0NjRRWmgzRFRRd2kya05ZdEZENGZhTjM2U2tMNUpsdHJKdDZUY0t4M0NRbUVYZjhvbzZvLTVLQ2hfQkxn?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Investidor10",
+      "tambem_em": [],
+      "publicado": "2026-12-18T19:28:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+4 fii (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Érica Mitidieri destaca atendimento a famílias do aluguel social no Parque da Vitória, novo conjunto habitacional de Aracaju",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOS3ZOZ2tIdmRTNnJubWRra2c1Zm0xdy1MQWpUazc1T09IMndVYVR3dmlsME45cTN0NElYVFlMd2dFUUNiRm55aEVQUWJlVXVzMUQ0WVN4T3dlbkxwR3FEUWRnZTlOUmV3b1pIeW5KTThoRDZ5ZUljdThkVEVBTERCZ3ptcklRajZSbEU4SHhtaGF4di1ucDE2YmllUEhRUndNQjNYLXhrNDlKbGM4TXVuNWVJa2FYVlFCb1JSR0pOOFVKR3lhdWpNNEpuaFRMYUpZVWpWSXc2YThBRjZQY3M3Y2ZaUmNxXy1lTXd3Ug?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Fan F1",
+      "tambem_em": [],
+      "publicado": "2026-12-18T17:52:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+4 habitacional (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Emissão de NFS-e sobre aluguel de imóveis fica para março de 2027",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTjJ1MTctR2ItSFhCMXR0UXlJdVlwR1NPRm1meVlWQnhGaWpWOHlRZEZzSk5tTE1CMFVxbjVqOHh4NFgzTTViMUcwUVNPTUNHZDU1UFhlQzBNYXNENzN1ZUtIT2dBX21XdkRrZWsySjZtUWJONXN2UXo4ZGZOcUtTN1VER0xNOTB0TlN1eUxvM2lpZl9xZ2ltM3YteXcyYUU?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "Nota Gateway",
+      "tambem_em": [],
+      "publicado": "2026-12-18T14:38:56+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Alerta para golpes no aluguel de imóveis durante alta temporada no litoral de Pernambuco",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEhUdHJYaFZJUy1TeXVseVI1NEZOdTh4T3BDLUNxeDZDZGlwNG1VR1hQMzB6V0cyZTBSS0JEWXRIT0RyXzRGck5YVDM5WjYzYTEyTDFDdFl6Ylp4aFkyTWFheHNtYmtYQlFUNEI5aHZXN3NCd0NqUGd4MERNUWFHLUt5MG5wYldIZkNwaXVrQWJSZXJZSDdGY0lieEE1c1JiYWhqUUJMVm5taUdyMTFTLVdBbC1RU0ZiVXBXMDUzTnZKSDI4ZEdzMHA0eDluTlVpeEE?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Jornal do Commercio",
+      "tambem_em": [],
+      "publicado": "2026-12-18T14:15:25+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
