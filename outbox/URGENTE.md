@@ -1,6 +1,6 @@
-# Último urgente: 19/12/2026 17:39:47 (horário de Brasília)
+# Último urgente: 19/12/2026 20:32:45 (horário de Brasília)
 
-Arquivo completo: `urgent-20261219-173947.json`.
+Arquivo completo: `urgent-20261219-203245.json`.
 
-- **Agehab e Caixa formalizam alteração em acordo do Minha Casa, Minha Vida | Notícias de Campo Grande e MS** (capitalnews.com.br)
-  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXpsOWhDdFV4RkxPZXN2cWh1RzBVT1F5d3JkUnpXUVhiM2RBUVppNzFCWTF2RHUxY1M5bDUzQ2hLdndvbWFvT01sVGxsZEtrOS1OSWt2Y1dnc0l2VXhUY25oRWRmV1gtYWNrX1FFSGs2cFRLUHNtSGtiRzhWNkN3T09SYWNBelZCbzR3WlZFLXBYNEpnQ3ozTWJYcFlrdldCVkJCLUwtX1MyeVZ3RDhIOUJUbVJDeUVnd2VTWXlkRWZiQXFGM0JXd3VHbUlSWVE3?oc=5
+- **A taxa do condomínio fica em atraso, as crianças querem ir à piscina e uma decisão do STJ esclarece o que o síndico pode fazer** (brasileirao.com.br)
+  - Link: https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ZHB1Wm0zckNRWDkzTEF0d1ZxRHBYNWJpMWkzUWF2d2RCV1JIQU1MMG1MQU5pQTN5WUxBNkIzRm1UVV9HVUU5WUhlektyaFktRVZWdVVVWlh2T19KMGhPQ3hwSDhHSGlaMWJ3eElNX1k?oc=5
