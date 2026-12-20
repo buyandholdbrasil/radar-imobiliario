@@ -1,6 +1,6 @@
-# Último urgente: 19/12/2026 20:32:45 (horário de Brasília)
+# Último urgente: 20/12/2026 05:15:13 (horário de Brasília)
 
-Arquivo completo: `urgent-20261219-203245.json`.
+Arquivo completo: `urgent-20261220-051513.json`.
 
-- **A taxa do condomínio fica em atraso, as crianças querem ir à piscina e uma decisão do STJ esclarece o que o síndico pode fazer** (brasileirao.com.br)
-  - Link: https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ZHB1Wm0zckNRWDkzTEF0d1ZxRHBYNWJpMWkzUWF2d2RCV1JIQU1MMG1MQU5pQTN5WUxBNkIzRm1UVV9HVUU5WUhlektyaFktRVZWdVVVWlh2T19KMGhPQ3hwSDhHSGlaMWJ3eElNX1k?oc=5
+- **Minha Casa, Minha Vida muda ordem na fila por motivo silencioso que ameaça jovens e crianças com câncer mesmo após cura** (ND Mais)
+  - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxPOWJLYS1aanItLXhVd3pPdTBTSDVoVUhVT1ZmdURjcVNqZ3FoTktPTGtPX01hNmRHOEtuRUZ0R0JlaG9zbmhvUjhjTVMxcENBcWhlVGxJR3V6Z1JJeEJteEMzcjhNQkFtYjViSHhPcVNOOGNlRVdId2FSazdXdjFER1U4eVM?oc=5
