@@ -1,0 +1,150 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-20T15:46:42.960448-03:00",
+  "quantidade": 8,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "JAFF11: fundo imobiliário levanta R$ 70 milhões na estreia",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmpZdGpmN0FZZTlIRl9mUThWQ1F6czFESlQ1Wk9OcXJhMmNIN2JOcFoySGVEZ3FSN0dHNlVYU2NMeUN2cnJud3BaSGhGLWUzNU5GYVU1SHdHcVBFeHhjTE41MDJtRHJJQXF2c1M2MjYwMkRWQXhKOHlLVTdKUWpzadIBhgFBVV95cUxNM1VtN29ab19rcTNkUnVaNVJWazBEZElqbmNTWTRQNHRhTHpuQjlmNmJGekI3a2tRS2lHMHBWTFdQVHdrZVotaVo4cnhUZlVOWks4bkF3c0hKc2tnZFJLTXlKakk1dWo4X0d6TEhkemVVV3ZPT0VwVGdGWHdUZVE5WnRBNmFjUQ?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Suno - Investimentos Inteligentes",
+      "tambem_em": [],
+      "publicado": "2026-12-20T16:00:09+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Seu imóvel pode gerar mais imposto a partir de 2027 com a reforma tributária",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbGJYS0FUeE00dkpQS3NYU1ZCNTczV3R6ZFJ4Z2FEQTExUU55WGs4YWk5Y3daWDVSTTdwSjNqN0J6ejNLcGQwNE1nZHBFZzJncVRkcHlIUW5SQTU2X1BNMHFxemxJYklVMWZPUi1venR3d2dFcFpJemtSdXp6aFlCcmxOU0hGNldKdllCOWVPdWVpYjhtVVNaSndHTnczWGtnSXB0MHlQRFF1bmFsdTZtY0JuckhpOWhMQzgyV0wyVdIBxAFBVV95cUxPQlVmYVFLbHZFNUl6Y09TeW5XS1lNM3d6b1doeGxkUzE3ZWNmdmotb09ZWVY4NUI5VDFfTUJ5aDc2NDh1c1Jpbk5hSVVodlM1Yk1OWEdoYll6eE1jUnpZOEZpckd6NW5Lc1ZDWlM2aWZrVHhMTWVwejdsX1dLUktyaEk3NlExVjQ2ZXFXb085Tm5uOEFZTDZEcnRRZm1ua01rd0NxNFJBMFE5N1psVk94TldLOXBQV0pSeGoxbF9Pc3hfMDlD?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "Tribuna do Paraná",
+      "tambem_em": [],
+      "publicado": "2026-12-20T16:23:00+00:00",
+      "pontos": 8.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+3 reforma tributaria (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "O CASTELO AZUL : CLIENTES PEDEM À CONSTRUTORA TENDA O TOMBAMENTO DO QUARTO ÍCONE DO INÍCIO DOS ANOS 2000",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQWJQTnl4dlBQeG1SODJTZU91dWZELVBLSFVNbG5UR2ZMQmVURk1aTEQ5MUFCWDdvVkR3OHR4OEY0OV8zcUp6TDFScEdNNkVUTkFGeV9KOFdjdjViN2JPTEZLb1NLLUpkVU1IQWZ5VEVCT0lZVlRDMEdMSTNPOWRWakpBNGVCNlplOFlGUTVhV2I3bncyTWlSa0RPTHR2OWJSSUx6Rko5cFhUa1pic282YjRoZ0UzT1BmekRoS3VLejVDWTVaQzR5OUVDTjhJQ1VGN3pV?oc=5",
+      "fonte": "Google Notícias: Tenda construtora",
+      "veiculo": "Alô Juca",
+      "tambem_em": [],
+      "publicado": "2026-12-20T14:35:00+00:00",
+      "pontos": 8.0,
+      "motivos": [
+        "+4 construtora (título)",
+        "+3 tenda (título)",
+        "+1 fonte Google Notícias: Tenda construtora"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Morador constrói casa perto do Rio São Lourenço e ocupa terreno por mais de 20 anos, mas regra ambiental barra a usucapião",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TUDBHY0hnVWtlYlN0REpxamJWa1d3NEhPeHhtYVlzclJPQmVwWEJBLVYyaHU5M1FfX1d5RkJWR3VmTkxqdjVvSWxidlJBTGF2RUpLbEtUV0taNmFtSHF2RGpiVEdaWTA?oc=5",
+      "fonte": "Google Notícias: Lei do Inquilinato",
+      "veiculo": "brasileirao.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-20T04:54:50+00:00",
+      "pontos": 8.0,
+      "motivos": [
+        "+2 terreno (título)",
+        "+5 usucapiao (título)",
+        "+1 fonte Google Notícias: Lei do Inquilinato"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Reforma tributária permite punição de clientes por impostos de autônomos",
+      "link": "https://www.gazetadopovo.com.br/economia/reforma-tributaria-permite-punicao-de-clientes-por-impostos-de-autonomos/",
+      "fonte": "Gazeta do Povo (economia)",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-20T16:51:23+00:00",
+      "pontos": 6.0,
+      "motivos": [
+        "+3 reforma tributaria (título)",
+        "+1 fonte Gazeta do Povo (economia)",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Entenda por que a reforma tributária pode responsabilizar consumidores pelo pagamento de impostos de autônomos que não emitirem nota fiscal."
+    },
+    {
+      "titulo": "Santander conclui 1ª operação de duplicata escritural e já avalia oferta digital",
+      "link": "https://www.infomoney.com.br/business/santander-conclui-1a-operacao-de-duplicata-escritural-e-ja-avalia-oferta-digital/",
+      "fonte": "InfoMoney",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-20T13:42:03+00:00",
+      "pontos": 6.0,
+      "motivos": [
+        "+3 escritura (título)",
+        "+1 fonte InfoMoney",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O marco representa o passo inicial da estratégia para fincar bandeira na abertura de um mercado que movimenta cerca de R$ 10 trilhões anualmente The post Santander conclui 1ª operação de duplicata escritural e já avalia oferta digital appeared first on InfoMoney ."
+    },
+    {
+      "titulo": "Casal pede usucapião de lote de 422,86 m² diante de mínimo municipal de 2 mil m² e consegue manter o reconhecimento da propriedade",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tOFpuMVdnOE5zZ3pUQWlEdDZGWWFseEFJNE9Ld1R4OW1TSzQ4V1lkQ1FlWjNmS0N6Z1pOUEhmanBpdWNOOFJkUzdBamZRV2FnbnBNWFFmOHZBYW9QR3dNLTU0NU43LXZ4bVBQdDV3?oc=5",
+      "fonte": "Google Notícias: Lei do Inquilinato",
+      "veiculo": "www.brasileirao.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-20T11:37:31+00:00",
+      "pontos": 6.0,
+      "motivos": [
+        "+5 usucapiao (título)",
+        "+1 fonte Google Notícias: Lei do Inquilinato"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Proprietário aluga loja no térreo, recebe multa de R$ 9.540 por atos do inquilino e consegue derrubar a cobrança por falta de aviso prévio",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb3VUQS0ycURzYXpxRkhPNmE0dmlERnE0MFdSTGFXR0VXQnhPVXpMSGM4amhhMXRsc1pPb1Ewb0lIQWdINE9xekUycVBnTTNFR05HSm8wNHhsTl82YTdjSDJ5c1JIc3lpZGd3UDdTa1RuOEp1TkRYbUlRcU0xcG8td01vTDU?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "Crusoé",
+      "tambem_em": [],
+      "publicado": "2026-12-20T09:10:00+00:00",
+      "pontos": 6.0,
+      "motivos": [
+        "+5 inquilino (título)",
+        "+1 fonte Google Notícias: condomínio STJ"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
