@@ -1,55 +1,55 @@
-# Último lote: 20/12/2026 05:15 (horário de Brasília)
+# Último lote: 20/12/2026 11:35 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261220-051513.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261220-113527.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Mercado imobiliário fecha 2026 com crescimento nas vendas e Minha Casa Minha Vida impulsiona setor em Feira de Santana**
-   - Fonte: De Olho na Cidade · publicado 19/12 18:03 · **19 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc1l5dnh0NkJaelpXNmNFZU1vYVVzMHRGWVUyUk5RTmFydlhhNGR0Y3I5c3U1dTk0UXl5RlQ4Sy0yUlRWZml5NU9GNmQyX0NfWjFZN3JlYzVZVHBLUk9HOFdCcnhGMnFtM2V1X1RQcmIxWGNLZnVRc3VKUE5nQWp5YUp1M1IwN0tWdVVzS3N0emE1dGRybWJHUTlETmJJaF9IWDQweVdHd3JDM08yaDNCeXNXX0ZJUlNHRzJvcWpYWDZXYlJJczRrTEptNVBxOExUTVlnYUpIYnV0Q1RqSkV0ZkFHcw?oc=5
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: mercado imobiliário
+1. **Inquilino encontra apartamentos mais baratos na mesma rua e descobre de quando contar os três anos para pedir a revisão do aluguel**
+   - Fonte: Crusoé · publicado 20/12 07:53 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTFA3T2lROXJKQlZ3bXRsTHFsdU1XemhYRk1HRW5jSWtYclRTaTY2aEx1TjBHTTJrWlpfcWdUVFVqOW43Qmg4YUQyb0s3X09TSVEyZkxpY2NPYWJVYzczYjg0WmE1SHNYZk4yUFBlT0F0aERSWVhLd2c?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 inquilino (título); +1 fonte Google Notícias: aluguel
 
-2. **'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal**
-   - Fonte: g1 Economia · publicado 20/12 05:00 · **13.5 pontos**
-   - Link: https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml
-   - Por quê: +4 imoveis (título); +2.5 aluguel (resumo); +1.5 alugue (resumo); +2.5 condominio (resumo); +1 fonte g1 Economia; +2 recente
+2. **Reforma tributária muda impostos sobre aluguel; entenda quais proprietários serão afetados**
+   - Fonte: Agência GBC · publicado 20/12 09:00 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ25VV1gwYzluTjZsaDMyOUh1UjNfRnluVG9OX2Nvc1o3OFFIWEJmdi1sLXR4eEduRGpQNUhqNTFMQms4OU1yLUNucWFPeWZZSDEycWM0QWU1RnRFdmtXb1M2LXJZbzdzQ0xSd3liUU5pRDMyazMyXzJKTVpyTDBmLXNGZHI4VG9zUVFtY1JWZThsczhJLVhlWTR0NmNTczQzTUlxeDc2UkViZ2NvSlJKZmdpVzJtRThIWTdKNlFJbWlPUQ?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +3 reforma tributaria (título); +1 fonte Google Notícias: aluguel
 
-3. **IPTU em São Paulo: como contestar erro no lançamento do imóvel**
-   - Fonte: Band · publicado 19/12 16:07 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPSFRXSHIyYkJHUzM3SU1CSk5ZWjJ1WGRlOVZmLUxwTlJoWEstZWZxeGh2X0hHbTlCZGRJOXhfUUU2NC1HU01kb1hjQTVsSkhFTlhBbVFDMDNJZWZaWFdxdEpCR1JMa2xBSEhlVUxJZmhiU3hyQVgtWFVoSW9iR28ydXFLTDd3OURkYkVPb3FiN21ydUJWNXBpMlRB?oc=5
-   - Por quê: +4 imovel (título); +2 lancamento (título); +5 iptu (título); +1 fonte Google Notícias: mercado imobiliário
+3. **Locação de imóveis na reforma tributária**
+   - Fonte: Jornal Primeira Página · publicado 20/12 08:06 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVFhEMXJnTUNuMXVKa0NBVG1TMWZXS0dLUS1EYW1sTlV3Ml9YM2dqNU8yYl9mdXR2ZkNZWFlFM1YtUG56cS00OXhZeXVIc091SF9ab0huX2xzTndBVGFpb0dmZ3VPdlNjQmtwU1JVMXZYN1lzUHpCYzdkazFGd1VxQTR6N05lSTg4MU13?oc=5
+   - Por quê: +4 imoveis (título); +4 locacao (título); +3 reforma tributaria (título); +1 fonte Google Notícias: aluguel
 
-4. **Leilão de imóveis vira a bola da vez: o que checar antes do lance**
-   - Fonte: Paraíba Business · publicado 19/12 10:00 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOYmRMY2h2TkUzeVZMNndjendYVmVvRFVOcXl3ZjI3ZFBlV1E0djlZYzdUQ3Z0MG93NXpOMlVBcGJkQ2FTRU5kM01xZ3RxUjlxSG9JUU1wWTlSWEZmdUxnZGxLSWVaV2dBY1N0bWdfOGNDdC12UkwxUFgxdWVkaUJaWk1wUkg1T0NYcDdQUHdaSlhqRU5aYzZiTkctV3k?oc=5
-   - Por quê: +4 imoveis (título); +6 leilao de imove (título); +1 fonte Google Notícias: mercado imobiliário
+4. **Vizinho pede a furadeira emprestada só para o fim de semana, passa um mês sem devolver e pode acabar tendo de pagar aluguel pela ferramenta**
+   - Fonte: Portal 6 · publicado 20/12 11:20 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMigwJBVV95cUxQZkxEeU9VVk1VQTVIeVRNRF9zSnpNZU0yOU9FbGlCQUt1cjdQVlBvOXJyaTEycmFRcEVXeFVuVm12QW5kbTFmVDUycFJ1ejZjbkhQa251OFAyS0FvYThNc3Z2V25tT202Q2NwRWFmSXFlWDc2cVRNcFMtOWlfMVRHbl92bC1JbVUzRXJDX29lX1lBX2ZYT0xlODN0QzdJcmEtLUtTb3lqTlhFVGEtanpSbC1iUzkyRkFYWmpPX3ZSM0FXcjVrR1J4QXloMzh2aWViYnRyMmRFZ3QzVkFHbHctbGViamJYZkxseGFUckREZFU4YllaOUt2UEZUZUFzLTZMVHFJ?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel; +2 recente
 
-5. **LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos**
-   - Fonte: g1 Economia · publicado 20/12 05:00 · **9 pontos**
-   - Link: https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml
-   - Por quê: +2 imobiliari (resumo); +4 credito imobiliario (resumo); +1 fonte g1 Economia; +2 recente
+5. **GM freia plano de guardar peças por anos enquanto busca fornecedores fora da China; só o aluguel dos estoques poderia custar milhões de dólares**
+   - Fonte: Notícias Automotivas · publicado 20/12 10:00 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMijwJBVV95cUxNdHBGdUNiZGxQUmdlZk9maThEcXYxMUNMQ18tQ2x3UmVmTWp4ejg2SncxMFZ2RE1ENm4wUENFakxJNjNCTFhxeTRRdHdETnpybEhRYkZuUG9FZlBhM2VCM2J0S2NUZEpWN1V3UUZ5WE9iVWljeUE3Si0xVlJ5TndHanpmNDhRY29YeTlEd1V0NjdXZlVPOUJxRFVfMjh5akROMm5QemdNS3A3cG1HT0c0WmllN0JwQXFhVHpiWldWbHI2NzROMjVycEhNMkxGemp2bVdVZnpQTElhdmZraWtiMFlEZkpJWU45d29NWWU3Z0pLaldqXzF3QkRrdzR6aS0tVmcxWDZQcVlWeXA2dHVz?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel; +2 recente
 
-6. **ESCRITÓRIO MÓVEL OFERECE ATENDIMENTO PARA O MINHA CASA, MINHA VIDA NA MARECHAL EM SÃO BERNARDO**
-   - Fonte: TV São Bernardo · publicado 19/12 23:01 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFFxb1dfN19wNFZNSEtqTXV2bThyT0FIZjlHZ1JFbkt0LUsxTklIX0x5NGE4Q3NITGhSNFBzRnhTWEs3SkE4ZkFKYVplaWdwLVRpZzJJQjI2UTZvLXk0SXRwMFMyTm5wU3pyZkE3MFZETVB0djk1SURaX0ljQkw0dGFnUDdHR3ZFdERZdGpmdGp3MTMwMzJvWjFIVnJxZ1A3MWZHdmU3UU5wWkE5NGNkOXlaUFBQN0JyZlVJbQ?oc=5
-   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+6. **Aplicativo MRV para Corretores e ações digitais ajudam na captação de clientes**
+   - Fonte: Paraná Urgente · publicado 20/12 10:35 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTRuemlmRkVfdGlVR1F5N2g3eVhMT3RVcS1Na2h6VzR5MDdlVnR4Smx6Zy15OWJuLTc3V29oajFoOFpFRmU0aXlocXpmczE0Tm5naEc0LXRqUHBKVWpDZmtNZUdRbmJ2ZWZ6alllOUtPSHdVMVNNY0djTWc3RGtDUENYWmV1cnhWd3RrdTVpVmI3VUQ2T0l4NE1FaFZQQUVBUHdZZ1dWZ3pJbkQ2LTBWX0owcTRYMnYwTzZZ?oc=5
+   - Por quê: +6 mrv (título); +1 fonte Google Notícias: MRV; +2 recente
 
-7. **Prefeitura de MT recebe propostas de empresas para executar projeto social do Minha Casa Minha Vida; veja prazos**
-   - Fonte: Primeira Página · publicado 19/12 20:34 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVU94QUxUYUFXb0hNd3h6M3ZZdFBTV2RSQlozaXQ4SmxKXzZwWEIzX1ExSGFHZ0RQRzQ1VzBubzNyNmF2Zko0cnFSWVNvUjlUTS1Tb0lPWEF6TGtoQUl5TnNTUlBYQlBRVGM1NzcwMDFPcGNpVTZuTk03ZkJtR0xFWUJubEIzLVhoVzBZd215N2tNT2tCRDQ4X25IelR4QThmdmdWVmU5QU9kTlh1TmRjWmdmSjZxSUpDREhRX1Izcnh1ZzlZemd0MXptRW1TWVoxYTdDQmk5bGNvdmp3RXBFUllhclhLaENwc3oyVEFB?oc=5
-   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+7. **Direcional obtém Selo Casa Azul da Caixa para residencial sustentável no Rio de Janeiro**
+   - Fonte: Brasil Inovador · publicado 20/12 10:25 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTZqaDhBRm4zaENrZVJ5eEZpeUw2RlZfUUhkdzNvWTl4dVpYb0FhZFNqbGJZRnJNTDVLa0g5ZFFZX2xoajhNOVRob2hDWGVZQlV1b1JZM0FhNndEWENEeUFpcnZGMTg1NDJ1OFBqQ0pZMHdnTkdRbjAzLWZJY3JVai1FanBDRUt3ci1wcjZLMGZVRUR1T1Z3QThObnM0SDdBRnpUNE5zSl9PclNIeVZYR1RyNFJ6SFdFM0E?oc=5
+   - Por quê: +6 direcional (título); +1 fonte Google Notícias: Direcional Engenharia; +2 recente
 
-8. **Queimados recebe 200 apartamentos do Minha Casa, Minha Vida no Belmonte II**
-   - Fonte: O Fluminense · publicado 19/12 18:05 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFBGUHdQQ3UxT1VjMVJSUnlEQ0ZEZlVaeWFERXl0Ny1YUWR2VUx2VzdmMnBVS0g5WUxpaldFZGFkUmN5QU1vMkdRR2syY0tIMDBNellMcTZWRmQzS29RRnpNdEZuTnRtWF9mdmFPT0pCS2xiVmREcUF3M1FDem1ZenVFM0dzYkRLQ2s3am54ck8zV1M1OWc?oc=5
-   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+8. **Aluguel de equipamentos ajuda economia de tempo e recursos**
+   - Fonte: O Liberal · publicado 20/12 09:04 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0k3LU50MlViRzZRaHdrNFFEa2FfdmtNUjZaenBrN0RIbXo1eVU1US1pX1ZPTGR4T056WlhUQkVJMDcxcjk0S1ZPVjZ3aEg3UzFlOFpMblBYY2p6S3VPVVVLQmNyQjJ2dk5BbXYxdHF3M2libTEwQ2N1aDl2Yk9ESnBNcDRiRG5EaUFiNXhpemNTVmJoWG9oZmpqME9JWkk?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
 
-9. **Famílias vítimas das enchentes recebem novas casas em entregas do Minha Casa, Minha Vida**
-   - Fonte: Portal do Marcos Santos · publicado 19/12 14:20 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSW5MR05YT1I4RWhHbW5PTnJrTlhWLUN4dV92QTMwWHdURmRCNUdvMW9QT0xndjR1Z1VYMmdiblo3bjEwX1l0RXVNMEJET0pvRG5BUlNvLXVETXFWNUdVZ2ZhRUR5Q0N4Y282YzNlLWhEeUV4RUlmdkRaMG9LOHdHTFVaNjk2bS1vY3VxYzFpaURmMHY4cWJXYjZFVXJmMEVpY2FmYnhBUF9fR2l3MXNWUlVLVGh2UVJ0akVJa1dobnMyaF9nRkNkODNjU29ONDUzX0JZ?oc=5
-   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+9. **Arquivo de aluguel de veículos - Clic Folha da Manhã - Passos MG**
+   - Fonte: Folha da Manhã - Passos MG · publicado 20/12 04:07 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrdWVJelVyOWpCLVIyTDdobEV3cDJlR2RQM0dUYnBwaDExSEE4b212WDRDaDlEcmxOeHdzZ1k0ajREb2hHU2ZwQ1B2MUh5NlozU1ZWTjMxc2dvZTBiVHc?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
 
-10. **Histórias da Bola – O office boy e o aluguel de Carlos Alberto Silva**
-   - Fonte: Diário Campineiro · publicado 19/12 04:57 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxOMU9Ldm0xRUFBdmZCQlFXUy1PVjhvV3lqdWxDdFpGTUVBZkNYbl9JZFp5WjVyNGRwaG9kWmhDWUxCdG5RX1NYaXVGWm5xYzk5N0F4OE13V0M2WTg4UXpzMW5TY19ycHRwSU5oc1RZUHNqRVpnT3BiMzZ5dEpPSXhSa2Nxc2V4dGxfTGVvazZleWVOb01oYUw3R0pLY3gxMnc0?oc=5
+10. **Inquilina troca o quadro de luz com aval do dono e esbarra numa cláusula do contrato de aluguel que pode deixar a conta com ela**
+   - Fonte: Crusoé · publicado 19/12 20:55 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMid0FVX3lxTFAtU0VubC0xVGFnblp5SXYwMW5td3Ria2VoRElzWE9sM3hIbXVVZUlwZmNjOUJTbXNuRjhGd1hQb1pGQ29KSlFSMzJDWWI5ajZyclpTdlRDanE0cGlva2ZzcTd5Vlk2MFVNYlhwX3FuT1FqZlFGR0VF?oc=5
    - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
