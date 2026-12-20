@@ -1,0 +1,29 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-20T15:46:42.960448-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "FGTS reduz juros do Minha Casa, Minha Vida e sobe teto de imóvel",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXBxbDhLMnpjcmtNVjZfNThnTDNkNS04bDBtSVQ0R2kzNHRVOXM2bi1EMi11a3BaQ3F3UVRQZXRkaTVPTDN2U0lUVGNWMFF4U1J2UmJyci1uRjVpNE94UUFIZGJKYjVpMG0zblJOZnpqVGdidXNESms4MzhsSHMyRkY0YTVjUHBHNVI2QkpCQUpNQjJQVnJFVVNSUm1fMmd1a01tWg?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "Mix Vale",
+      "tambem_em": [],
+      "publicado": "2026-12-20T15:34:25+00:00",
+      "pontos": 19.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imovel (título)",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
