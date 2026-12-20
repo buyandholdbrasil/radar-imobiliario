@@ -1,0 +1,27 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-20T11:35:27.261272-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Empresa cobra na Justiça as contas de um condomínio e caso no STJ mostra o que cada proprietário pode pedir por conta própria",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxcmN1eUFIWDk1RTNJUHl6SGd5VzlULXFIUTRrek9Zc05JVEJTOGlTdThobzdBUTJDVnBBT2ZCcThlbDctdTVTUnY3OVpJSHFyR2V5V2E0QzVrNFVfMUY0R3dzMHNpSGR3VXM5YVd3eFdWZEFLZHc?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "brasileirao.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-20T13:38:10+00:00",
+      "pontos": 8.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 condominio (título)",
+        "+1 fonte Google Notícias: condomínio STJ",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
