@@ -1,0 +1,27 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-20T22:04:07.666361-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Moradora recebe advertência por manter a gata no apartamento e leva ao STJ a regra do condomínio que proíbe todos os animais",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcThza1VxZUxtWDlSa245dzBBNUxqLXZ4X3BETVNhaE5Hc01RbGF6UkYxM09ReHpxYmhfMlB3eHFQdHdVT2FRRWU2cFhWMVZxQm91SVZuUEhuV01wRTEwUVplU1kxamN5enlWeC1DZnM2Q0pUWTRaUllDU2VMN2dXdg?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "Crusoé",
+      "tambem_em": [],
+      "publicado": "2026-12-20T23:29:00+00:00",
+      "pontos": 8.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 condominio (título)",
+        "+1 fonte Google Notícias: condomínio STJ",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
