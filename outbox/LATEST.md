@@ -1,55 +1,55 @@
-# Último lote: 20/12/2026 18:57 (horário de Brasília)
+# Último lote: 20/12/2026 22:04 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261220-185732.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261220-220407.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Minha Casa, Minha Vida avança; imóveis de médio e alto padrão recuam**
-   - Fonte: A Tribuna · publicado 20/12 18:18 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnYweE1IUFBZTl84ZFpMUURuVm8xUHdTNjdSSkJvc0NHQWNhd2VfR2s0TXdkcy03bU1ObFJLRnBUUEJVM1NuSkhNQVV6YWVBbVZtdGszOXE0enlMRFlqcXV1T3JzampsU2tndXh0ckRzSzNfNFRyYXlUOTdUQm4tbVJEbzBsNkdIeW9uVWpLeTVYQTFsRkFXR1VMWEloMHAxWEJYSFFBNUlpVnVmRXE2Zg?oc=5
-   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+1. **Inquilino separa o depósito para fechar o aluguel e descobre onde o dinheiro deve render até a hora de devolver as chaves**
+   - Fonte: Crusoé · publicado 20/12 20:03 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE5oRVA3OUh6VzZNaGF3RWFiWm1oZFBWenIzMkdsdmtjZW9jYWk2VFNXZ1MxOWxKRi1DZFhCS3B1bTVIdExjTlV1dmRpdGNPdF9hVGxRVmk2cnRWZVJ2eUJLRHZCR1FWVExmaEU1ZlNSQnI1VDFiUjRULVlR?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 inquilino (título); +1 fonte Google Notícias: Lei do Inquilinato
 
-2. **Inquilino abre o recibo do aluguel e encontra só o total do mês, mas a lei exige que o proprietário detalhe os valores pagos**
-   - Fonte: brasileirao.com.br · publicado 20/12 13:49 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTFBaYWNRbVdpbWFSM21VQld3TTBkMkFTLVljdC1adEUwSmszLV84Vk93REtsUVpYTy1LRG9VUkN2b0t2WWR4U1pMMjlxMHIzaklfcEY3eXdiSWlfTDdfSGNoWXNBR0RDeF9nRUx1SVBRVExSb0loaGc?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +5 inquilino (título); +1 fonte Google Notícias: aluguel
+2. **Compradora recebe a chave do terraço da cobertura e precisa consultar a escritura do condomínio para saber se o espaço é só dela**
+   - Fonte: Crusoé · publicado 20/12 20:56 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxON09acVY3aEo0WFRHWjFpdXhXS2lTaVdkdGZvRGU0S0RTLXE0MUN2dzZJQXcxQlRGRlJDUVV0RmdOdTN2RDNta0pTSmlRTThjeEs0amxmYUs3M1Rhb3g4dU45Um1PTDdTdVJsYk9xTkt1aVVJdG9FLWR4bzIySjNjRW93?oc=5
+   - Por quê: +5 condominio (título); +3 escritura (título); +1 fonte Google Notícias: condomínio STJ; +2 recente
 
-3. **CONTEÚDO PATROCINADO por @patriainvestments | Patria aposta em fundos imobiliários maiores e prioriza a gestão em 2027⁣ ⁣ Com R$ 38 bilhões em ativos imobiliários, gestora quer concluir a consolidação de seus fundos e vê oportunidade nas cota**
-   - Fonte: Instagram · publicado 20/12 18:52 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DNVhqMklCNk5jX1V1VmtpbGxZRDNFSjdEZ0UwZXJkSEFyUG1XYngxRVF5T2hGRXduWXkySFBxSWsxTEdVUzlKM1VjcGxUVWlOM0E?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+3. **Depois que o aluguel aumentou, casal comprou um terreno e transformou um ônibus em casa para morar**
+   - Fonte: Portal 6 · publicado 20/12 12:20 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxPLS1fbVZjbW44eEo4YU9ZbzFxSklZT3FUZVExYkpnZWc5TWpPWnRTNl9BWEg5dWk0c0d4SEN5bG16OUpieDRtcGdnUzlpVVhQTF9sbDJiZ1BCWF9uR0hmaDdZQk1aUWdwOU41cGE3VzduZ2NGNUdnNXFHRXRfcU5oN2kxQlRxRWNyV0VoS1BsVl84YU5Dak94N0k3VmF4b3lMR19XTjZJc05KNnk5SjV0QW1OZGd4Wk9CNkN2NjdJeHNiQ2QzTHhvSWViMFU?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +2 terreno (título); +1 fonte Google Notícias: aluguel
 
-4. **Aluguel caro empurra 155 mil famílias para o déficit habitacional em Goiás, aponta estudo do IMB**
-   - Fonte: Portal 6 · publicado 20/12 15:20 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUpBZHhDYnVkQTVlM0lOMnJzc3hodXB6M0xxRENyQXN5dElPTURidXByS0cxbVNCUG9fR2pQbEVTck1Sd1hMMUpUZmdQVVpJeUlxOFZ3VXA3UDlqMXlLcU1DNFdVZnAwNnA3MGlqSHkwVjFrMHJSUVdTSW9KXy0xRElSd1hjUFNxY2otczU2c1lDdU1xQnFQYlFKYmlTT2p0TWpKSTZOMk9zelhmYmFWYklIVkdJUUdtTVVRSEhlOVJ4U2VjVVIyNG5n?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +4 habitacional (título); +1 fonte Google Notícias: aluguel
-
-5. **Minha Casa, Minha Vida reúne milhares de moradias; veja quem pode receber sem pagar parcelas**
-   - Fonte: Agência GBC · publicado 20/12 14:00 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRDFPay1IVWxHR1JKOHJSalRreDJFUkFHb1lqMVFBUXB6V19VNVB5N1VlRTZUcFUtYkY1Z3ZtSUJ2RTFkdl9ZVkVjeThyNlQtQl9FVFM5OWduMXQ4V3pxR2c1VExzbTFMUnpZWGd6WkQtVTZwVHZ2R3kyNlhsQ3ctQW5jWkhwSXNVdU1FcmxlWHF0Y1BOSkxzN0ZOR1NIYTFRdG8zb0dTTGg0VmVjdk43WmFIb2szdUdaTXRZR2oxNjVZVjA?oc=5
-   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
-
-6. **Lula confirma novos ministros e prevê contratação de 3 milhões de moradias pelo Minha Casa, Minha Vida**
-   - Fonte: Jornal GGN · publicado 20/12 13:53 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMicEFVX3lxTE9kTkRVcE1vSnhwc09RekxobFZURU15Zi10TGRRN0k3ZlozWUJCUXh2bVNXNzhZU1g0eGJGcWQ1RUk2Qjl2elRKNlo5REU1dm1PWV84Q1preHNOazFRSDYwZEZCVGtLVkxXY2FlMjdYY0E?oc=5
-   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
-
-7. **Maricá distribui cestas de alimentos a moradores do Minha Casa, Minha Vida em Inoã e Itaipuaçu**
-   - Fonte: RioPress · publicado 20/12 18:01 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzU5RFNxejBVSHE2YXhmYTVNMFk0REMtd0ZQVHptbG5iMjR3dmQtTDhWTnRDSFg5UnNHTGNXY0xsOFJqRDlrQzlTWTVfZHo2SXQwUkdHRWNsbmZaSWxxLXktelRqQXBDd3M2Y0FjV1BnVGxMVlVCMUFXN1FqSXlibGcwRkZNYmVpLU5nUTVOZ0o3SGczajY4NDY5aV9PX1lFTHZMWEk4X0lTTERLUDd3ZHdzbjMyZUVCNnc?oc=5
-   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
-
-8. **Moradores do Minha Casa, Minha Vida de Inoã e Itaipuaçu recebem caixas de alimentos na ação 'Cesta Natal Para Todos' em Maricá**
-   - Fonte: Prefeitura de Maricá · publicado 20/12 17:38 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVjAwMnkwNXFkTnpxQnpqOW9kUUY4Mmc0UVJvT285MG4tODdaODB2dlkzaXFYYXlWTDh2MlYxTTN3dUoyQm1ubFVYaVNHVG10YkR5SGROdS04MU1OdjFLV2FjLWVWNkY1d3Y3eGs0bzVqdWlwLTlYTTlHVVBka3VVZjJtUFEwR01rUEZpZVVLUS1zZWJrSUZSWlluR2dvSGdQMTRSeTJWVDFWVlJVWmMwQWxsRGNBX1FFeUxkZEZ3NzRmX0ZqS0tyanBDSnhmaGVnbVJNVlNBSjVCVGEwNFlPSlZUWVhtM0VfWGFyWDVlZlpCaDA?oc=5
-   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
-
-9. **Mercado imobiliário no Centro de Portugal em 2027**
-   - Fonte: Agência Incomparáveis · publicado 20/12 16:00 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQUUJpakxwRGxLUmo4alI5LVRISko0d3BUWGlqYWl6R2ZhZDRsM1F4eU1EUzJjVzk4eEhHU2lERVRYLXE3ZjlYd2pBZnZLUTNyM05hM05jbDFwVGk1TXZrTGxZbHR3S0IzSDdKY1ZCbmlpLU4zQ1pLdTM4bklqbDVVbGxhX1JzbkVQQWQtdjVn?oc=5
+4. **Penha é Top 15 no mercado imobiliário de alto padrão**
+   - Fonte: Carneiro News · publicado 20/12 11:42 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkhUY1VYUmFSZlk5QUxWUDNKSG1FQ2dEbVdNUEpxWlNETW1yTE1PdWR4N25aSkljRjZ5Q1plalRCMmJDcWpUWVo3aHU1azRsV1g5U3VSZkZ5dkFsUlZLSENERS1mZ3pVWlJQZjh1aFlxa3dhWkFza09ub2k0dk5Bc3ZaQUdhYzg0QWZ0MWhYcmRkQ3hXdmYwbF9n?oc=5
    - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: mercado imobiliário
 
-10. **O mercado imobiliário não é o vilão do trânsito em Niterói, descubra quem causa o caos!**
-   - Fonte: Cidade de Niterói · publicado 20/12 13:11 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPVVJlZ19pM2diSGVYR0NuNGNYZFk0SW9Fa2I3TTVxZTB1WFAwODBhSjNua09DQ0l5THJWaXlhNmVEcXdUdGVQSzhQVndrTUI3VTY5WjMyMm9KNFFkeXhrUUpUaVdfZ1RFV2tvYWtrRE5NYk5VbG5Md2JYUlZhRkN4bzdZMGJ6dDB1OG9jVDI4WjFXdXFtcjBRYldTNnRkTmkxMUx1M1ZYaXpld0dKQlZJUl9teW1uMmxyT19NQ3ZDWQ?oc=5
+5. **Alta dos juros imobiliários fortalece consórcio como alternativa para aquisição de imóveis**
+   - Fonte: Gazeta de Toledo · publicado 20/12 08:48 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVZhT1JfZFlYMS1BRERvdm1JT25wZEY2RGhkd0tpUGt1Ui1yRzJmcmxPSFlzblF2ZlpmZXNZMnMyUDhSclcxTFFPUU1vWWQwdTZIN0dOMlNla0phd01aWFBKbzNrcm4tZXFBZjFqUG5wazNPXy0zLTFGTHN4WmwzaXVuQnR1c29iQkNKMUhPMUNxcDZwNnFpci1mbmNLNTZESndaNUxuTkFQek9KVzBEcDJQZElpTHBReHp3eE13?oc=5
+   - Por quê: +4 imobiliari (título); +4 imoveis (título); +2 juros (título); +1 fonte Google Notícias: mercado imobiliário
+
+6. **Mercado imobiliário no litoral do Sul atrai investidores e impulsiona novos negócios**
+   - Fonte: paranahoje.com.br · publicado 20/12 06:33 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ1QzNlBwWXRxeEo3UFNwc3ZYbzluTzBPY1Axc1h1bTVTOTlRbjUwdE9zWWFGZF9haC0xeHFHbWJ0dVVfOFVuNGJoUzBRd1VDbi1LRWNYSndLOHNyY2x0bHVTaVM1aVlmNlZjX3JNWnNFQTdvVFZPa3B3RVVsY0xGclRYVmVGcDRTU3hYaklQR1ZIYkpUQVFsaXpHeEhNNmdoN1R1bUY5SGU2YXJPQnB1Uw?oc=5
    - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: mercado imobiliário
+
+7. **Tutora é avisada pelo síndico de que cachorros estão proibidos no prédio e descobre que a Justiça não deixa o condomínio vetar animais que não causam incômodo**
+   - Fonte: O Antagonista · publicado 20/12 19:33 · **10 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiswJBVV95cUxPRktfVFZOTkFzR2daMXVleXI5QkszSnFid21aTmhmS2lpU1lmQjh3SmlqclRTZW0zb2ozdnRTenpETmpZY1NWZGxQM1I5c0dJM3FkeTB1aHYtVk5jWm9LcGhPRmJ4c090allOd19yaUMxaC1fT1JaczJ6RUZWOVp6b2VhT1pJa2puNEh4cTVZOUlrNzdyMzlXVmRRbVFrYV8tUDhMYlhja2oyR3BaZkFGZVJRUzVmNy1uWlN1X0dwTW9NRXBpTmFIY2lsclp2X2VkNmR6eW9wYnlNM0c1TGYyUXRydzdPZ0xlRUJHWHdac0tPWDM5ZjBPTXdwZ291c3duZkpmdHdJMDZsdWM4UzNpSU9BeUpEWi1JSzlZTmVubTVXeTdqM1RsOGEwYTNUWklPaTNr?oc=5
+   - Por quê: +5 condominio (título); +4 sindico (título); +1 fonte Google Notícias: condomínio STJ
+
+8. **Quaquá inicia entrega da Cesta de Natal no 'Minha Casa, Minha Vida' e distribui mais de 1.500 caixas**
+   - Fonte: Maricá Info · publicado 20/12 16:48 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdWgxY293VExpZlZZbVZma0hobXFxcnVoWUdYTTZyVnMtbmE5bS1zeEhaVVFRVUhTNXRyOWphblV6Nzd4eXhZOEFMbUE4NzVDdjRzX3N2cUdxaDBDVXVLbFBUWk1iQWdodXhuU0hVc2JsTDcwRWxZQ21TbjJzb1hEdGxyWFhoOC1ySGdvblk2NV9LbjlBQ0VDWlV2Z29hcm1NODY2NGxBUTA0SjJQakhmMGt1NVpPWDg0RDBJcEE5ZXhkUnpGcWkydFFaYndSejNDd3VGT254Zw?oc=5
+   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+
+9. **Posse lota aluguel por temporada em Brasília e diária vai a R$ 32 mil**
+   - Fonte: Paraíba Business · publicado 20/12 15:30 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHl1RWJwcEFPMmpGU21HRFZCZ0tsbDh0U1hET0Vha2tSSEZNOUJxMmMwakZJaVc3eWJlVFhEZGhaU1VLcEU5MUh6em5LcGI1UHdvSGhzcGxmY2dEN2VkTmM0UGxwajMyS2dWekNZSjNXd2hQOEFQNDBFSXhSTjc3N01WOFVudVhIZGdtTkZycXlZQXpwLTM5UHY4ZjNRYndkSXc?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: mercado imobiliário
+
+10. **Inadimplência de aluguel sobe pela quarta vez seguida em Santa Catarina**
+   - Fonte: Riomafra Mix · publicado 20/12 11:52 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSURXalBGWHhETFpDUnh3dmdKaFJuRDBvX2NRYnBPSWZJWjc0QU4zLUQ3MWRfTC1CODI4NXhBS1E2U25XeS02b1EtR1R0TGVLektVNlJkMnlZcTI2d2dlTkNpN2owem5lblZON3VOTGFfTTdLdm1rVDhTaGhndWx4eDBCUHVjZVZONmFRSzRhSm91STA4ek9fUUkzaDkyMTBGd1BVclpMOGxhdmJONGlHTkd6Qkw0d21W?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel

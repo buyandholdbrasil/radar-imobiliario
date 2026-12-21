@@ -1,6 +1,6 @@
-# Último urgente: 20/12/2026 15:46:42 (horário de Brasília)
+# Último urgente: 20/12/2026 22:04:07 (horário de Brasília)
 
-Arquivo completo: `urgent-20261220-154642.json`.
+Arquivo completo: `urgent-20261220-220407.json`.
 
-- **FGTS reduz juros do Minha Casa, Minha Vida e sobe teto de imóvel** (Mix Vale)
-  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXBxbDhLMnpjcmtNVjZfNThnTDNkNS04bDBtSVQ0R2kzNHRVOXM2bi1EMi11a3BaQ3F3UVRQZXRkaTVPTDN2U0lUVGNWMFF4U1J2UmJyci1uRjVpNE94UUFIZGJKYjVpMG0zblJOZnpqVGdidXNESms4MzhsSHMyRkY0YTVjUHBHNVI2QkpCQUpNQjJQVnJFVVNSUm1fMmd1a01tWg?oc=5
+- **Moradora recebe advertência por manter a gata no apartamento e leva ao STJ a regra do condomínio que proíbe todos os animais** (Crusoé)
+  - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxNcThza1VxZUxtWDlSa245dzBBNUxqLXZ4X3BETVNhaE5Hc01RbGF6UkYxM09ReHpxYmhfMlB3eHFQdHdVT2FRRWU2cFhWMVZxQm91SVZuUEhuV01wRTEwUVplU1kxamN5enlWeC1DZnM2Q0pUWTRaUllDU2VMN2dXdg?oc=5
