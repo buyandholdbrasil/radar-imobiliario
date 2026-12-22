@@ -1,0 +1,50 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-22T15:03:44.710109-03:00",
+  "quantidade": 2,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Decisão do STJ leva aluguel por temporada às assembleias",
+      "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/22/decisao-do-stj-leva-aluguel-por-temporada-as-assembleias-1.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-22T17:20:59+00:00",
+      "pontos": 16.5,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+2 locacao (resumo)",
+        "+2.5 condominio (resumo)",
+        "+2 fonte Valor Econômico",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": "A decisão da Segunda Seção do Superior Tribunal de Justiça (STJ) sobre locação de curta temporada levou o tema às assembleias de condomínios residenciais. Em 7 de maio de 2026, ao julgar o Recurso Especial 2.121.055, o colegiado entendeu, por maioria, que em prédios de destinação exclusivamente residencial a oferta de unidades em plataformas digitais para estadias curtas depende da aprovação de do"
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida em 2027: o que muda nos limites dos imóveis e nas taxas de juros",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTkxZTElSSlRWNy1tUF9zM1owcTRzcUNhTkpCWGN2MlFCQUw0S3JCRG16elNYZ2FreWh6UmtDck1MMVBsWWphODZ3cXYzXzlsYUlFV1ctUVVQbDI1LWsxUl8wMnJUN3piZDJVY2tOYkxaWmxrcjE0SUx2NUJZeHVvLXNrYTRnQWRCN1FmV095OTV3ZTFxaWlSYnE5NC1tTUJvNGlaZV9GNzV6Q1Jpb192SlNjazNqWnA5dzZsaE5SbXZUNWNod2FhaVB3NzlhXzV1UDZMSkVB?oc=5",
+      "fonte": "Google Notícias: MRV",
+      "veiculo": "CNN Brasil",
+      "tambem_em": [],
+      "publicado": "2026-12-22T12:00:36+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: MRV"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
