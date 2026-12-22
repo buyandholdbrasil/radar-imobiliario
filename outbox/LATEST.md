@@ -1,55 +1,55 @@
-# Último lote: 22/12/2026 08:18 (horário de Brasília)
+# Último lote: 22/12/2026 15:03 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261222-081854.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261222-150344.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Juros do financiamento imobiliário: por que subiram se a Selic caiu**
-   - Fonte: Investidor Sardinha · publicado 22/12 00:04 · **22 pontos**
-   - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNMkNOWjJYWkFUTU1hRUYtYmZQNjUwbnNGaXR3a1I2LWpKQzFUMTczOVJ2TU5xVm5TUlRScF9jLXhaOWFiTDJibVN0TGU1elRoM3Y5NGJ3ajNnZHFCN0RSZjRHaEdnbDlwLVlrSkNqM3JlbmlSb3NPS3ZteUc2Y19lTXpab0IyWUJlMGFzMWw5cHRfZU1YSW04TFdn?oc=5
-   - Por quê: +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +2 juros (título); +5 selic (título); +1 fonte Google Notícias: financiamento imobiliário
+1. **Fundo imobiliário renova contrato com Azul (AZUL3) até 2031 e eleva aluguel em 18,5%; IFIX ensaia recuperação**
+   - Fonte: Money Times · publicado 22/12 08:47 · **24 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNamY3Y0J4SUhYQ3pPYjlPV1NOYngwdk5JWkJ1NllmN2J5RXlzcEJTVHhMUERYSFIwZDF6WXhCc081VmZQNDVfOXVKZWpOX2p0N2ktRk96QXFqcGZhLXRXcEdJV3JLRzdBLVJhT0lWV0sxTUxZM0NyMlVIT3dLWUZwa1FhTk0xWXFPQVV1dW45QWR3aU1QRHlEM1JVWHNueHYxeHNWQWJ5cHA0UUYtVTRZSjFMOXRFTUZja296UEJ3QlpBZ2VHcU0wVmNwcnQwa3dBNktrTjFxcw?oc=5
+   - Por quê: +4 imobiliari (título); +5 aluguel (título); +3 alugue (título); +6 fundo imobiliario (título); +5 ifix (título); +1 fonte Google Notícias: fundos imobiliários
 
-2. **Dona do imóvel tranca a loja alugada por causa de aluguel atrasado, descarta as mercadorias do inquilino e acaba condenada pelo TJMG a pagar os prejuízos**
-   - Fonte: Super Rádio Tupi · publicado 21/12 19:10 · **18 pontos**
-   - Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxOOXpDbHZPckhlcTRaak9aODJCT09mdER6SDlGcl92WXdqOW9pOWlfU0xNVHVUVVBvWmFqVjI5YW10aG5iNmxWeDN6d1R3dVdmVTMwbmlpZkJCX3E0S2UtU2dDekZxM2kxM3ZrMm5zUmc2Y3RlLVlvSl9BV2NGbXVLbFJ6eFRBWnRFWjhvWg?oc=5
-   - Por quê: +4 imovel (título); +5 aluguel (título); +3 alugue (título); +5 inquilino (título); +1 fonte Google Notícias: aluguel
+2. **Fundo imobiliário cede direitos sobre três imóveis por R$ 273 milhões**
+   - Fonte: Funds Explorer (também em: Suno - Investimentos Inteligentes) · publicado 22/12 13:33 · **19 pontos**
+   - Link: https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-cpur11-cede-direitos-imoveis
+   - Por quê: +4 imobiliari (título); +4 imoveis (título); +6 fundo imobiliario (título); +1 fonte Funds Explorer; +2 em 2 fontes; +2 recente
 
-3. **Com incertezas no turismo e El Niño, proprietários trocam aluguel de temporada pela estabilidade da locação anual**
-   - Fonte: Informe Floripa · publicado 22/12 07:56 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS05DVVFBS19veGh5eEZwSG93YU5acVpmdHVXcDQ4VUt1WmgwSHcwSHhzdzBwM2FBVkpzLTZTUGYzQWJocUh0dU1zY1dBbVlQRG1BUVVfYndUU3hHRkhGX1RVV0pfa2Q2NTdvRUlHVjRmR0Z3OXFWVl9tdkRYb1pvZW54b3dVeGUxMDJFaGxPbVJwUzJ3cjNWTmhEOF9mYndaT0FLMjJKUUdSdElTalZiRjNjbDNuOFBfWXhCampfbzBCM1NTZl9IUjZRVjl5Zlg1RzE0Z1Bhcw?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +4 locacao (título); +1 fonte Google Notícias: aluguel; +2 recente
+3. **Fundo imobiliário fecha contrato de aluguel com governo de Pernambuco e reduz vacância do portfólio; veja impacto por cota**
+   - Fonte: Money Times · publicado 22/12 09:05 · **19 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVWIzNHNBWWI5UlRxV3FCRWxiS0laY1dNNGFyd3JlRldSallNbjhCTFZrdy1tbFBuRlE0X1pJTWE0THJzYVJVTnk0cVYxZ2tSTmtJUkx3N3dDcFRIaXpsUzFJTVRDNFc0Y1JYNFl4WUJqMDFDSXpCZzJhb1hCNlllcnpsX0VSVlZWakx5aElabFhCZHlPU2FlYWo3SlhNTXJ2OGw0OS1ZMHc1ekJhM1ZYUUlmbWZrUmNJMVRoLTFKY1ZydHVZRWVRZXctbEstSlRNRjd5RS1VVFNteHFjeGpoMEMzamVXWlc1MXdoTWRn?oc=5
+   - Por quê: +4 imobiliari (título); +5 aluguel (título); +3 alugue (título); +6 fundo imobiliario (título); +1 fonte Google Notícias: fundos imobiliários
 
-4. **Mercado imobiliário passa a priorizar as habitações econômicas**
-   - Fonte: Valor Econômico · publicado 22/12 05:00 · **15 pontos**
-   - Link: https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/mercado-imobiliario-passa-a-priorizar-as-habitacoes-economicas.ghtml
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 lancamento (resumo); +2 habitacao (resumo); +2 fonte Valor Econômico
+4. **R$ 1,08 bilhão em imóveis, governo como locatário e mais: veja o que movimenta os fundos imobiliários nesta terça-feira (22)**
+   - Fonte: Seu Dinheiro · publicado 22/12 11:38 · **17 pontos**
+   - Link: https://www.seudinheiro.com/2026/bolsa-dolar/r-108-bilhao-em-imoveis-governo-como-locatario-e-mais-veja-o-que-movimenta-os-fundos-imobiliarios-nesta-terca-feira-22-igdl/
+   - Por quê: +4 imobiliari (título); +4 imoveis (título); +2 locacao (resumo); +6 fundos imobiliarios (título); +1 fonte Seu Dinheiro
 
-5. **Financiamento imobiliário vale a pena em 2026? O que mudou**
-   - Fonte: Investidor Sardinha · publicado 21/12 18:35 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVGQ2WVdUa1JKNm9hYzBiVFowMHdkM25reFBvYm80dkxjYTZGWDM5cVpMN0wzMzc5eGtwU2JNMlNFSkdMcmhvVWFKTmJqR1FfVGk2ZDlEZ3NkdUVnM0Q0aEpudlZwRGpJMEkwWHFGbTJwSmpNbkhJSHF1UFBPYnlsS2M4Y1d6Z0xW?oc=5
-   - Por quê: +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +1 fonte Google Notícias: financiamento imobiliário
+5. **Fundos imobiliários pagam dividendos: quatro FIIs distribuem hoje**
+   - Fonte: Funds Explorer · publicado 22/12 09:54 · **15 pontos**
+   - Link: https://www.fundsexplorer.com.br/noticias/fundos-imobiliarios-pagam-dividendos-hoje-2
+   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +4 fiis (título); +1 fonte Funds Explorer
 
-6. **Setor imobiliário defende faixa 5 para Minha Casa, Minha Vida**
-   - Fonte: Valor Econômico · publicado 22/12 05:00 · **14 pontos**
-   - Link: https://valor.globo.com/empresas/noticia/2026/12/22/setor-imobiliario-defende-faixa-5-para-minha-casa-minha-vida.ghtml
-   - Por quê: +4 imobiliari (título); +8 minha casa minha vida (título); +2 fonte Valor Econômico
+6. **Bresco Logística (BRCO11) renova locação com Azul até 2031 e reajusta aluguel em 18,5%**
+   - Fonte: BPMoney · publicado 22/12 11:17 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXF5NU45RDMyVDl5YWlkWHVEOXpsU1oyUUoxbS0yTFRoOHE2YzhnS21jWGpQeG56M3ROMl9IaVNvLU15aWpUUURxSk41ZUM4WXItZ0Y3eUU3VDc4N0xYTG1UbmpFY2otcU5lazNqS0lZRGd2eFZBa2JRSWxIc2hlNXJYclIydVNKd0hZMnFmNkZqLUNwTGdHMHlWeHhkdk0?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +4 locacao (título); +1 fonte Google Notícias: fundos imobiliários
 
-7. **Casal paga R$ 200 mil em móveis planejados para um apartamento de 68 m² em São Paulo, a obra atrasa seis meses, e o gasto extra com aluguel e condomínio já soma R$ 30 mil**
-   - Fonte: Super Rádio Tupi · publicado 22/12 02:49 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxORGhUUm81d3BwNng1OXBFNi01TWw0a0x0MVQtNGZnaS1Ea0pfZWl2M2VoXzBHUWJvVW1XSHYyMVZCbHlqcjNNMzNUbGlyVVltRGM0aHNaYXdIeHAwWHd0cS1sanRObzNEbEZyRFpYelFCcDk4dXdqOGZvSnpkMlFyR3JfcGRYQVE?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +5 condominio (título); +1 fonte Google Notícias: aluguel
+7. **Minha Casa Minha Vida 2027 terá novo teto de imóveis e pode financiar casas e apartamentos de até R$ 600 mil**
+   - Fonte: NSC Total · publicado 21/12 19:22 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbHFKWWRnZy01QzZFZXNnSEhiZWlrN09GaEt2SDJMeVViWTlSYmppaV8xbWRDVF8zTHd5cWVxellPRS1XMS0ycDJDZzFrOWZud1liZ1pUamhJSWljTXhrcVZlYlpIZHpaS244eHNfYnYzQWdwUDVYRmQ3MFZ1TmtqaUVneGstMFVpUTB5cGJJRWE3eUw2cXhOaG9QTDNWTTg3RlB2YzBwd21jYll0eDlZcVppRGFnR3NGYUdxeWFCQlo3NDZFdDJDOGJFYXFUWVJCWDRiT01CdHpoRVVF?oc=5
+   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: financiamento imobiliário
 
-8. **Fundos imobiliários podem subir 20%, mas renderam menos que o CDI em 16 anos**
-   - Fonte: Exame · publicado 22/12 05:13 · **13.5 pontos**
-   - Link: https://exame.com/mercado-imobiliario/fundos-imobiliarios-podem-subir-20-mas-renderam-menos-que-o-cdi-em-16-anos/
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +2.5 ifix (resumo); +1 fonte Exame
+8. **Casa de praia alugada para o Réveillon pode ter o valor total cobrado adiantado, porque a Lei do Inquilinato libera essa exigência só na locação por temporada**
+   - Fonte: Super Rádio Tupi · publicado 21/12 14:13 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPZDRMdVhCMHUzZ0xsQW43Qk0yQ0VmRGpoSm1meWZmTEk3M1ZpeURPWnB4alRYd3QydE9nVWlLSWJ2REVKOS0zS0VORVQ5cEhHUjRGS0tLQ1UwYjc5eW9wbW0xT29RckZZdi13Y3o5Q1BZR1VnajRqckV1R3lka3dJNWZnaXRUUQ?oc=5
+   - Por quê: +4 locacao (título); +8 lei do inquilinato (título); +1 fonte Google Notícias: aluguel
 
-9. **Proprietária pode contestar multa de condomínio por infrações repetidas do inquilino quando o prédio pula uma etapa antes da punição**
-   - Fonte: www.brasileirao.com.br · publicado 22/12 06:38 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMickFVX3lxTFBBcmM1ek5SQUJfcThtdUE0cFpyLVJnQW9vdUNtQ1Y2a3diZ1BXRTVLdURfbzVreFpmNUlRY25VcEtuVDllbnhfaDBfQzhFUVVXTENiU3BGdUlYNG5ObEtGOUM0WGJJc2toUFM0RzR0dVkzZw?oc=5
-   - Por quê: +5 inquilino (título); +5 condominio (título); +1 fonte Google Notícias: condomínio STJ; +2 recente
+9. **Filha usa o apartamento da mãe sem pagar aluguel e a disputa no inventário chega ao STJ, que decide quanto essa moradia pesa na herança** **[URGENTE]**
+   - Fonte: Crusoé · publicado 22/12 00:31 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPOFI5cEZRVmRyWGtJQjFtTzBvejRvWXA0X2tGbUJBZVpEOFdmRzZZdVJ6MGtxdlNMeUsyNUhaUTFFQWozMlVadjhiRjJoV1h2Ym1rOXcyRW83aS1iNVd0bXhyMW9nR1J6TjE5UzZQQUFTMl9kc1YzR0ZYbW1IVWJiZnctb1luQQ?oc=5
+   - Por quê: URGENTE: STJ: condomínio / locação; (já saiu outro alerta 'STJ: condomínio / locação' nesta execução); +5 aluguel (título); +3 alugue (título); +3 moradia (título); +1 fonte Google Notícias: aluguel
 
-10. **Setor imobiliário vê obstáculos à expansão do Minha Casa, Minha Vida em Belo Horizonte**
-   - Fonte: Diário do Comércio · publicado 22/12 05:00 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMie0FVX3lxTFBSWlpraVE5Q0loVDNmSlBJQ01GMVpmYmxreGRmRmcyTktNUlBTcUtVc1JMb05hc2t5SUpma3VkR3NPYXV6bi1oZnkxb2kzQWR0R3UwR3Z4VDBvaXRPZ0d0Z3k2MGJjSk5MNG9HWjVRdXdGblRDUXpzSlhOYw?oc=5
-   - Por quê: +4 imobiliari (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+10. **Governo Federal libera contratação de 680 moradias do Minha Casa, Minha Vida em 3 cidades de Goiás**
+   - Fonte: Portal 6 · publicado 21/12 23:42 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxNYi16X1RSdEdrM0N1SnlTOUhWZUhVRHE4NVdIT1RtOTRUbFRFWk1Gd19yYmRXd25ZZlpiMEVrOXRIM2g4dTlqTS1nSjFzaEd0Z1M0ZTdBRFBFbEdpOUttTEx3WEJHRkJ3SVUxdEZkSW0xVEVmZXMtZGxodkxsQ0RIMTFIdnhPYzVkdzRuV1k1Nl8xRXpUaVIwRUl0eWNnOTdBSm9LRGQybllDdlFKRnFqeTkwYThZNmNyY1UyNVhjVjI5eWZ1Ti16TVVJMHk?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
