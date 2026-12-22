@@ -1,0 +1,67 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-22T08:18:54.763301-03:00",
+  "quantidade": 3,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Preços de locação comercial sobem 0,28% em novembro, aponta Índice FipeZAP",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSHpXUEZyV2tKak5ZczVpX21KYVpZbzJDQ3dlMjJXaGxma21vS3JFQjhTelhBbEMwVFB5LW5aYkxqdzgtWVhIOWlhOTB2VVNVQ25PbVgtaW8yb1c2OUpPbWZXeUo3ekF2MEJCSG5QR0I2X0VQd3RrTFo4Z0ZpRHBHQ0x0bjFIR0ZRSXVTa0FLMG1PLWlBZ2poZHpkV0hQc1NLYlZRaHI0OE4yN21yTkE?oc=5",
+      "fonte": "Google Notícias: FipeZap",
+      "veiculo": "Rádio Guaíba",
+      "tambem_em": [],
+      "publicado": "2026-12-22T10:30:00+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Divulgação do FipeZap",
+        "+4 locacao (título)",
+        "+8 fipezap (título)",
+        "+1 fonte Google Notícias: FipeZap",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Divulgação do FipeZap",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Inquilino paga os aluguéis atrasados para escapar do despejo, volta a atrasar durante o processo e o STJ decide que o contrato pode ser rescindido mesmo assim",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSllPOEdpZnJUa3ZmanVjeTdWNkkySHMzUWhGaGFKNFZSWGdjdjFUdHQ2TkxTbnliUmszb1I1T2tONVRTR3VNMXFiOUJqT3BRaGE2d3pGSElfbTBaSi1rN3YyZXE1YmdmdWQ1OWVNcUx6ZVlDUk02ZndCZndKa1R5QWRVUUZsMTBvYnRFd2dJN3Z5NTU5ZGhnaw?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Super Rádio Tupi",
+      "tambem_em": [],
+      "publicado": "2026-12-21T22:48:36+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+3 alugue (título)",
+        "+5 inquilino (título)",
+        "+5 despejo (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida: as mudanças no programa que afetam quem pretende comprar um imóvel",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmNfQmZZSERaSGwxNVpleTBBamVrUHN6ZlprQW56bURSeHluSmJkMXlvOFJHWi04d25MRHNsTkNGR0RRUS1lWndQa1FSYjNadEJFWEc2ZUVVNzNITmpESEtyQk9ZSUU5RmxGRHFNckU4M3FGOUNCZFlrTkE0RXN3WXp2THFyRVR0Y0lOb1hQbWVhdmNJYnlVdTlWQzRwVlB0alowNnpkNy1BdGYtSGpUTEs1M25PS1pGRTZ3Y21OZjNpQQ?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "VEJA",
+      "tambem_em": [],
+      "publicado": "2026-12-21T17:12:48+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imovel (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
