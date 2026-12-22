@@ -1,0 +1,211 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-22T19:56:03.850239-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Mercado imobiliário em 2027: cinco tendências que podem movimentar os leilões de imóveis",
+      "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/mercado-imobiliario-em-2027-cinco-tendencias-que-podem-movimentar-os-leiloes-de-imoveis-1.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-22T21:14:23+00:00",
+      "pontos": 22.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+4 imoveis (título)",
+        "+4 fipezap (resumo)",
+        "+2 fonte Valor Econômico",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O mercado imobiliário brasileiro chega ao fim de 2026 com preços em alta, mas sinais de desaceleração no ritmo de valorização. Segundo o Índice FipeZAP, os preços anunciados de imóveis residenciais acumularam alta de 4,87% entre janeiro e novembro, com aumento em 52 das 56 cidades monitoradas e preço médio de R$ 10.100 por metro quadrado. Em novembro, a elevação foi de 0,32%, abaixo dos resultados"
+    },
+    {
+      "titulo": "Mercado imobiliário de luxo em 2027: menor ritmo de lançamentos e compradores mais seletivos devem orientar o setor",
+      "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/mercado-imobiliario-de-luxo-em-2027-menor-ritmo-de-lancamentos-e-compradores-mais-seletivos-devem-orientar-o-setor-1.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-22T21:00:08+00:00",
+      "pontos": 20.5,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+2 imoveis (resumo)",
+        "+2.5 incorporador (resumo)",
+        "+2 lancamento (título)",
+        "+2 fonte Valor Econômico",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O mercado imobiliário de luxo deve entrar em 2027 marcado por estratégias de lançamento mais criteriosas, mudanças no comportamento dos compradores e desempenhos distintos entre o mercado de imóveis novos e o de revenda. Em um cenário de crédito mais caro, a capacidade financeira das incorporadoras e a identificação de demandas específicas devem ganhar relevância nas decisões de investimento. Segu"
+    },
+    {
+      "titulo": "Reforma Tributária adiada para março: o que muda para o mercado imobiliário?",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWl9JNEpHU0hJcEEtMTBXYVc0LUNpekVDVjhTcnUzYXQ3TElYUDNzYnAxbUJWVXRNMGVTcnVQZFVieHpuaUt0dmZmZWlNVEQyZWRTcWl4UzFScDNJbkFfdjJIWTV5MkpyRW1KYzQ3dmxMM1dIZ2tVVk5XejRRN1NiTndnQmtOMWc?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "portas.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-22T22:47:18+00:00",
+      "pontos": 16.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+3 reforma tributaria (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Réveillon 2027: aluguel por temporada ou tradicional? O que pesa na rentabilidade do imóvel",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWVRiWG9BcUhLSDN4RkRjWHJ5aXhBU0M3c1BETzl4UklSVWtFbTBfTDAxRjNFdk1zYnBBX251NTBwQlNqVE9BZHpUNVhfOURkc1k3cFJrSGNIdTJubUwtTURsV1VEQV91RE1rM2JRWXZuMUJtTHNUTmxGSzItbWFtM2x4TjlCUXFaSXQ0Q1hQcWpKSHJrUDBCNUNoLXdHZHJDRlNQZUo2UXhhYTZPaHFZRTc2c2hqbzhOWnVCUy1pY1FzVm1TQm1UVEV2dVhkS3ZFMHZVb2ZaOA?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Jornal de Brasília",
+      "tambem_em": [],
+      "publicado": "2026-12-22T22:08:21+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Aluguel de imóveis comerciais sobe 11,07% em 2026 e supera o dobro da inflação",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUZTR3RrS054WVdmV2NVVTQ5OVBGSXl4OHMwVVNyOXFBbmNvOUtIblYtZ2x4dzhMbVgzMTkyeHN6cm50WHN0UWdXd1JoTXhXLUFZLUdXQkw0UFBlZlhtc0FJTFZsTW11eEVEeU1xT1V2N0d6RFo3Wkx5RF9ndW1MT2RjTHFIRlp3ZlF5azZFNHJFT3FWOGRqRl9qM2I3ZUJ3cDhvV2J0aVgwSElQMm1GTFhLV0o?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Portal IN - Pompeu Vasconcelos",
+      "tambem_em": [],
+      "publicado": "2026-12-22T21:54:00+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Aluguel por temporada ou tradicional: saiba qual traz mais lucro ao imóvel",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHN1R2MyUlgyYUt1MjV6YkM1TGh4YUV0bDJVeGF0TE1fN3FvaG9MYnlGV3RUNzZSNk1lY296VW54ZzlDT1dzS0d6bWgtci05SjdZUGJlX215eXJsV3BhX1RTMDMxVE5CdVQ4QS0xSjlvdEZNb2pGaEVQSG1RUTdMNmhLYXEyalRjMVhaYlViSk10Y1d1RWdKMTEybW9raGdXN0k5QkNZalZNS1dIQTVadTllZjJpa1c1NjdBS05ncUNhelNfWmFXMGtqall6aTA2aVFSLXlfMlXSAd4BQVVfeXFMTlVQM18td050WTZMVFpoelc5WFQ1dHZLbWN1WHNndjE0dVl2bGRIbENORVlPdnFNaF9Jb3Z5TnJuTDdhMlZyMnpWWnVjMW9LV3dEaEt4YnQzelhWUHg1VmtzdlNpUm1UU29KLXB3b2Y2Ui11Ti1nZUhFRExOcm9sVWFuZENwRFdaYVRsWjJ5clNrQzcxTEc0XzdEUWNMdUw1SUFZRngtOWhEZEJVRkZwME5xQ0daNlk5RVdJQ2R5ZjVRdWxPQ09nYXZ5VXhhQnA3S19NU1BOcGdrWUxseXVn?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Correio Braziliense",
+      "tambem_em": [],
+      "publicado": "2026-12-22T21:00:00+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Dividendos de FIIs: seis fundos imobiliários pagam rendimentos antes do Natal",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sTEd6cjV3UDVPQ1dKVm5INVFzQVpsLVNWSlpnSTNoSHBKZUE5aXVjZWNKaFhoejVsQUQxQmJRVFNYLUU1QVN0czh0QVh6dk5hRGlRaU5Kczg0RkRleHZUMGtpNHZlR2xOcHhGdk5hMUtObnJ3MWctcXhB?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Gazeta Mercantil",
+      "tambem_em": [],
+      "publicado": "2026-12-22T20:16:52+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundos imobiliarios (título)",
+        "+4 fiis (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minas Gerais lidera novas contratações previstas do Minha Casa, Minha Vida, com 1.698 moradias",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KaDIxNGRub2x4b1R3ZUxzUVhuR3BUQkNIVFpycVJwMDlyQmppUDB2cHhMSHhaR3EzT3VrSk1oRXNRd3RyOU9vczFEUXNSQ3V2NTZodDJmdkFwMk5CamV6YTJDZzc4bW9yZTd1SlZ4dTRSU01Nc0ZUTQ?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "Diário do Comércio",
+      "tambem_em": [
+        "NCNews"
+      ],
+      "publicado": "2026-12-22T14:58:00+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Avanço do registro digital de imóveis pode reduzir barreiras para a compra da primeira casa própria",
+      "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/avanco-do-registro-digital-de-imoveis-pode-reduzir-barreiras-para-a-compra-da-primeira-casa-propria-1.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-22T21:29:05+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+2 imovel (resumo)",
+        "+4 imoveis (título)",
+        "+1 financiamento (resumo)",
+        "+2 fonte Valor Econômico",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "A compra do primeiro imóvel envolve uma série de etapas que vão além da escolha da propriedade e da aprovação do financiamento. Análise de crédito, apresentação de documentos, emissão de certidões, assinatura de contratos e registros imobiliários estão entre os procedimentos que podem gerar insegurança e atrasos para famílias que nunca passaram por essa experiência. A modernização desses processos"
+    },
+    {
+      "titulo": "Jorge Henrique Marques Valença: por que o mercado imobiliário cearense está se concentrando em Fortaleza",
+      "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/jorge-henrique-marques-valenca-por-que-o-mercado-imobiliario-cearense-esta-se-concentrando-em-fortaleza-1.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-22T20:20:43+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 lancamento (resumo)",
+        "+2 fonte Valor Econômico"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O terceiro trimestre de 2026 redesenhou o mapa dos lançamentos imobiliários na Grande Fortaleza. Entre julho e setembro, a capital lançou 3.753 unidades, 62,5% a mais do que no trimestre anterior, e o valor geral de vendas (VGV) lançado chegou a R$ 2,4 bilhões, quase o triplo dos R$ 821 milhões de abril a junho. Nos quatro municípios metropolitanos acompanhados pela pesquisa (Aquiraz, Caucaia, Eus"
+    }
+  ]
+}
