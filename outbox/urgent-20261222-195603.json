@@ -1,0 +1,28 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-22T19:56:03.850239-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Novas regras do Minha Casa, Minha Vida alteram tetos e juros de financiamento",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOHIzVHdPblVvbFFGNlMya1NkLUhodl9PVjhnOVA1SVJUcHZVUWJhd0xMTmVzLURDYTRRUWhyMklDT204YUc0eVJNdU5MZDdUSWRZeHNhdU1kNDE1cUhqa0FscGQ0LVUwZXYwbDBkS2JyZ3lmOEZvOGhlZC1sUnFUZA?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "boca.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-22T14:11:28+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+2 financiamento (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
