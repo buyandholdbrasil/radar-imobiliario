@@ -1,0 +1,28 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-22T00:59:19.875778-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "ABRAINC aponta corte de juros e elevação de tetos no Minha Casa, Minha Vida para 2027",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3J5dnc0VU52UHhZY1g0czlBbHVsU2FGZmI5bEEtdHkxNTFzY1E0bXhPMUdvNk1tNWkwLWZVenJFRko5SWk3MVpkQThJODFrZW9RRW5LMlA1TGh5VUdVSmZqc0VjZjlBYUNzOWszdnBFSnh6NkV6c3YwSWh1VWh3SnZqeUtYREhmcFd4NktCdFk3NFZuSUNaTG9yblRiNWRwYlRTWkdvSUE3TVB0eEt0NTZBUWZ6dw?oc=5",
+      "fonte": "Google Notícias: crédito imobiliário poupança SBPE",
+      "veiculo": "Brasil Inovador",
+      "tambem_em": [],
+      "publicado": "2026-12-21T21:35:04+00:00",
+      "pontos": 18.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+7 abrainc (título)",
+        "+1 fonte Google Notícias: crédito imobiliário poupança SBPE"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
