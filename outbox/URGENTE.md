@@ -1,6 +1,6 @@
-# Último urgente: 21/12/2026 20:17:40 (horário de Brasília)
+# Último urgente: 22/12/2026 00:59:19 (horário de Brasília)
 
-Arquivo completo: `urgent-20261221-201740.json`.
+Arquivo completo: `urgent-20261222-005919.json`.
 
-- **Lucro da Cyrela (CYRE3) cresce +37% no 4T25** (Nord Investimentos)
-  - Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE9fRWlxVnRjWWNvUnVoU2xYdHRsaDFsUFNpSlU0NUJ5WlowZVROTGoxOERTaTJLSUdaTHdvcUZkSjdiRkZXSjFacmtMa2RNNGRqb2xUQmw1QU9oTXdWcEVRUnNEMXVhakcwR1FlZ0pqa0s5UGE3WTJFblBSMNIBgAFBVV95cUxPWTFSYkp4aXEyczRNWUdqVGJZSFJKZmhYYWZDNVRsWlQ2c19mNU9zd0lBSHpZRHk0T3NsT05tRWtYcTY5aGVPVlE4LUNGdVE3R0tRZkxRaXdvNTRXZl9JVWtFckdPbjNjUGZwNnc5d3pJT0kwVzN5a281WGl0M0ptMQ?oc=5
+- **ABRAINC aponta corte de juros e elevação de tetos no Minha Casa, Minha Vida para 2027** (Brasil Inovador)
+  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3J5dnc0VU52UHhZY1g0czlBbHVsU2FGZmI5bEEtdHkxNTFzY1E0bXhPMUdvNk1tNWkwLWZVenJFRko5SWk3MVpkQThJODFrZW9RRW5LMlA1TGh5VUdVSmZqc0VjZjlBYUNzOWszdnBFSnh6NkV6c3YwSWh1VWh3SnZqeUtYREhmcFd4NktCdFk3NFZuSUNaTG9yblRiNWRwYlRTWkdvSUE3TVB0eEt0NTZBUWZ6dw?oc=5
