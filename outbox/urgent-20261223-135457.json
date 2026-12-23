@@ -1,0 +1,26 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-23T13:54:57.816196-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Lei do Primeiro Emprego muda regras para contratações de jovens; FGTS será menor",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
+      "fonte": "g1 Economia",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-23T03:00:00+00:00",
+      "pontos": 5.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 fgts (título)",
+        "+1 fonte g1 Economia"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": "O Congresso Nacional derrubou na última quinta-feira (17) o veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto de lei conhecido como “Lei do Primeiro Emprego”. As regras valerão para jovens de 18 a 29 anos. Com derrubada do veto, aprovado na Câmara dos Deputados e no Senado Federal, a lei passará a valer depois da promulgação e publicação no \"Diário Oficial da União\". O PL prevê a reduçã"
+    }
+  ]
+}
