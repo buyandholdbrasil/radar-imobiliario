@@ -1,0 +1,46 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-23T00:00:21.488595-03:00",
+  "quantidade": 2,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Novas regras do Minha Casa, Minha Vida devem beneficiar construtoras, diz BTG",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb1Fwb3Mxcy1CMTJETWpQdUdzUWJLZnJKdXhPUlpzdW9fWVVFdnR6MFBLdHlWc1BwU2Z2WG8tOExpM1Njc0NRenFwbGJVR0ZPSjNGQzluNVdaU0trVEhZRVhpbklMbXVoR0hUSzV0NHFKQ2pBTWFlaUlQNnVRSm1LYVJNdkVtVFZuQW9XZERZQkZtN1JBYWxPZlI4aVROLWE0SFBvZU5VRTFONTVoRlRVM3FTdW9aWDA?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Money Report",
+      "tambem_em": [],
+      "publicado": "2026-12-22T12:04:57+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 construtora (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Inquilino recebe boleto extra para usar a piscina do condomínio e descobre que, para o STJ, a taxa cobrada só de quem não é dono é ilegal",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZm0xMi1xNVhfVlpGbE9wc29DZXhIazJfYXNJSWQ2WWY0NVRaajhYWHNmMDkyT1cxSXFaM2RhNjVRaTNiSjFNbFJhMFN3OFVGTjBIUlktbDFoRlVMTGd1Ynp4M0JZUDJtWFhiT21FblpwLV9kZURPVTg5SENFTDJFaWFYQWhGMElsc3RWcVlkTGwxLXBPZG1kbUFiU25Hci1WWWVsMnRUQXlnNXliVzg3ZllDN09GaVVxUTR1QUlJUDhtR3hMZldVQzllXzZJSUVmUU8yYjVMa3VSQ1VJd0RZOFQ2NWszaGUyMWdPb2cyQU9xQi02aTk5N1RfUzhfYkk?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "Portal 6",
+      "tambem_em": [],
+      "publicado": "2026-12-22T14:30:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 inquilino (título)",
+        "+5 condominio (título)",
+        "+1 fonte Google Notícias: condomínio STJ"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
