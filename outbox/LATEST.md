@@ -1,55 +1,55 @@
-# Último lote: 22/12/2026 19:56 (horário de Brasília)
+# Último lote: 23/12/2026 00:00 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261222-195603.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261223-000021.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Mercado imobiliário em 2027: cinco tendências que podem movimentar os leilões de imóveis**
-   - Fonte: Valor Econômico · publicado 22/12 18:14 · **22 pontos**
-   - Link: https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/mercado-imobiliario-em-2027-cinco-tendencias-que-podem-movimentar-os-leiloes-de-imoveis-1.ghtml
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +4 imoveis (título); +4 fipezap (resumo); +2 fonte Valor Econômico; +2 recente
+1. **Mercado imobiliário em 2027: aluguel e imóveis compactos**
+   - Fonte: www.guairanews.com · publicado 22/12 20:14 · **23 pontos**
+   - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNdzRYLXdlSHdKZHNMSVBlUlB0eERJZjlNNnVydnZZdVNJbzduS3FZQ2IzckFqOHB0MEVZbXVGbUV1dUMzNW1YZHhBWnR6b2JGcXRIUmRSWC1KOW9hcWVpMzhvYU5SM2ZFNXl3TFowY1FLSHV4aEVzU1h0UU9XU01sTmVsdldSdkdabTkyeFlWQ29Ld00?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +4 imoveis (título); +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: FipeZap
 
-2. **Mercado imobiliário de luxo em 2027: menor ritmo de lançamentos e compradores mais seletivos devem orientar o setor**
-   - Fonte: Valor Econômico · publicado 22/12 18:00 · **20.5 pontos**
-   - Link: https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/mercado-imobiliario-de-luxo-em-2027-menor-ritmo-de-lancamentos-e-compradores-mais-seletivos-devem-orientar-o-setor-1.ghtml
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +2 imoveis (resumo); +2.5 incorporador (resumo); +2 lancamento (título); +2 fonte Valor Econômico; +2 recente
+2. **CORONEL FABRICIANO TERÁ MAIS 500 MORADIAS PELO PROGRAMA MINHA CASA, MINHA VIDA**
+   - Fonte: MaisVip (também em: Vale 24 Horas, Portal Diário do Aço, vox97.com.br) · publicado 22/12 14:07 · **18 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxOUDJJOU1Mb2lROUdaeDJ4SnZlMmtlUGVqeHVNLVVTUWRaSjhQT0duVU9LdmwwaGJ5cVRCS2JNOW1XUDUzR01xUnFKeDcxQWVHek05cTd3ZHpPaGdabWI1RDJUcDRVN2VnS0R4SlZnMU4zWlMxYmV2ZzRtcVY3YjFQMTFiRl9yQTVtN3g4cWgzR1ZMN2cxSFgzSVRwOFo0QUF5a0hCMjJWRG9vZmVtM29KR2drRXpjZzBOZUE?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +6 em 4 fontes
 
-3. **Reforma Tributária adiada para março: o que muda para o mercado imobiliário?**
-   - Fonte: portas.com.br · publicado 22/12 19:47 · **16 pontos**
-   - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxNWl9JNEpHU0hJcEEtMTBXYVc0LUNpekVDVjhTcnUzYXQ3TElYUDNzYnAxbUJWVXRNMGVTcnVQZFVieHpuaUt0dmZmZWlNVEQyZWRTcWl4UzFScDNJbkFfdjJIWTV5MkpyRW1KYzQ3dmxMM1dIZ2tVVk5XejRRN1NiTndnQmtOMWc?oc=5
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +3 reforma tributaria (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+3. **MCMV Entidades, ou como transformar movimentos sociais em incorporadores imobiliários**
+   - Fonte: Diplomatique · publicado 22/12 13:32 · **18 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVRwb3l6a19xTGhiandpN0RabjIzck1SMU43MXhIcG5xRE1ZME1lTl9rUm5ZMmpQSTE0bXpNQmxiOVhUYVhJaU0zYkpUUEtPTFFHX3VkR0w0bTNzWVRpNWludHdsaWJfZER3OE1iX0Rvd0RVRHp0czhCMGNDM0hWeWF1XzNtcXlwSlpOTXp4X1VOeW95UUw1SmczWEZjVUVYWC0ydkMwbWNUbEFESU55d3Nncw?oc=5
+   - Por quê: +4 imobiliari (título); +5 incorporador (título); +8 mcmv (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-4. **Réveillon 2027: aluguel por temporada ou tradicional? O que pesa na rentabilidade do imóvel**
-   - Fonte: Jornal de Brasília · publicado 22/12 19:08 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWVRiWG9BcUhLSDN4RkRjWHJ5aXhBU0M3c1BETzl4UklSVWtFbTBfTDAxRjNFdk1zYnBBX251NTBwQlNqVE9BZHpUNVhfOURkc1k3cFJrSGNIdTJubUwtTURsV1VEQV91RE1rM2JRWXZuMUJtTHNUTmxGSzItbWFtM2x4TjlCUXFaSXQ0Q1hQcWpKSHJrUDBCNUNoLXdHZHJDRlNQZUo2UXhhYTZPaHFZRTc2c2hqbzhOWnVCUy1pY1FzVm1TQm1UVEV2dVhkS3ZFMHZVb2ZaOA?oc=5
-   - Por quê: +4 imovel (título); +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+4. **SENAI-RN, SINDUSCON-RN e CBIC formam turmas do Projeto Elas Constroem em Natal com apoio da MRV**
+   - Fonte: SENAI RN · publicado 22/12 17:40 · **17 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjJndTJKdDlmeTAwcUIydnV4QlplWThxX3BfUWVPaDFJYnhpanJHWFNvWDdMbmd5X19IY0o0YUdxSWNyWVVRXzZfNkNGVDFHdWlWaTFyNmJsVGF6MlluOXVsT2R6c0RLYkc1RjFPdnFkYTFYNVhEVG9ESndQenlfRHJJb0h2cVlfNFdBSzd0bjQzWklaSWRPUWF4amIyRGw1MGw5dFhJMW5Wcm91a3dNNU5GY1liOE5pdGF3?oc=5
+   - Por quê: +5 cbic (título); +5 sinduscon (título); +6 mrv (título); +1 fonte Google Notícias: MRV
 
-5. **Aluguel de imóveis comerciais sobe 11,07% em 2026 e supera o dobro da inflação**
-   - Fonte: Portal IN - Pompeu Vasconcelos · publicado 22/12 18:54 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUZTR3RrS054WVdmV2NVVTQ5OVBGSXl4OHMwVVNyOXFBbmNvOUtIblYtZ2x4dzhMbVgzMTkyeHN6cm50WHN0UWdXd1JoTXhXLUFZLUdXQkw0UFBlZlhtc0FJTFZsTW11eEVEeU1xT1V2N0d6RFo3Wkx5RF9ndW1MT2RjTHFIRlp3ZlF5azZFNHJFT3FWOGRqRl9qM2I3ZUJ3cDhvV2J0aVgwSElQMm1GTFhLV0o?oc=5
-   - Por quê: +4 imoveis (título); +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+5. **Prefeitura de Volta Redonda assina contrato para construção de 192 moradias pelo Minha Casa, Minha Vida**
+   - Fonte: Jornal Folha do Aço (também em: Foco Regional, Tribuna Sul Fluminense) · publicado 22/12 17:05 · **16 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQelJFeFM4LXNPbHR2RktzbTUzQTczc0ZnWXhkdFVzN3ZDVG1ZMWpJcHFpN2dvTDZNX3llUWs4WnFWU1BUNFZUTjY3SFZQcDBXcXVsNm53eWVDSmNIX1VhZ0s4OElERUpRY2pTZzkwV2RCRGxneXY0YWMwVjBnVUgzMTlmWDVQTVhLNzd4akNGYjlvSWRialcycWVSRDNsTHd5cE02R0Vsc2RJOE1hWFZTQldPeHhGWGZOTzVMaldPM2tpSFFKYl9lcVh1SkYyU19hb3kyX0tjaw?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +4 em 3 fontes
 
-6. **Aluguel por temporada ou tradicional: saiba qual traz mais lucro ao imóvel**
-   - Fonte: Correio Braziliense · publicado 22/12 18:00 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHN1R2MyUlgyYUt1MjV6YkM1TGh4YUV0bDJVeGF0TE1fN3FvaG9MYnlGV3RUNzZSNk1lY296VW54ZzlDT1dzS0d6bWgtci05SjdZUGJlX215eXJsV3BhX1RTMDMxVE5CdVQ4QS0xSjlvdEZNb2pGaEVQSG1RUTdMNmhLYXEyalRjMVhaYlViSk10Y1d1RWdKMTEybW9raGdXN0k5QkNZalZNS1dIQTVadTllZjJpa1c1NjdBS05ncUNhelNfWmFXMGtqall6aTA2aVFSLXlfMlXSAd4BQVVfeXFMTlVQM18td050WTZMVFpoelc5WFQ1dHZLbWN1WHNndjE0dVl2bGRIbENORVlPdnFNaF9Jb3Z5TnJuTDdhMlZyMnpWWnVjMW9LV3dEaEt4YnQzelhWUHg1VmtzdlNpUm1UU29KLXB3b2Y2Ui11Ti1nZUhFRExOcm9sVWFuZENwRFdaYVRsWjJ5clNrQzcxTEc0XzdEUWNMdUw1SUFZRngtOWhEZEJVRkZwME5xQ0daNlk5RVdJQ2R5ZjVRdWxPQ09nYXZ5VXhhQnA3S19NU1BOcGdrWUxseXVn?oc=5
-   - Por quê: +4 imovel (título); +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+6. **Aluguel por temporada cresce no verão e exige atenção às regras de condomínios**
+   - Fonte: Folha PE (também em: G1) · publicado 22/12 16:34 · **16 pontos**
+   - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxOTEZlTHdtaW1MdTdxSWQ4QzRTd3F3c3pGNE5BaFFSelpISndRd0hGM0ZsTkJsTDZQWC11cFk1Y09vdFFaTXdJYV9SWEpZa2x0MmgyUUhUcGVSODBQY002NGEzQlUzWDRJTUl0eEs3ZHkzckZsTVUzXzZiNWE5QUFzSm1KdDlibnJHR3RuMG5BcWsxNHU2UVlBWFRtdTdkUV9HcjNXLVk3MllfVmVZMFNn0gGzAUFVX3lxTE00ZVJXRndyQ1Fic2dHbzZGdzl2NUdyd1NQcUZ1NnVyT25qakdPRExZWjRoZ0s3RUlNSG9hYVlsTm5LVThyUzdyUGhraWpRSHdjYzlMQ1IyUFp1dTJITmJwTVB5Nm5IeGxTTHpEdWJYZHMtRTFOaHJZb0hjR0UtN0NrSjgtc2FHd3d0VDd1TmhDQzE3b0w2dWRIcGRFUlNkSlhxVlJ1eE5DZlVCZkN1LTJBNnJr?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 condominio (título); +1 fonte Google Notícias: aluguel; +2 em 2 fontes
 
-7. **Dividendos de FIIs: seis fundos imobiliários pagam rendimentos antes do Natal**
-   - Fonte: Gazeta Mercantil · publicado 22/12 17:16 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE9sTEd6cjV3UDVPQ1dKVm5INVFzQVpsLVNWSlpnSTNoSHBKZUE5aXVjZWNKaFhoejVsQUQxQmJRVFNYLUU1QVN0czh0QVh6dk5hRGlRaU5Kczg0RkRleHZUMGtpNHZlR2xOcHhGdk5hMUtObnJ3MWctcXhB?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +4 fiis (título); +1 fonte Google Notícias: mercado imobiliário
+7. **Fundo imobiliário do Patria compra 15 imóveis do Atacadão por R$ 744,4 milhões**
+   - Fonte: Times Brasil | CNBC · publicado 22/12 16:37 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRzA1MTB2R3dKM2VVY1UyRG9zUEgyVEk5TVBmYmRad25tNVZ0MTloTE1Rb2JyQ0VqR3dGbHZWdHdBOUp1TUpzTnpmRmtnTm9sXzdQY01hRERIekI5eXFNN3BwbmQ4Rlo1SElZU3ZQU3M3UWY5ZkJSSDZIbUFDOUMwRGhGOFFRU0hObjVhX3Z0OXNWTW9HamNEemxfcHFjaTdHQTlVanBGWV9LRXVYMWVsb3pvTUtxUHBhajNuSHNJVnhZdw?oc=5
+   - Por quê: +4 imobiliari (título); +4 imoveis (título); +6 fundo imobiliario (título); +1 fonte Google Notícias: aluguel
 
-8. **Minas Gerais lidera novas contratações previstas do Minha Casa, Minha Vida, com 1.698 moradias**
-   - Fonte: Diário do Comércio (também em: NCNews) · publicado 22/12 11:58 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1KaDIxNGRub2x4b1R3ZUxzUVhuR3BUQkNIVFpycVJwMDlyQmppUDB2cHhMSHhaR3EzT3VrSk1oRXNRd3RyOU9vczFEUXNSQ3V2NTZodDJmdkFwMk5CamV6YTJDZzc4bW9yZTd1SlZ4dTRSU01Nc0ZUTQ?oc=5
-   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: financiamento imobiliário; +2 em 2 fontes
+8. **Minha Casa, Minha Vida respondeu por mais da metade dos lançamentos imobiliários em 2026**
+   - Fonte: Bem Paraná · publicado 22/12 12:58 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMzl2R0RKeVRKVHBWOFFMMmRuQTdwcHVIQUFYT0N4Y2tpRjhRNGlBWVlob3Rta2hvU2g4UmdaWl9QdGlENTZXYzZpa1JFdm8yN05WQTBNNnhOOHRiRHZ1SmxQN0VISVZzVldhT0oxQ3hVUzM2aVhFaWthRVdRcTJkWVNSRVdic2NGdkhjN01ocXh3LTZiNDhNeXdMRDN0blBIcXQ4VlRFSGNpdHJ4NXhiaWlvbnhGdkEtZFJiVE9hUkF2U2VpZndaTnpBQU1abzc50gHWAUFVX3lxTE9vWkhLTERjblJXbDdsdXRDZVFTbGZENkFWQ0FqUHJDUkdsazd1MVBZeVhJdnpQbHRWRWc5YnExR09vOEg5SS1UOUtPOW5pOXZtUG8yQkJIbFNKYnYtUndLVWZBM0VaeWVDU3Y3N25PeDYwc0xpc2xpTWVIVDRYbGpnRHV0Rmx4Z3AtWElRV2tmN3FPZlhjaHdZbG42UUhsM3ZCcjVWY2VyMGNXUnJkZC14eGExZ0RfQzd0RWwxTUZBcm5xM0gwM09uSnZJbWM2SDlxWXBQd2c?oc=5
+   - Por quê: +4 imobiliari (título); +2 lancamento (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-9. **Avanço do registro digital de imóveis pode reduzir barreiras para a compra da primeira casa própria**
-   - Fonte: Valor Econômico · publicado 22/12 18:29 · **13 pontos**
-   - Link: https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/avanco-do-registro-digital-de-imoveis-pode-reduzir-barreiras-para-a-compra-da-primeira-casa-propria-1.ghtml
-   - Por quê: +2 imobiliari (resumo); +2 imovel (resumo); +4 imoveis (título); +1 financiamento (resumo); +2 fonte Valor Econômico; +2 recente
+9. **Minha Casa, Minha Vida terá juros menores e aumento no teto dos imóveis a partir de 2027**
+   - Fonte: Rádio Centro Oeste · publicado 22/12 09:59 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGlWUjVkUUhhR3pMQTJJQlJGMThySVpKMDE1TDBITkV2VGhoZi1RdlF2aTNLQXlha0RiVGVhWFNyaURSZVEwUjdFLWJ2dUd3V0pVRHhLd0xiTXZjRkppZzE3YldHbjJuTlVqMDlMcXpEUGlnUGw4dHVGMVBTT1BMci1RZ0wwMFlKVWhrT2pKMHFhZ0RMRGpnRDlScTh1WXoxMkNFZ3VzX2dLcHUwOEpJMjZoS05CVTUxdUxTU3gzcw?oc=5
+   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-10. **Jorge Henrique Marques Valença: por que o mercado imobiliário cearense está se concentrando em Fortaleza**
-   - Fonte: Valor Econômico · publicado 22/12 17:20 · **13 pontos**
-   - Link: https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/jorge-henrique-marques-valenca-por-que-o-mercado-imobiliario-cearense-esta-se-concentrando-em-fortaleza-1.ghtml
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 lancamento (resumo); +2 fonte Valor Econômico
+10. **Inquilino guarda o comprovante do aluguel e pode pedir um recibo com cada valor detalhado quando o documento só mostra o total do mês**
+   - Fonte: www.brasileirao.com.br · publicado 22/12 17:23 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiakFVX3lxTFBHZ1VodzdZVC1qUlZqNk54VFhORHdVbS0tek15TFRiRWtRVVJoZkV6dGlwNU5qc25ZcUdBbEZnbFBwclhsR1VDV3htY2xEVlBkN21IelNjblZTQUVnRS1zN2tPaUNwZEJSUEE?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 inquilino (título); +1 fonte Google Notícias: aluguel
