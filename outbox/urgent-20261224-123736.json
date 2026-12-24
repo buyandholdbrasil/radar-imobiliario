@@ -1,0 +1,26 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-24T12:37:36.192883-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Moradora do oitavo andar fica impedida de usar o elevador por dever taxas de condomínio e descobre que, para o STJ, proibir o acesso de quem está com dívidas é ilegal",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOcUpvM3NxSDlQb1A1Sjhwa1ZQT1lwUm04bVBBamk0UExKRHRQVVlubmhTX0tvZExSa0RkQkVWWTl6SWh3OWdLSjJTSzE0RUtpRVljR0ZQcnhXQVFUMDB3bEcwd2JZTXVpUUFNX3FNdW1MQUNvbGplb19ZVFBIOFpOVUZNaHh6V2U0Q2I0ZlZwVlFJeHViWWVTcDRjTWtKb1VqaEM5akNoOG9rRGJBVkpCbmhvd0RiMFpNb3pRcnZuY3dCYWttOU5zUW9pMnZsMjduNEF6NFd1bFZFSkltYUpweU51OTI3cVZMNzRYYWozLXd2eHVLeVpKNFBGT0RIODVReXB4a001LU8xSVB1RlJSdEliakF3XzAxRV9uNEU1eHJSV0QxNlE?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "Portal 6",
+      "tambem_em": [],
+      "publicado": "2026-12-24T05:05:15+00:00",
+      "pontos": 6.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 condominio (título)",
+        "+1 fonte Google Notícias: condomínio STJ"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
