@@ -1,0 +1,211 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-23T22:55:22.042642-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Fundo imobiliário desembolsa R$ 317 milhões por imóveis locados ao Assaí e à Cobasi; IFIX sobe",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU1RlTHNBVUpkVjVWbjNXeXB1cG9FOE5SLUhNck5nVDRKeVU1NVE2VHVJREREMm1TMjBwc05fTTkyUGtxYVhydjJicnBaUE16STNXMlktR1Jub2o4eU1tM19iRDc0Z3lSNUNFZURzMm1TYkZjYlY0S0hMSDdfYzlpa185c1BFM0hXcVd0dGVwNFRVVkp4am5tVWF2cFhCcW55R0hLQ0gxMnp5RUdvVEIwbnJHSl95U0V1V0VuaVBpQm1NOUFpcHdV?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Money Times",
+      "tambem_em": [
+        "Kinvo"
+      ],
+      "publicado": "2026-12-23T10:38:00+00:00",
+      "pontos": 22.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+4 imoveis (título)",
+        "+6 fundo imobiliario (título)",
+        "+5 ifix (título)",
+        "+1 fonte Google Notícias: fundos imobiliários",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Crédito imobiliário cresce 26,9% em novembro, mas saques da poupança se intensificam",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOVVLSEFKbFJxTWh2a3NWcUxNa3pPZWZucWRjUzkySDI4YmJUVklubmxIMFMtR3hMd1VLTUlQcm1uUm5weWE4VEZqa251bXJBRlpLT0g5eUJMdmphazUtMEhuemFkNWYzZmoyNENGLXpIWVMxVmQ1OXRINU5fVDVkeUtlaEJjcWRsZzk2MEs2d181Nm85QUVyS0FrM2RodXhwSWJESWRxVG5NcFE1eWFjT2tLRQ?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "Paraíba Business",
+      "tambem_em": [],
+      "publicado": "2026-12-23T23:00:00+00:00",
+      "pontos": 16.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+8 credito imobiliario (título)",
+        "+3 poupanca (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "IFIX fecha véspera de Natal em alta e acumula 4,56% na semana",
+      "link": "https://www.fundsexplorer.com.br/noticias/ifix-sobe-vespera-natal-alta-semanal",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [
+        "Fiis",
+        "Suno - Investimentos Inteligentes"
+      ],
+      "publicado": "2026-12-23T22:34:56+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+3 fundos imobiliarios (resumo)",
+        "+5 ifix (título)",
+        "+1 fonte Funds Explorer",
+        "+4 em 3 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O IFIX, principal índice de fundos imobiliários da B3, fechou o pregão desta quarta-feira (23) em alta, na véspera do feriado de Natal. O movimento consolidou a maior parte do ganho obtido ao longo da semana encurtada pelo feriado. Sua carteira de 2027 pode estar pronta hoje à noite. Assine agora e em 15 minutos […] The post IFIX fecha véspera de Natal em alta e acumula 4,56% na semana appeared fi"
+    },
+    {
+      "titulo": "Maceió lidera vendas para o verão; especialista alerta sobre aluguel",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWDJFZEZIOEZjOW1LeGE2RHd5MjdzTEYzOXpXTzh1UGxVVEVoTldQaG9WbHZSQW9uN24xSEdGc1plaEU3Tm9QZlJxYUpzU2loWVlLOVBWdVU0bUFNbWItQjR2MmpQLXM5MDRja2pnQW40R3p5Z25KNmlIUXZIaG1kdjZUU3YzSjNHbUVxWHF6NkY3YWk5a0d1R0lNMFJ0eEZ2Y3o2MXNHSUh5R2QxR0ZBTWoxYUVPMXVjVVZUZUs3UW5DaC1va2c?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Jornal Extra Alagoas",
+      "tambem_em": [
+        "TNH1",
+        "Cadaminuto"
+      ],
+      "publicado": "2026-12-23T17:34:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+4 em 3 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "INCC-M sobe 0,22% em dezembro e fecha 2026 em 6,78%; veja quanto pesa no imóvel na planta",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yUDRGOHVBZzVEZ1ZrNF9aa3pqbDNickpMb1JWN0J3MHFQbk9SWEtUcmlMZmZZUTNBaUZ3VGhNRWJ1S3FhTmpNR0IzYWNfcGJVc0k0b3VhMUNRd3pLOWpFcXhtdzNhRHNBdGUzaw?oc=5",
+      "fonte": "Google Notícias: INCC",
+      "veiculo": "melhorinvestimento.net",
+      "tambem_em": [
+        "ADVFN"
+      ],
+      "publicado": "2026-12-23T12:47:07+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+6 incc (título)",
+        "+1 fonte Google Notícias: INCC",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "HGRU11 adquire imóvel de saúde no Rio por R$79,3 milhões",
+      "link": "https://www.fundsexplorer.com.br/noticias/hgru11-adquire-imovel-saude-rio-de-janeiro",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-23T23:58:56+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+4 imovel (título)",
+        "+3 fundo imobiliario (resumo)",
+        "+1 fonte Funds Explorer",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O HGRU11 (Pátria Renda Urbana) concluiu nesta quarta-feira (23) a aquisição do Edifício Standard Building, no centro do Rio de Janeiro, por R$ 79,3 milhões, marcando a entrada do fundo imobiliário no segmento de saúde. O imóvel, com 8.471 m² de área bruta locável, está integralmente locado à Rede D’Or São Luiz (RDOR3), que opera […] The post HGRU11 adquire imóvel de saúde no Rio por R$79,3 milhões"
+    },
+    {
+      "titulo": "Fundo imobiliário corrige erro e reduz cotas em nova emissão",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdmM3RHJxRUlEbUpLa09kQkV5WUZhYUFENy1HSEtmM1dvSnZyTTcybXV4MHoyNmJKUUFma2d5c05welFXSERjb0xweEtsOUNiS0E4ZlRSTHNfMmMwdmJJdkk5eTVlX2txZ2RxT0dEWkV5dFpNczZQWWV6RzhHSDJRWGFVLXDSAYoBQVVfeXFMT2dSeU5MOHgzU0VoUUZlMENpSDNyVkg5SmY3c3VJT09WNDE3c0ZXZkJHNm9iT20wVTd6THA2WTIzNlJsNjJXMm9tZUhIbXJwZ1p4VC15RG9NRmhkbi1wNm1yaVl4Q01PZW4yUEtkQU9OVjY3Nkhsbm9qYXBPX29XZ2lwNjZBaFVWSTVB?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Suno - Investimentos Inteligentes",
+      "tambem_em": [],
+      "publicado": "2026-12-23T22:56:08+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Polícia Civil alerta turistas sobre golpe do falso aluguel em Florianópolis; veja como não cair",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGwxbXVUNkd6RU56QlZ4T1pGbmU4U1hVZDJ3NEt3QkliMmMwQkdrUi1IVHJUMVFyLWtOWWVVREp1Wk9aYjBwQ0ZTZktENGRxR3lUSlRiUHk5WHREQng4WmNwSGxreXB3eVloZ1BsVWo2MjJPWXBtc1FtMmp6akp5N2pCUXlELWVEOUhOa1dVNVN1RmxtT1lBdThRM3RqYzlTLVZCM2J2Yk9aS0lzZkg1NUIwWWlfYnBvR2RpVW1WTWc?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Agora Floripa",
+      "tambem_em": [],
+      "publicado": "2026-12-23T20:28:56+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Seguro Fiança Locatícia vai além da garantia do aluguel e exige orientação especializada",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVB2YW1ZYmYwZ3l4dGFwMlJ4cmphd2hXdTRmN2t4UXZTTng4TENEVTZ5MVZZVnNDU3lmbzY1S2lPbXUzYXB4V082Ymtmak1adWUtUWhiMDZ6VUt0WEhTVFQyMEs2MTBOU1dJNjllTWxjYjNPRjduR1F0M05Gb0UyNEVMQkNTcjFPNnozb29WX2tpZVJzYjZrd2VCNGVDMU1nUjVKLTJkcndVQ1JxYmNPWGFobHlva0tF?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "CQCS",
+      "tambem_em": [],
+      "publicado": "2026-12-23T20:06:04+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Anúncios copiados enganam turistas no aluguel de temporada em SC e delegado pede atenção aos dados antes de transferir dinheiro ao suposto locador",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUW5maXVmdXdRX2JVUk04Nl8xdXc2eTBJYXd1SUFZbjRBbWFCM2xObVZ1QVh5Z21HNG9STDl0NTFfVXQ1blRmMkpKMnF1b1BWeTI3ai1ZRlVkSFB4dTdIV3RmOTYyOUtZd0RaeTg4SlRIXzQ4Z0hVdktlMDUzaGVJVlJjZjE5WW9TLU5qUkdkYWlNYnlFN3hNTEsyemFaRzlBcmRSVXVCdUxKUEFDZ0ZjeUR6eXpEaC1iLWpWUTctUXBlenFnak9uOHd4VlppWHVvUTBxYVJnaVpRejB6bkNUYkkwaU5XaHpnZjNIRVFfMFRuSTd1ZHpqOWRtVFpuX0I2V29XcHhkZUpLZjA?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "ND Mais",
+      "tambem_em": [],
+      "publicado": "2026-12-23T20:02:48+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
