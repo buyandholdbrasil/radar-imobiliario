@@ -1,0 +1,26 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-23T22:55:22.042642-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Cury anuncia R$ 120 milhões em dividendos intercalares",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLXVnZFkxZ2ZEYWpFT0hSTzBIdTR4d1R1bTNmY2diQktVRjFsNXBNYjIxcEhPcUt6eGEtSkNZMDdONE5raW4wc2J3RnVBUzU5bUdjT3dQbFZjYnNwU0RSTkF6end4X3FPVVE3RXB3aWRZbHJmX19QZ0NUUU1OMERjYmVGNXZUbjZIWVBKRHExUHlLaXM?oc=5",
+      "fonte": "Google Notícias: Cury construtora",
+      "veiculo": "Finance News",
+      "tambem_em": [],
+      "publicado": "2026-12-23T22:11:42+00:00",
+      "pontos": 7.0,
+      "motivos": [
+        "URGENTE: Grande notícia de incorporadora",
+        "+6 cury (título)",
+        "+1 fonte Google Notícias: Cury construtora"
+      ],
+      "urgente": true,
+      "regra_urgente": "Grande notícia de incorporadora",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
