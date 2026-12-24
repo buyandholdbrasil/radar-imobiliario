@@ -1,0 +1,190 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-24T12:37:36.192883-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Moradora fica na casa do casal após a separação, deve aluguel ao ex e tem sua parte do imóvel penhorada para pagar a dívida",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTTRYdk5ybnJJM1h2VGZQYVVXRjhCN0c3eTdHUi0zYm91eERvbGMxanJ6SjlBOHZJeUpPY1lCQ2dPcHRlTzZZWkpyWjhEUUxULW1GckpXSGpEVzI1ZzdpZk5SXzh1MmU3d2xWS0ZIVVJvblRkendnZTc1Nk5jR0MtMw?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Crusoé",
+      "tambem_em": [],
+      "publicado": "2026-12-24T13:09:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Aluguel de moradias para militares: os preços nas cidades da linha de frente ultrapassaram os da capital.",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWldPQndtWjFGYTJKaGdKRXF4OEZkNEhkNDVITkxQLUd4WVVFcDlhRXpOaExhbC02YkxoUHpYSEVYZVlwMDJyenlQRjk3UWZCOXhBQkNTQkdsWTloV0ZHeEpmSXVaOTd6T3V3X2xGY25SV1ZkREdpcjFwWFZuUE51c2gxczJSZld5aURNbHY3ekRtZ1M3akRfQ3B1eGlzazBrb3c?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Kyiv1",
+      "tambem_em": [],
+      "publicado": "2026-12-24T08:30:13+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+3 moradia (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "MRV transforma 13º salário em oportunidade para quem deseja comprar o primeiro imóvel",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWm9URzVUeGUzcUFvY0lWajh5V21kR1lnT2NiU2dfdm5SYVRPQWJSVnhTbXRGRU9EQnJGNUl5YVp1QUxKcE8zeU9pRTR3MllQcmxDWDF3WmFrc1BMdk9fUFBfd05ITVFlOHVnQURyeTduMmFFRnRlTEFJN29nUUJLalFnUmFUX1BsSVdQT3JSU2RSNHh0d0dfa21QUlVPRTl4VmZsSVpJTWx4UQ?oc=5",
+      "fonte": "Google Notícias: MRV",
+      "veiculo": "Jornal do comércio do ceará",
+      "tambem_em": [],
+      "publicado": "2026-12-23T21:46:17+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+6 mrv (título)",
+        "+1 fonte Google Notícias: MRV"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "O \"desejo\" dos outros é um ativo no mercado imobiliário",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd3VEWmpWdlUzNm04RnY4VUZha1ZjQnQ2QW41ZkkwMURFWFdqQnpUSVYwSHpNQU9mN01yVEFlSVdsUF81dWZmQnFtVUdrYmNMUDBwUlFyQmhnRXpuNkl5eUd0SkM5c3ByaGw2N1ZtSUhFb0tDX3RTRmVFT3hrQm5EODRZcXMxUmRfZjdWS3duMFplU1NyNkpldlgtX0VnMmp5MUpFUWg0VVJGV2VYdVV1b3VULTZQajJzNVlESGVhOA?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Idealista",
+      "tambem_em": [],
+      "publicado": "2026-12-23T16:33:41+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Mulheres no mercado imobiliário: presença, liderança e transformação",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVdVdlM2bm9uNHpyckQ1ZDJ1WV9HR1FsRVI5ZzBXamtlRGlyeHJFc0pjU1VsT2hHQ0ZyTVJLQmFrME1LNHBfQk1EcGFOM3FYS0lpbWpMdkJfZ2Q3ZFZaRURkbFF4Mzh1blk0OHdNTFlIOWdDMDZJM0l2dDNXN2FtR0kwWG53M05CcFRveWQ3QTROYnU1djNKNFdjTlhIVVNqWFh1TFJLMUk2UE1feGc?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Administradores",
+      "tambem_em": [],
+      "publicado": "2026-12-23T14:43:10+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Distratos disparam, vendas caem e mercado imobiliário acende alerta para 2027",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc3c4cUlNR1czM1VRbnNYcU9SWmRVM080bTZxYnctdkZfcXJNN2IyeWpzQm5Jb3ZkYUE0YmJ5X21TbmxkYmIwZlJyMGZSZlo0MTR0YzVJNWdON1BKeWJaOGx4bXRCcXhNU24wS2tYa2daZDVSRXdDMGMtS0NacE1vdGI0Y1NjNnpUSXlaUFYzeGtYcWN3YXdndGpJRW5MUzM4d1ZETE1Hd1paVkR6RHhrYk5XMWNrd9IBvgFBVV95cUxQMXo0SHR6a0xWd1h4MlVuRU1LWVNlR3lnbkFORndyQWFlTi1pQ1R1U1NQZ3U3bll5WEh5UVhWUDF0cDBTUEYxb3lZRlRpOG5hNWwwQTJvMUpGcWZUVUhlbXdqaXBXVU1aQVJSVW1BNFpEaVFHVTZBM01vQnJoZ1FfOWJDQW14NkdSNnFiUm1hb29yTzZoaExDSkRrUzZ0U2FOTVRqdlFDRzNBTnpMckNqOW5iWlZNU1l2RzJNUnR3?oc=5",
+      "fonte": "Google Notícias: Abrainc",
+      "veiculo": "JM Online",
+      "tambem_em": [],
+      "publicado": "2026-12-23T13:04:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: Abrainc"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Lançamentos Minha Casa, Minha Vida chegam a 58%",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEZpc2JYYzc4RTRpdFRUNDIxX0dNem5lZDhJX2o3dG5KSHVLaEhGd19IR1B0dmI4MlE4NnliVVFRaU11UGNtX25yaTZSbnFtTU85aUZRRGVPSjF2Wl8wUkg0WGlZWE9NZUxqVjREN2hMcWMyOXAxdFlxQ1h6aDIwMlpYb2hkZEthUGc?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Gazeta do Povo",
+      "tambem_em": [],
+      "publicado": "2026-12-23T12:35:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+2 lancamento (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Mercado imobiliário em queda na Madeira",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BMWZNaWlvVEtWMWFsem9CSzl1cXl2MTRPNU9aRWJhNlBETlI5anhJOXo3VDVhbWJaaHRJSGFXUENTc0Z0dkhWak5zaUcwYXVlTGNBeldwODE2eVl3Mko2QmZqUzdhMVR4aUdTUjJ6ekVueHR4YlJwOUFtVW8?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "RTP Madeira",
+      "tambem_em": [],
+      "publicado": "2026-12-23T12:33:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Mercado imobiliário derrete no Brasil e 2027 pode ser ainda pior",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUm5XSU5IUll5VDk4VGlCUzc2TkhtZjhjeXBUcndxc3k5ckNXa1Z2VHBBcWdtaEJXdXRJRk1jaFo1NEw0ZmtCTXRIeklrY3hodUVYbm45eDhxeV9pVE5wVVpEYTBiU3FmLVVvTU91eTVSdFNLdGJRX1BqU3A4Wl9iVE5yMk01YTRKV1hxVnhKckt6aUtKT3ZXRFc0d2gwbGM4dzVfcURqWks2a3hjUHBXdFZzSQ?oc=5",
+      "fonte": "Google Notícias: Abrainc",
+      "veiculo": "Folha do Estado",
+      "tambem_em": [],
+      "publicado": "2026-12-23T12:22:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: Abrainc"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Retrospectiva 2026: o mercado imobiliário em Modo Avião",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPak1iejRCaldGNnlra29jRnR0VzJaNDZDbXk3MUJfdWJvX3MtRWVfWFAyRU1aMXR0QTN2MkxseXFPNDFoWTNzYjVUdnVnZ21jbWVQSWJqei1xRTJkNmZMRldWck5helVPTERXX1VhUUh1LXF4MUVweW0zMEJqdFpmT2p0WGRhbDNMVXliOXVtQVM0Wmt1?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Imobi Report",
+      "tambem_em": [],
+      "publicado": "2026-12-23T10:03:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}

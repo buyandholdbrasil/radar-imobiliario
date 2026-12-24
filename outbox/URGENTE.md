@@ -1,6 +1,6 @@
-# Último urgente: 24/12/2026 05:00:42 (horário de Brasília)
+# Último urgente: 24/12/2026 12:37:36 (horário de Brasília)
 
-Arquivo completo: `urgent-20261224-050042.json`.
+Arquivo completo: `urgent-20261224-123736.json`.
 
-- **Novas regras do Minha Casa, Minha Vida para 2027 ampliam teto de imóveis e reduzem juros; veja impacto no Ceará** (istoae.com.br)
-  - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTTUxYWRnaHVySlk5VFczMU05ZlRJNVNBV19tYWNfNUlzN3hlTWJfYmNtM2VXb1pZcHYwLWlMUks1am5sMVF5ODRvdE5TOWppRnExWUZjZFJHSTk0R2FYRXd4bDF5QXZWVXpVNEwtV2p6VllmRjVLbmpoeF9TRF8wSEJsM2d0TWxpTTdsT243aUZDZ2g2RS03b2x1OTllSW5jQll4WHFsa0gzUWFId0pSMTl5al9aRHlBM0F5S0VQUml4MEtZMnRpMy1Bdlo1OVp2cVVQVFNiRFJtdnQ1?oc=5
+- **Moradora do oitavo andar fica impedida de usar o elevador por dever taxas de condomínio e descobre que, para o STJ, proibir o acesso de quem está com dívidas é ilegal** (Portal 6)
+  - Link: https://news.google.com/rss/articles/CBMipgJBVV95cUxOcUpvM3NxSDlQb1A1Sjhwa1ZQT1lwUm04bVBBamk0UExKRHRQVVlubmhTX0tvZExSa0RkQkVWWTl6SWh3OWdLSjJTSzE0RUtpRVljR0ZQcnhXQVFUMDB3bEcwd2JZTXVpUUFNX3FNdW1MQUNvbGplb19ZVFBIOFpOVUZNaHh6V2U0Q2I0ZlZwVlFJeHViWWVTcDRjTWtKb1VqaEM5akNoOG9rRGJBVkpCbmhvd0RiMFpNb3pRcnZuY3dCYWttOU5zUW9pMnZsMjduNEF6NFd1bFZFSkltYUpweU51OTI3cVZMNzRYYWozLXd2eHVLeVpKNFBGT0RIODVReXB4a001LU8xSVB1RlJSdEliakF3XzAxRV9uNEU1eHJSV0QxNlE?oc=5
