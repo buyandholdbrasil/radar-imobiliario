@@ -1,55 +1,55 @@
-# Último lote: 25/12/2026 11:45 (horário de Brasília)
+# Último lote: 25/12/2026 17:12 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261225-114514.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261225-171252.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Reforma tributária muda a locação de imóveis em 2027 e exige mais gestão do proprietário**
-   - Fonte: D'Ponta News · publicado 25/12 11:00 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2cxVi00OGJqeFNoNWxWd0pyYXNGUTRuY09Gb1g0aUc3eGprMWVtLWNFeVNDeS1BaEdRV1lnRzBXdHh3T3RtV29zanB0bUZySE1zRm1XSHZNZnJvYURtVFRzdW1EcHh6UzBxYTNnWnVOZDlMdkRJN3NwMmFtTnR5NmM0aEhpdUpHUjBhSWFR?oc=5
-   - Por quê: +4 imoveis (título); +4 locacao (título); +3 reforma tributaria (título); +1 fonte Google Notícias: reforma tributária imóveis; +2 recente
+1. **Abecip aponta crédito imobiliário pelo SBPE de R$ 15,7 bi em novembro com alta de 26,9%**
+   - Fonte: Brasil Inovador · publicado 25/12 07:50 · **20 pontos**
+   - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQcVJJZTBXd09KVFNwcnBoVmY3UzRmTTM4UTdmc3kta2lQZEhKWFVic3JXZWR2dVJ3WTNLWEVuSmdCcE82RFZqRmlBdUlKUUl4NjFUUjlPWWNQRnZfOUp2SGx4Ri1PcVYtdE53MHBGZHdfVXU4aFo2WGxIY01UVzBvdjdpc0pzOC12SHlMSmtRZmUxcmM2YTlNUUtJcFZWSTlqU0drRlVyRkNGdVBvRS0zT1lyam4?oc=5
+   - Por quê: +4 imobiliari (título); +8 credito imobiliario (título); +7 sbpe (título); +1 fonte Google Notícias: mercado imobiliário
 
-2. **Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?**
-   - Fonte: UOL Economia · publicado 25/12 07:54 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzMySW5SeFZQS3dyWG9sNTVWZlYzSFJTdnNGelFaNDVoUVVuSHFxRHhRZ1U4empTRUxOcEFWQnhDSHY2UU1kdkpqQjhBeGpsUWtMZGpWLVVzRTFyQ1dic2M4c1NLUFFaMlhNWlhpUEZHeFJmS180QVhMeHpkTmJKN2syWTMzbGtoNkczNnpZVmZtS1ZBcnIzaEdwMTBoeGtveGF6Wnd3aE0teXFTd3M5TTRwX19BRXZHalVjX0hZbXcydEJiMUJTVng3Z002Zw?oc=5
-   - Por quê: +4 imovel (título); +2 juros (título); +5 selic (título); +1 fonte Google Notícias: reforma tributária imóveis
+2. **Minha Casa, Minha Vida terá imóveis de até R$ 290 mil nas faixas 1 e 2 e juros menores em janeiro**
+   - Fonte: Fatos de Mato Grosso · publicado 25/12 17:05 · **17 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcVNQZ0lKSG5vN01ZV1hjTEZReURCc3U3cnNFdWd0Wmh1Xy1YQUtSbngwWnpTZ3A5bGdDZ3h1LXlkQnVjdDh0ZFBTcFotX2FMX0xoSjBmWVlqaWNnb2w2ZTA0QXZPeDVFWEFpUXRaOW5JOEZTYzNLLS1RY3hjd3RFcW85Vm5URVI2X05weVg1RWxSaGZ0UmpKNlE2dmVKRkVqNWdINV9NVWltcEVwVDN4MlczeVNQYjllSVhTYmM3bDRMRzdwZmFDS1J2TjF5bkliQVFZM0FFaUpBQWd5OHc?oc=5
+   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
 
-3. **Habitação, Construção Civil, Aluguéis & Índice IDIC-30 — DATAX 3.0**
-   - Fonte: PIRANOT · publicado 25/12 07:20 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMibkFVX3lxTE80VnlIeEZyMmp0QVphbG9GR1otMXZMRXRfM1BBWjVhVWYzVlNWMGJ5ODlKM1JaVExUekVvZ0hDOUF0YTBBUFRVVlNwRnlQcWtWTm16UHVQNnRONWx5ZXhGbjBFNWFwc0VOa0xka2p3?oc=5
-   - Por quê: +3 alugue (título); +4 construcao civil (título); +4 habitacao (título); +1 fonte Google Notícias: IGP-M aluguel
+3. **Parcela simulada do financiamento imobiliário (55,4% da renda de referência)**
+   - Fonte: PIRANOT · publicado 25/12 04:42 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXY3Nk1VamdsbFJYdjRpTndtYWtvQzZqU2Y1MElCbGJfTGRSYmF0UXlSVVdBMm5YNTN5Y25nb1ZVejRvSFhGYWVaUWxJMmNCbDByM1NaRnBPV24zQkgxSnRHTzlHWWlrTkkwUGttc2d4SW9SWTVhRXN5TnRrbnVGMw?oc=5
+   - Por quê: +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +1 fonte Google Notícias: financiamento imobiliário
 
-4. **Habitação social integrada. Periferia não é lugar de moradia popular**
-   - Fonte: Folha Mercado · publicado 25/12 10:00 · **11 pontos**
-   - Link: https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/claudiobernardes/2026/12/habitacao-social-integrada-periferia-nao-e-lugar-de-moradia-popular.shtml
-   - Por quê: +4 habitacao (título); +3 moradia (título); +1 terreno (resumo); +1 fonte Folha Mercado; +2 recente
+4. **Com as viagens de fim de ano, aumenta a preocupação com golpes envolvendo o aluguel de imóveis por temporada. Anúncios falsos, fotografias copiadas de outras propriedades e ofertas muito abaixo do valor de mercado estão entre os sinais que exigem**
+   - Fonte: Instagram · publicado 25/12 11:30 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zMmdoRkZTcHM4cFFVejZFaVRKWlNOa2h5dG9GWjF4YkdmRTY5blNJblloNVNGSG5QMGc0NHhHTlBqN004S3ZXR2NTMGx5eFZSalE?oc=5
+   - Por quê: +4 imoveis (título); +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
 
-5. **O que esperar dos Fundos Imobiliários em 2027? BB-BI responde**
-   - Fonte: InvesTalk · publicado 25/12 01:29 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNODJISlhnZ2dXcUg1WTFyb1hzX2ViaVFhNHdUQm1iODNZb1lPT3JEeXVybUdNbXZqN0M1aEhUaGZQUGFXbzFWZkpqOHpKUFJELWw2eThNRVA0bzBiSnd1empraFBVM193X29GYzdkbVhXd1ZTbmJ1YmpyQ1hZX2xLU1dLU2lsUEg1aFVYd2gzbWRWaUk?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +1 fonte Google Notícias: fundos imobiliários
+5. **Minha Casa, Minha Vida: Bahia terá 650 moradias | PNBA**
+   - Fonte: pnba.com.br · publicado 25/12 14:52 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOWktyYlBjeEQ0YXFiYmJ5UnFMMW8tb0pmTVhaUnpyOExvSWRJSmt1Wnl1c3ktZ3VyNGl4Rm5QanFyRWoycmZCSERqckk3WUVFMl9UWHFiUGdyMnY0Sko1TjVteElqSDlZeVhXRXliLU9VV0V3anJRQkJUU05XVDFDaFR3dGZ4NG9odDlzS2NsVnVKbXdreURpWHk4Z19DdEQ3MGc?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-6. **Aluguel falso nas férias: veja como identificar golpes e evitar prejuízo**
-   - Fonte: vtvnews.com.br · publicado 24/12 18:30 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDBubVBJNDlkSFhWQVg1bzlRWGpyaWVEbHc3S1I4X3JmVy1zTnd4TW42MWdHSnlXbDhmVTFkQzM4dHpka0VCMmFReDNxQTlxNjNqTmVJc2wyU1NyTW5XZHpyV3NiQUhTQWpOZ0gtR3FZSWJTNU5FbmxPUjUtX3JMTmIzZUpqc1ZKQU1yeUxR?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+6. **Senador Guiomard vai receber 59 novas moradias pelo Minha Casa, Minha Vida Rural**
+   - Fonte: Ecos da Notícia · publicado 25/12 13:59 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQSm9uZWZpTFFnUFZ2UFFCTlU5elcwcWYzdFlKNVk4X1NWV0lod05mSXNNVm1LbmJkR0piSi1Za2Z2RWladTFnaVNaY2I4NloxekxyU1NMdnFuSTlQLWJBcUFYbVNnZFpzZldFTUVwTkx2SmF0SnBYbk40X0RlNy1VLXB5U3VPYlAwVVljS2pVUkM0OW5HY0dwUUc4UTNIVUJYSHJTWHdaWGdsVmpwano3bUgxSFM?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-7. **Vai alugar casa na temporada em Florianópolis? Polícia Civil dá dicas contra o golpe do falso aluguel**
-   - Fonte: CLICSC · publicado 24/12 16:15 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxObGRqZnVFaGZHNGM3VTZ0U09yTXZkcmtJaGxUeGNOOVdWeXRuWkZkQkJ6NzF4ZjQ0TzRzUEYtaU1PYTBIdjBoZlZCRlpmYXFzMVd6RmNZMW94LVphcHRJMmdDVzNrbG9wWVlKQUp3WmhIelVjSGpmWXZwdmxSWWYxYWFtbFVKMWQz?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+7. **Niterói muda isenção de ISS para moradias do Minha Casa Minha Vida** **[URGENTE]**
+   - Fonte: O Fluminense · publicado 25/12 12:09 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxOY0NhcGo1M1piTlZCMURwNHM4ektzN2tsazZuQXlWaV9qdjNIem96NUJHTkdJbm5JY2FxbEhGNkUxM3Z2WThLMk1ZVVRUTV9jNjZoTU93WDRFeUIwczdUSUZkSE1jb2trWDhrdkVjaU1kRDNBNW9mSS1uVUZURHo1dTIweDdhNnVkYTN5LQ?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-8. **HGRU11 compra prédio alugado à Rede D'Or no Rio por R$ 79,3 milhões; veja a conta do aluguel**
-   - Fonte: melhorinvestimento.net · publicado 24/12 16:02 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxQZFJSd1VDeDNpYW9qQkN5eThvMTlKR0VVTnZPRFpYR2N6TFk2a0hzM210NENkSS0wcUh6OFpPdXJ6OUMyQm5QMUVHOW9jZUVIYXBSWEN0UU51bjJNQy1nQmh2TmZIcmYzbXVOU3kySC0ycDdCLTRDS2lSR3MzQnFvbA?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+8. **Minha Casa, Minha Vida: três cidades da Bahia receberão 650 novas moradias**
+   - Fonte: MundoBA · publicado 25/12 10:40 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0VHM1VTdTdvdDhXWWdqZTBoSUZvaFY5RjVZY2oxMU9sbk41QUxvS09EQXZhWFNTR1BSOEwxeVRLTW1UbnVMbXpNNEJCajhPdGdBd0oxM2tMTUV3TktFdFpJcW5Ld2MwcGdhOUI3RzdudjEtYnNYWE12aEowQVF2S21ISVpSMVA3QUJyNzVVTnN4Z1R6azQ0M1ZxOFpxYzhxX0lsOQ?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-9. **Aluguel de mesas e cadeiras vira solução para receber família e amigos no Natal**
-   - Fonte: G1 · publicado 24/12 13:25 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRHRjYWRjSkNmRG5mZ0U5TmJCdmlac0FrZXhDSGVTbTZFREVtQWpFZkJSYUIxWGR5dzNHS2hOanJhdEpIOU5pSWdxNnlWQVZYOUFCZ29qdVd3azhZdXFwcnUxejJnNUxVVDBaNG1JRl95RUZ2bmdkZjU1TUpZUmYzdVZNZ0FLQ002V1lrZGRJRHd6YU9MdERYYUNrb1NyTG1nZC1iS0RkQ1dBSjREaVhZUmViWU5pZ1IzZUU5alZyMUUzTDFxNlE5Q2JWeDZvM09mZGgtRVpzaFNTRXFkUm1wNFlqY1l5NkNvZlN1TG5nODFCUzZJdlJkZWJVYmg2NU3SAY4CQVVfeXFMT09Ta0ttdFVQdWI1UTRlZEZuT09zSVFlYm5PNnNOdTVKbjllQXFHUTFJSE1YTXlVYmZmalM3dnBpZ3FadXpHZ2U0d1g4N0h1WkRnUnZidC1LeGxOaDNrQ1BVRDJ0Xy04NUtlV1hfUE5MUEZwSDJtdTRWRi00QkJ1YjQtVDZqaFpTam1RVmJ2blNZMlVULVN2NG1qQUtuUkpEYk9OVXY5NElzeTNvNXZkel96VHN4Qy1ybkt1TllwaDBpNTFRSEVCVWxKc3N4QXVCeEkzY2xtQXh6M0NmcjZzVVJuT3FPQ2xDY0lWcDdCVy1SYk1UR0VtX1RYSjRnYkJBcGlGSG1QY2RYWGNYRTBB?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+9. **Minha Casa, Minha Vida | Souza Gomes Construções vai construir 160 novas moradias em Vitória da Conquista**
+   - Fonte: Blog do Anderson · publicado 25/12 10:07 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE10bFJJTUo4SmNub2hQSlZESEpxaU1SMTc3M3hLRnZ5SEx2T3VSTjhra1lqRS1jVUx6cGNrWDhvajRrRjY0UHRtdTdBN0xZRHQzcVF3NzdydTc0QjE2NDctUw?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-10. **Golpe do aluguel de temporada: delegado alerta para anúncios copiados e sites falsos em SC**
-   - Fonte: TopElegance · publicado 24/12 13:04 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxPWC1sQUIwZGZwUEVjVjB4Wmt1REVGbUhVOWFJdjhaaVdfZkFIa1Y3bUg4WjEyM0hQcHZjOVpaakRuV1pTb3o3Z3BEcl9hOXZxY1dzWjNid0ZTeV84b2w4UWFUa21Lem5BVC1sZUxkRDJsS0hQMjZkYWx1UGx0bnB6YkpTdDdWZURkQ0pkaFdkUUFwYjVaZnZmNEVic0VYaVgwczdFbndKdjJXM3pNSFJSd1FkUXk3aXZ2Z1Q1UnZiaVU0LTh0SU55SkJ3?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+10. **Minha Casa, Minha Vida soma 2.907 famílias em nova lista de 24 de dezembro, com 2.507 moradias urbanas e 400 rurais**
+   - Fonte: Mais Minas · publicado 25/12 09:57 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdWVCanBjM21UOG1sZlk2NmVQOHVLTjdrMjlaLXlsRjc2dW5LSldwQjhwV1BBUEtvMXNkbnFPbmRDZ3JHU0tCZmtBN2o1SzFoMXU2WEdiU3BHWFFuWERzREVSZHYwQ0JVSXd1bWFZRkt4WGpfbFpiRHBMVnoxQ29aeE45NFVVWXBZMFBOWlpVazBNcTlPT3JqQWdldjNKUHBlek9wejVKLUwyMGYtX2pNUFVXM3VEZVNzcElFdGdyUF93bDdyNGtodTFCZWZMRHhvUVh6SURvd3lSSDY0Mm5FTExrQ3A5NmRH?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
