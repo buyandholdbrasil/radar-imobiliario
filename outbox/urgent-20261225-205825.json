@@ -1,0 +1,44 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-25T20:58:25.998496-03:00",
+  "quantidade": 2,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Dividendos da Cury (CURY3): R$ 120 milhões com data-com na quarta (30); veja quanto rende por ação",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSFFGclJVN1c2R1dKWjRad0hzb3dOdXJoTE9wMWxRTlNpSzA2SktoV0w4aDBJLVVYbVh0Ty13a1hnTGViekx0aTdzVWJMaEp0WGp1cmZQZzlvWFc2ajlPdlItc1Bjc2ktemxRclFmMFhvVE01aUVtWjIzT2lxMWhWWGVIRQ?oc=5",
+      "fonte": "Google Notícias: Cury construtora",
+      "veiculo": "melhorinvestimento.net",
+      "tambem_em": [],
+      "publicado": "2026-12-25T17:03:20+00:00",
+      "pontos": 7.0,
+      "motivos": [
+        "URGENTE: Grande notícia de incorporadora",
+        "+6 cury (título)",
+        "+1 fonte Google Notícias: Cury construtora"
+      ],
+      "urgente": true,
+      "regra_urgente": "Grande notícia de incorporadora",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Donos de cobertura de 519 m² pagam o dobro da taxa de condomínio dos vizinhos e descobrem que, para o STJ, a cobrança prevista na convenção do prédio é legal",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPUWtCdVltb2tra3BJcGxTRVVrWkdweDFEa3JRcmdMN1VBNkszWEo1M1Q3TXVLMDhUS2tFMmFnYUI2Mi1TdHNadDJibS1SSkNsSXNBQjYxdGFIazN4cFdDWVVpZmoyQlNoY2F3dFk2cDFVWjdxTkY4WERJV21pNDBhQ2NzbzlYSEdMMjQyM1YyX0V0aEt0QVRscTU0bFhBeFJwcGtsOUtHRGVmeGY4cjQxMVV6cFhRSFBKZ2pobXE1TDRQZVFCblpuRUgxV2FhbUszNE1jUUNtaFg1VW9zeXhnNHBweGg3a0tGU1o1QUp4MlV2aXU3Sktsb0x1bHRBak5oTTZ3OGhFWVdMT095cGdNNFlfUGt5Z2VfVEI4XzNxeGs?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "Portal 6",
+      "tambem_em": [],
+      "publicado": "2026-12-25T14:45:35+00:00",
+      "pontos": 6.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 condominio (título)",
+        "+1 fonte Google Notícias: condomínio STJ"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
