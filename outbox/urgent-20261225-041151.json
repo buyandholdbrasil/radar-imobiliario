@@ -1,0 +1,27 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-25T04:11:51.706306-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Casal registra o apartamento no cartório antes de receber as chaves e descobre que, para o STJ, o boleto do condomínio já é dele",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbUlTOUI2M3JPU1JpYXlDX3BIbE5sTlE2NzZGbHNtX0wxVk5oNkp5UFR0WjhFTWwwVExXbF9WOHFHZnN1eXJnTXlzWVdmejJ3dDdPcHFMNlctd3RqTGhZakhSMjFaNUtoNDNrcUZwd2o3QjNmeXpEWk0zMnBzNzZFYS1jZGtnMUdDVm85d3R4VFQyZ1JsXzY4OExjd0FuR2FyWi1BVHFiSU1VM1NjRDVhcWtPbkh1LUhRakRQWk9TXzB3ZEoyUXNMNXFJaDNfY1FjTUYyU2hzSXJITkgyRTVZSVRVZzF6Wm1mU0VxaUhybGU3TTg?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "Portal 6",
+      "tambem_em": [],
+      "publicado": "2026-12-24T17:40:19+00:00",
+      "pontos": 8.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 condominio (título)",
+        "+2 cartorio (título)",
+        "+1 fonte Google Notícias: condomínio STJ"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
