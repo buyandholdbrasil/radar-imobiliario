@@ -1,0 +1,194 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-25T20:58:25.998496-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Minha Casa, Minha Vida: governo anuncia 2.907 moradias em 23 municípios de 14 estados",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaE1hQTJhZzBtWUFYWXc4UlhXTWJMMFNXVnRHRi1Mbno5eWxiVjBBNkExX1JpNkt6cnZaQzJ4V3hiVTIxaUhSRm43eUZfc1hRc094OXdYNnduZVdkbU9EQUdZdFlhMUw5VUN4SEl2enloR3dFamhzRUhJTkRVV25aMkwxOUNYVVp2QmlLRF9BbnRwU2o3bEN4bVAxd2JoTUJmdjdUa3dkZjZhUVZ0?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "A Crítica de Campo Grande",
+      "tambem_em": [],
+      "publicado": "2026-12-25T02:00:00+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Férias de verão: golpes no aluguel por temporada exigem atenção dos turistas",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMENVaXFodjM5bWF3SjVHemJDRVlkTmNUNTBDZWpYdmoyZ052UEJBUUxHd3REZElzNS1kcUN3VnEzTGVjcjRMREt2ZTZkLUlLN1BHLXptUlk3YkY3eG5zTXBDcThrSFVXQkd0YTJxYl9iN0hXT292SDNzWXVHUHFydlduT3c2N2drY1BjX3pFV2F0OFh4NjlyeFBvZURBZ2ZmZlZzNWpQU1EwbS14dzhZbWlOZzRIZWtpVzZVQVRTcTVCQTY2ZWdCT3Fha1QyQQ?oc=5",
+      "fonte": "Google Notícias: Lei do Inquilinato",
+      "veiculo": "Acorda Cidade",
+      "tambem_em": [],
+      "publicado": "2026-12-25T22:30:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: Lei do Inquilinato",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida 2027. Quanto cai a parcela com juro de 9%?",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnhTeHVpX1U0SDdSc2lKZU40U2hSTXFzQnkxbVBEM0VjSUtFV1Fudk12WVJTSVUzaVBRald5OXdacUxSR3pVenAyQmpHOU5CeXdVRUJKd3pXbnBscDhEanc0RWR0d2NHMXROTGFqNVdhSHByVlE3VElwa3dSODV5b0xnU2ZqU0lRRXVPWUJuczV0QQ?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Revista Empreende",
+      "tambem_em": [],
+      "publicado": "2026-12-25T19:28:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Prefeitura gasta R$ 21,2 mil por mês com aluguel de duas escolas em Jacarezinho",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0dJeDd3UEJOaU1Nb2NpRVBkNTd5aWFjS096VWVZNy01UmkzN0ZsS25xR2tfYkZRb3libU03b1VQcGFLSS1udk9iU1hKYVJHdkhkSVEzZjJYSHV6UUZLb3NxUEptZW9jOHozckFDYTFTRDg2TTBlRVhITFBsT3JPdkdFcTd3VnBLMEVxNFFuSmVieEJIS1d4VUhhcGEwQU1sM1hPbFlrUzN1QkdOcEwxZ3RFQndXa2REeHE2am5JczhIZzlSV1BQazM4eVZEZmJoRHh2YWRn?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Portal da Cidade - Jacarezinho / PR",
+      "tambem_em": [],
+      "publicado": "2026-12-25T18:45:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "FGTS terá R$ 144,5 bilhões para habitação em 2027; veja as regras de financiamento",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTnRMQS1zTEQ0U19zWlhmY0VTalUxTmNuS01LdTRiaEdSN25SVFhiWS1FVzdWaDl5MGdVcnQyU2E1clNmQUxvVlAzSjZfUm1OSl9GRnhsR3N2d0tEZ1lhaVFqeVJ5ZEpPMVRSS1RUZTFVQ2Y4Yi1J?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "Gazeta Mercantil",
+      "tambem_em": [],
+      "publicado": "2026-12-25T16:39:08+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 habitacao (título)",
+        "+2 financiamento (título)",
+        "+4 fgts (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Governo oficializa R$ 144,5 bilhões do FGTS para financiar habitação em 2027",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUjVIQzRzOUNJS2hYd2ROcU9VNndfc2ZuUHAyNDFoX1p4d3Z3dmFfSmRjVUNJRU5FaUY1QU01UHFlV25VUVBFTVZNUGJ3Z0VYcHhSV0s2ZndwZlRUeUYwVUJrdGgxM0N0MlJ4bEdLNmpwdEd4VDlEU0FQWGFTaDFvZ2toVUxaZUlkVzJ2ZVhvQmRPaGRUOUl3T0VNVWpPMnBKMFJ3VDlEQ051MVJlR1F3?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "Brasil 247",
+      "tambem_em": [
+        "Agenda do Poder"
+      ],
+      "publicado": "2026-12-25T10:28:12+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 habitacao (título)",
+        "+4 fgts (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Duque de Caxias-RJ: Novo empreendimento aquece mercado imobiliário",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOblRQMm43dmZzbEpETmp5UWstN2E1NUFQWWZiVjVhNE5xR1k0aC02Nmh3VDNSeGdoZkhhSTNJWWt4QVEyOVVxdkhITVYwSmtCR1BteEpPUUp0M1UxRXdHZGdLYkt0MzBpQUlMMFl4Tm1DZjY4ODAyTkZ3dER1aWdoVXNOUWlYeWM1aHNKRm1iOGR0WVdJRUhFbA?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Diário da Guanabara",
+      "tambem_em": [],
+      "publicado": "2026-12-25T09:01:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Aluguel de temporada no Réveillon: 5 checagens antes de ir",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tb1BBazA4bFNidU9JWkx3b0ItS3Y3dGszNUFPNDRrNDJDaFZyQUpCU2lpOFg4bnhaQ292bnprZUIwVjk5OUZIZzlVMFNHX0d5LUFqczJVU21CY3RxbktOZEtUWjlWYVFZRWNKLW1TZ0ZSdw?oc=5",
+      "fonte": "Google Notícias: Lei do Inquilinato",
+      "veiculo": "NCNews",
+      "tambem_em": [],
+      "publicado": "2026-12-25T21:00:00+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: Lei do Inquilinato"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Nova Friburgo regulamenta benefícios eventuais e aluguel social",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnBub0pxaFVkeWs4Yi1YQ1NJTEZYRnZMWXIzbFEwRk5xUG5mY3hmYkR0TDlVNXdpdEtFYXJtQTg1X3VFR21JQnFGWU5nd1RIWmI5enduMC1NVTVxX1VpOU12TW55VVljWFliWkE4eUo0d2NUaWdzRjNMd3VaNkVDZEo4ZzAwRGRBaWRaSG1wdnhOR21FSVdXSlhwOA?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "O Fluminense",
+      "tambem_em": [],
+      "publicado": "2026-12-25T18:08:00+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Atingidos por deslizamento no Morro da Carioca terão aluguel social",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN2l6Ukh4a1E1SE05WUJnZy0tek9HVF92a2hDd0VYUTFDREp3LU5pMlYxMjlpbVY5clNxQmtBRkNBczU3dEZfd1NGbUoxLXVyS3JmandhMll6LTFhWVNHN3lDQ0pnX3VKc1I0c2tHbVBrdjY2YlJmc0tzLTl6eHE2dEpOZG5NNzQxcnRSYzJhRGtOSlNHYzZpZTRFbkZMY0Naa3E2cGhmT2xoakUxTG8xWm1tcXZCU1BOZ1dMLUdra2xacFFR0gHKAUFVX3lxTE5selpiampHTU5wZUl5MTdaOHQ0RHZvNWpDUTl1cHhhV1hwTy1DdllrMEoyU01QVGUtSUVKc2YxY3J6UVFhd0NpUkFoX0tTZzdpUEt5eVhHb2JIc3lFdkJWQUh6SVVtWWM4Zll0MEphNk1ndzNiUGZFV3dUUEVHTTRtYm9LRVZtZ0ItcWo5a1dJZnVLdk92LXpHMEx0V281QUYxSmtqWVg0NTZrTUJlM2VSVzU4bW8xdlgyTTNrSjBLNVJUSERCakprZWc?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "O Dia",
+      "tambem_em": [],
+      "publicado": "2026-12-25T17:45:14+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
