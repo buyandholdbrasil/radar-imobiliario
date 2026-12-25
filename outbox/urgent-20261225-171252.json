@@ -1,0 +1,29 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-25T17:12:52.966429-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Financiamento imobiliário em 2027: quando comprar e como reduzir o custo dos juros",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbGZrdk11RnBzWGZacE1pNmdzeHdhbGpkQ25HYmlOM2l5ektvUWNQNXZ6eU1VejVfaWZ6a0ttV2UyTDMxcUVuZkJpbFY1WV9ocTlDN1VHYlJwN1lnQ0kwRXk4a1llcVg3UTRNU0pyZ01LVkd5WWkydC0tTF9QdnhaN0h4VVlaZXVCOWMtZEtBQnJuSm9MeXhaY2ZhdGpDQQ?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "Diário do Centro do Mundo",
+      "tambem_em": [],
+      "publicado": "2026-12-25T17:35:00+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imobiliari (título)",
+        "+8 financiamento imobiliario (título)",
+        "+2 financiamento (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
