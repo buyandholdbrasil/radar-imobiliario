@@ -1,0 +1,28 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-24T21:55:00.900791-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Minha Casa, Minha Vida terá juros menores e novo teto de imóveis em 2027; veja quem será beneficiado",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU2cxclE1bEg4YmVJLWowdlVXZENNcmM3XzRKdFBkd2EtV19OTkVvQUVqUjdudzNKcWxCbk5yTjYxT2d1LWtadzRaSmdZRFBjYmg3Qi0wd29SVnJYamh1cG84bVU5TTROcEsxLVE5a01WbWNZVUR1ZkMtU2RJczQwdkxVeVZ2V1FsNGVPS0NucVQtRmIzZXpEbXoybll6WHl0R3NFV3hmcDBtQUJ5V3hjZnd2ODI2V2dQRGpVZXlKY2p4bXFLSVZTOVUyMHFXREdBS2hQSw?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "Últimas Notícias",
+      "tambem_em": [],
+      "publicado": "2026-12-24T12:55:28+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
