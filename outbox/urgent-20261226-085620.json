@@ -1,0 +1,47 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-26T08:56:20.184861-03:00",
+  "quantidade": 2,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Filha tenta vender a casa do pai e cobrar aluguel da madrasta e descobre que, para o STJ, a viúva pode continuar morando no imóvel sem pagar",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxONFlpaXJEZFJBaE5kSFBpZUFtY3NzcXhkT3A2RW5iYy1EZ2J4QTVaTFcwbFJwTlZtOUJSSWZ1bk80aHZtYjFVenFjNHM0aThzUUQtQ2xTTVRWU0xtRExCSWQyUnJkaTZQT3F1bGl2QUp4OVozVWRxc3VQaWthX1FGLTZpcUlMUldJSW5aanBzZzRrZUxuSngzenZ0djZkLVhEUl9kcVJGU3M5eHJnN2FlSWlPa1NfT1NMelRyMm5yU0hTUXRVODFGdUV6R0Y2dEM3TXJER01iVU9pbEdzeFFuWFlYWWhaVm1lM0dNQlVmUklGUVl1dlZUd3JaTDJmcG5sbGpJ?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Portal 6",
+      "tambem_em": [],
+      "publicado": "2026-12-26T05:15:34+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+4 imovel (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "O IPCA de serviços mantém o Copom em alerta",
+      "link": "https://exame.com/exame-in/o-ipca-de-servicos-mantem-o-copom-em-alerta/",
+      "fonte": "Exame",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-26T07:00:47+00:00",
+      "pontos": 10.0,
+      "motivos": [
+        "URGENTE: Decisão do Copom / Selic",
+        "+6 copom (título)",
+        "+3 ipca (título)",
+        "+1 fonte Exame"
+      ],
+      "urgente": true,
+      "regra_urgente": "Decisão do Copom / Selic",
+      "dado_oficial": false,
+      "resumo": "ARTIGO: Em novembro, índice subiu 0,36% no mês e acumulou 4,82% em 12 meses, ante 4,63% em outubro"
+    }
+  ]
+}
