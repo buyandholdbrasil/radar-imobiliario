@@ -1,0 +1,185 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-26T02:37:50.173286-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Aluguel pode subir quase 7% em Apucarana e Arapongas a partir de janeiro",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlM3Rkp3cGMtSmFqMkY2NTRJWmIyUHRwZDJHNms3b2h0bGQwR3pwX1hXWVhxQVAwTFcwcDhjU0pCZnhLc0x2cWkzdUxSUkJVdnhCcjctRG1jNGtvQjJ0aVlRT0hUSkgwTmtKanVQanRTWUNFRFdUVlg5ZEsyTlltaUtyQ2hyTDVKeEx5bTBLOC1ubmZ2RHRpWmFjZjk?oc=5",
+      "fonte": "Google Notícias: IGP-M aluguel",
+      "veiculo": "98fmNews",
+      "tambem_em": [],
+      "publicado": "2026-12-26T04:54:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: IGP-M aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Fundo imobiliário capta R$ 18,4 milhões em sua segunda emissão de cotas",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13dWZ5d1QyX3U1VFRKNU1xRDItbDZud0U5UF8tNk9uU2xsVE5yOFlEdkw4X2RhTE5iMlc3TDhpOWt3NmdwTGlnUWwtWVNxZS1jajMxSHc5ZFlTMFhxYVpJOW9HTFJZRGZMb3JfaUExN2ZiTmhFVUE?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Fiis",
+      "tambem_em": [],
+      "publicado": "2026-12-25T15:10:13+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Novo Código Tributário de Caruaru amplia teto para isenção do IPTU em imóveis residenciais",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWURTbjlvY09wY0czOEFzNUxoRUViR1ZUZy0tbmE5Nm1UaVM5ZDA4OFVaczJtZ0pLQjQxM1Z2UTVrVHFYd0tpZ2dSN0F5SklBU2xYRFRpSmpTYzlLcDBqcDNJUmN4cktZTm95aDZpZ2I5V0JmeUQzNUN1MDU2MzRNR1JQLXh5U3VtSmc?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "Blog do Bruno Muniz",
+      "tambem_em": [],
+      "publicado": "2026-12-25T15:42:00+00:00",
+      "pontos": 10.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+5 iptu (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Aluguel caro no Rio afasta morador de perto da praia",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/aluguel-caro-no-rio-afasta-morador-de-perto-da-praia.shtml",
+      "fonte": "Folha Mercado",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-26T02:00:00+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Folha Mercado"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Após um divórcio , o arquiteto Walmir Olavo Neves Júnior, 47, se viu obrigado em 2025 a mudar de apartamento para economizar no aluguel no Rio . Leia mais (12/25/2026 - 23h00)"
+    },
+    {
+      "titulo": "Acre terá 99 casas do Minha Casa, Minha Vida em duas cidades",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPakhHSkZERUZCV3RBUEtOQXVuV3BHNVFmbHBWV3JvZGRGNHJqVnREb3lIUUJ2OTB6X1hoUmhmWTRCeEo5el9CZzlFV3pXLTNCSlE4T0RGQ0tMWDVlTEJ1SHZ6Ukc1d1dxQWhRLXB1NEtEWUxCOThTMVEwR1diZC1jN29JbmdwZVptWVlQakZPWC0zWHVLR3JlYjVSaXg1RVVROVhmT3JzWTAwSXc?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "ContilNet Notícias",
+      "tambem_em": [],
+      "publicado": "2026-12-25T16:45:58+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida terá novos investimentos em Mato Grosso do Sul",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNTRzSXZCTGJZemdNQUVQZThpMGtoc2NlLXZsNVpIOWZrUXBjQ29tNzRHRkRybG1wUkxfUkF3S3dIczVsTXh3UXJ5TGxBSkRGVktkaG9IY3ZfUVUtc19UWEowS3VHWElFbFVUaTc0M3VrdkVrcHp3VURJdnB4LW9SZFYtbXJvNF9ZaUcxcGtiTFM3MXd1bDZ4OUxSR3J3bVdjXzZjaDdpSzc1bGRtalpMd1BULXpFcV9uUTFxYVBXMjdtX1hxeWxobzFFTGRBUQ?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Capital News",
+      "tambem_em": [],
+      "publicado": "2026-12-25T14:35:44+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "JCNET: Homem é morto a tiros após briga por aluguel em Bauru",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNVl2a2txTVBKSmY3Zl9wV2lQVVVOVXlJVDFBOGh6NHNBMjBoVktsdzVpb3JiUnU0QnhyeElUMDhUd3VMZk9GM2NrR2Fybk9qcVdLVHpqOFZMbDRvZERlYWZmeVhMdFdTSFAteTdLMGxzY080Rk9HNTFQLXZwWk04eUtWWnNKeVplUXFhd2luQVl3MTJQSURhenQ5eHBxSnY2bmJtSW9hYS12QTVpLVMxekdCSQ?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "sampi.net.br",
+      "tambem_em": [],
+      "publicado": "2026-12-25T12:48:19+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Governo federal vai construir 400 novos apartamentos do Minha Casa Minha Vida em Simões Filho",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTXc4R3UyTWR2X0d5S1VabHJZSmthajNCTzBOMW9UWXBTWG5Za3pJNDM5c0pBYmg4M1Vyb3RnQU0tamNBNEFDUWJYTktzMU1WSlZSV1RqdVZJenFzUlcyUEpWVkxHTUt4QlhWT3FaWTFCYjJLcVlNRHN0bHNPa2Zrc3RhZ1A5Y0hhTkNyVWdLMTdsZ1FVb3p4c2Nnd3I2S2xrS2djeW1IYkNjUERuVmQ0em5HLWE1QmEzblZ4YQ?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Portal N1N",
+      "tambem_em": [],
+      "publicado": "2026-12-25T11:56:19+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Golpes no aluguel de temporada: saiba como evitar fraudes e o que fazer em caso de prejuízo",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUExKOUhINVluR0JfUC1EdF8zTWNIM3JYODgyOUhTU3VCR0h1bFNFQlZVWmFVVlk4YWczbWN0OVRHc0lnelpfdFpnRS1Dd1pnRGVacTJZS1ZSbjU2VDJCSHItVXNRUWJhZThFM01HOFUwVXlmd3FEX21pb0gyWV9kX0ZGNDkwWVp4akI4djEzZTB4QjJPdzJ4RFRWRXdWVmtUYzNqbEtPdTZFcVFVQVBvMDRKOU5WVjZtanVPbDkwV28?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Rota Jurídica",
+      "tambem_em": [],
+      "publicado": "2026-12-25T11:33:02+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida atualiza faixas de renda: quem ganha R$ 3.200 pode comprar casa de até R$ 275 mil",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORC1DUDA4bUFtTS1lTG5zVzk2dkFyUkkwNkVDZGFYaU5iaU4wQ2pRTzNPbUF3VzZDWW5jRl8tdXR0OVNKcVhkWUphd2t1SUZRNnVCbFNDVmNydEM3RGtMeHAxeWZCcTYwSzVKdUwxbVBoNjBzLVJJM3pELU5FSFl1YjhqaHRIZ1EycWRpalFSd0JGRFlwRVR3OEFqa1A1R09HVFhQTHN4ckY3cWg4amJzR0o1OVZfUVQ0Y0F1WWx5RUtobXNEcVQ1TnZ4TEpRZkNCQ09HOU5n?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Diário do Pará",
+      "tambem_em": [],
+      "publicado": "2026-12-25T11:20:36+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
