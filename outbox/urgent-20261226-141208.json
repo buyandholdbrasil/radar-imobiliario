@@ -1,0 +1,28 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-26T14:12:08.793791-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Ex-marido cobra aluguel da ex-mulher que ficou na casa dele com os filhos e descobre que, para o STJ, ela não precisa pagar",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdnFsZDI1SC1WaVVuLVFuWlFBMW12V3MwOHBRd3FjcXFSa3h1anlNQnRwV2pFSGtjZnY5MTB4UDNZS1J6LWdNanZOTFN4TUtZU1hZakNONjJ2b2xDdGIwaHZrclFNUlVKSUV5dVhxb0NraXlCOFhWTnRGWkM3X2VtNE9OZnVaYnpBSzZ6b1RUeS0ycWMweUI2Tl9rUlUySkk3Q09MYkZWTmVMY2dMSlh3MVFsQzktM3hNbEdoRG9seTJOVHVXNE5YQm96YVgzZDRwdkZia2pVYjhmM2lSckR1REJOQS05cWM1UGgxXw?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "Portal 6",
+      "tambem_em": [],
+      "publicado": "2026-12-26T16:15:06+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: condomínio STJ",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
