@@ -1,55 +1,50 @@
-# Último lote: 26/12/2026 21:11 (horário de Brasília)
+# Último lote: 27/12/2026 02:40 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261226-211125.json`.
+9 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261227-024000.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Condomínio pode proibir aluguel por Airbnb? STJ vai decidir** **[URGENTE]**
-   - Fonte: Jornal SERRANOSSA · publicado 26/12 16:42 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE9PbWRoaEhEOVdLS2pFZ1pVLVlibnR2MW9hbElKWVJjU2FpbkZQclBOd2NzT3JQNUZUVUJjRU9TeVoyazdrRURIUUlBS0xGQ3FRa2lMMTBhSGhVRTFGWE1OZWJhV1A3SlFRT1VHOUFSSm5fV2ViZEpmZ0VtV3lmQQ?oc=5
-   - Por quê: URGENTE: STJ: condomínio / locação; (já saiu outro alerta 'STJ: condomínio / locação' nesta execução); +5 aluguel (título); +3 alugue (título); +5 condominio (título); +1 fonte Google Notícias: condomínio STJ
+1. **Incorporadoras querem Minha Casa, Minha Vida para imóvel de até R$ 1,4 milhão; entenda**
+   - Fonte: Folha Mercado · publicado 26/12 23:00 · **30.5 pontos**
+   - Link: https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/incorporadoras-querem-minha-casa-minha-vida-para-imovel-de-ate-r-14-milhao-entenda.shtml
+   - Por quê: +2 imobiliari (resumo); +4 imovel (título); +2 imoveis (resumo); +5 incorporador (título); +8 minha casa minha vida (título); +3.5 sbpe (resumo); +1.5 poupanca (resumo); +3.5 abrainc (resumo); +1 fonte Folha Mercado
 
-2. **Minha Casa, Minha Vida: saiba quem fica com o imóvel após a separação**
-   - Fonte: Jornal do Parabrisa · publicado 26/12 11:48 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mZ3pveGlzUnVOd21VUFVjXzNqRC1IRjhpaVk5N21rbmd0TjVSSkpvTUI1Q2h6VlFEOHVydUlSU3BBYWhoMWNtSGVtejVpNGQ1NjRtQVE3VjNNQWc?oc=5
-   - Por quê: +4 imovel (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+2. **Com crédito imobiliário mais caro, compra da casa própria vai exigir mais planejamento em 2027**
+   - Fonte: Folha Mercado · publicado 26/12 23:00 · **20.5 pontos**
+   - Link: https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/com-credito-imobiliario-mais-caro-compra-da-casa-propria-vai-exigir-mais-planejamento-em-2027.shtml
+   - Por quê: +4 imobiliari (título); +2 imovel (resumo); +2 imoveis (resumo); +8 credito imobiliario (título); +1 financiamento (resumo); +1.5 poupanca (resumo); +1 juros (resumo); +1 fonte Folha Mercado
 
-3. **Entre 20 cidades, só uma capital do Norte passa de 50% no déficit habitacional antes do contrato do Minha Casa Minha Vida**
-   - Fonte: Crusoé · publicado 26/12 11:25 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE1jc0dmblpXSTNSejFMRmdiQ29vQlhiRkM4TjdUVTV2QXBxaWpZeW40Zno0SGx2WHQ0TlMtLUlmb1B0TXptQXRQbDljUnFYQ3pJWnZIZHhQbUJDd0NIWXRwMGk4WGxCbF9IZDZCdWJxQm5JdmRyUXc?oc=5
-   - Por quê: +4 habitacional (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+3. **Fundos imobiliários: o que muda em rendimentos, riscos e taxas**
+   - Fonte: BM&C · publicado 26/12 15:54 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlJRQm5LekhRb0FiZVRuLVhVRjBXdlFkWFFHd0ZoQWNsLUdBMmVZRUY4UnEtaE5wS09HTGJhRlVZZE5QMVBkX3ZyTWtBREJVazRnX21PdUl5RjRDd1pnM2pQMjJCNGlLT2ZTNF9zdml2cVFsUUF4ZHREdDlGQ2l3bkdaVHA1bnMtYnc?oc=5
+   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +1 fonte Google Notícias: fundos imobiliários
 
-4. **Governo Federal libera contratação de mais 176 moradias populares em Palmas pelo Minha Casa, Minha Vida**
-   - Fonte: AF Notícias · publicado 26/12 16:16 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYmR4WGZPQUc2SElMa0pfSS1xbXNqY2FTWGJQbEdoYjh6aDJ0cVYtLUl3b1lTMDhsenNfWXladXBHcVRTVGV0OHBaUlFaYW84WFBKS0FxWUdwWjI5Y1RNcDVicVJNLVdQRWRGNS1WcTlPWGNJQ2Q1SXJwdGJpZjFNb1ZTVllYcmtlYjlQVWszUEt5TnRBNWVsTkVJa0pvMTB0MG1QQmJmNG9ELW1BRFhvMEZSRmUyQkxjaFJ5UmFIU1hIaDcydThfV0lLVFUxRUVz?oc=5
-   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+4. **Reforma tributária pode gerar economia de mais de R$ 100 mil na venda de imóvel**
+   - Fonte: Tribuna Online · publicado 26/12 18:39 · **8 pontos**
+   - Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE9wU0FseHZqQW11SUl1SnBWTlJEZV95eHJxbmVYR29BNWdCTEI4OGU4THJrakhFcnJ0Z3FfeTRWMmlQN2N1M0hxeUxQRGNQbGNWLXdUdkVzNlh4WjFKRUJKdmVxcHYzOFkySlpzYlNwZHNoeVJmR2otOFdxejRXdUk?oc=5
+   - Por quê: +4 imovel (título); +3 reforma tributaria (título); +1 fonte Google Notícias: reforma tributária imóveis
 
-5. **Bahia será contemplada com 650 novas moradias do Minha Casa, Minha Vida**
-   - Fonte: Portal Salvador FM · publicado 26/12 15:14 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOeTM3UFZud1drMk13MlhXMFpFT3BnYnVNMUhrT29obXJpT2FGMmF4Z0FsMmNkMVd3R3YzSEk2dnFwbThNSUs4ZTRib2ROaGRBZ1VSNG5mSHU5WVMzVkJER01pN2lVaFdBcHlMZjRDUnFDbHBZVXVzSXlUeHlORktpcjdTajN5M1lSdXpWUGd1N25RYVBpZ2R6cmFuZWprVjg?oc=5
-   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+5. **A Liga Digital está entre as 10 ONGs selecionadas para projeto do Instituto Cyrela**
+   - Fonte: Observatório do Terceiro Setor · publicado 26/12 20:37 · **7 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM2FKSFFUbGE4Rl9PbGhGdXBVTklpNGl3M0x5bnRzYXd4dXJySndsSGM1NkdIU1dqTklsbmVBZEhNN0JxSy1KeVVQb0pxZkxxZzIzOXBvTEN5a3FaaWJyN1BRelNWWDkyR0lJZXBtNkhJbl9pTUFtMjg5bndsNFJOcFFBYlhveE91YzRmMmtjRjJybXR2cGhRS1plTmVCa1ZRUndIUlJiY1QxdW02NC1Bc1dpQm5SZmc2?oc=5
+   - Por quê: +6 cyrela (título); +1 fonte Google Notícias: Cyrela
 
-6. **Niterói reduz ISS para obras do Minha Casa, Minha Vida; veja quem será beneficiado** **[URGENTE]**
-   - Fonte: Enfoco · publicado 26/12 19:00 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxOa3BTNm5YVWN3UGhzaHFUYUN0Qy11aEp5TjJHQXNRdE9icTB4M3RJUE05VjBCRElsQjNxblJIeTg4OE83NXo1b01hVlZxWlZPNjM2VEkyYnRMeWRHd2xBSy1OYjBOYzJHa0lJNkZ6RzBtTVUxU18zYm9PWmlvaEtIX0hPWEhzWVp0enFRalY0R09tTm9ZTWV6QllKbHA1QWhOcDVyWGd2Mm5xZXplNk5WVWo5WEpqLXA5M0hIWTBBQTFfY0N4V2c?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+6. **Instituto Cury, Instituto Semear e Poli-USP lançam programa de apoio a estudantes de baixa renda da Engenharia Civil**
+   - Fonte: Observatório do Terceiro Setor · publicado 26/12 20:37 · **7 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYUlkMThycGFEMGVjXzZSYVhaRzN1b1N0b253T0RxMFRQOXduWVIyNFlkLUF4ejdmeXE4OW1iWkxpZnZveGx3LWRpZGE5VlRzckRWSVJBc3dkSGVvakg0VHhDZkREWTY1djF0QUx3T1BicGg0dXlUNFdPRWs4MUxENk14T05KRmhsVFFKR2x3VFFnMGRFU3NkeV9RTkt6d1F3VFhBTEdJQlozMkdkdm1oZ3poU1FtOWdkT1dldXB3Z0FLcFJTZDFDSjc2blFwN1FadjVwME1Ma2o1Zm9tT1BKQ1pXU0I?oc=5
+   - Por quê: +6 cury (título); +1 fonte Google Notícias: Cury construtora
 
-7. **Vai comprar a casa própria? Minha Casa, Minha Vida muda em 4 de janeiro, com juro menor e teto maior** **[URGENTE]**
-   - Fonte: JP Agora · publicado 26/12 12:30 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFNldXlaQUJyc0c3YWNQYXVIbl9aWWhmNXpBdnpneFk4Qnh6VmhBbWd6enVvZUZiTW1jdEFBZjFJblhOTmhqWnJXMURoR0tKdWktN0lvelJ3bE9fOGlYTDNjNWx6bmhWUG1zNVBTY1UyTFhVRC1iSnlJU0hRR0l6UDNIMGcwNVZKbjQ4SE1FMkxQZUNNWmd4Y0RqdnZscGNCcU1OdVVJZ0VQTFJwNVduNG5lRUxkU1BHSlE?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+7. **Confira mais de 800 vagas de emprego e estágio em empresas como Usiminas, Grupo Zelo, Eneva, Grupo Equatorial e MRV**
+   - Fonte: Click Guarulhos · publicado 26/12 15:54 · **7 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMUk0eUVSUVE5WnJuNExLTVhESTZBWTFLSzlma0Exb0hJSWZHai1vOEt4ekVUUTA2WjZlWXZQamo2QjN0YnRMTmNwWmdqSUw1d1hpYmR2emJBM2UxWlZ6TG1QRlN5VlNlNWJiZS1tSEFNd0lYZF9CanloR2wtd0R5Sjh2NDdZcmNLZl9pd0pyUXhlUnExYTY4SXZTTGp0LWQ2eVl1Uks0SUF6V0drU1diLU82bkNBcjR4RENiRWtmX2NpZjloSHFuaXdWdDdKR2wzSTZqOFJJZEJ1OWtIY0V6YWJubW1odjU0Q1RFcjAzTQ?oc=5
+   - Por quê: +6 mrv (título); +1 fonte Google Notícias: MRV
 
-8. **LCI/LCA 92% CDI (+7,38% real) e FIIs superam imóvel em R$ 28.500/ano**
-   - Fonte: PIRANOT · publicado 26/12 08:20 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxOZE00TXlwdWZWV0M2bjNwNmh5SDVjNm8wem5IVGUxdlRvQmJiaks0c003V24wU2xnVFZTM0NheTBqRG9xak5JaTlmYWtEaE5ZUHR2cnYtbFNja051M2U2UGlmTHRudGxFZW5MRFo4bG05Tnk4alpJZEJBRm5WSFpHRmJrRHAtenRDQVhDLUFUUQ?oc=5
-   - Por quê: +4 imovel (título); +4 fiis (título); +1 fonte Google Notícias: financiamento imobiliário
+8. **Câmara de Guaxupé vota nesta segunda-feira projeto que prevê revisão do IPTU por decreto**
+   - Fonte: Revista Midia · publicado 26/12 20:36 · **6 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU3RIVldnVXo0SDJiUVVoOTNBNzRtank1QjkzZmc0MVJFZm1lN3Jud2M2NGxZTXVOLU5CTXlZMUpacXg2LVJwanRtUjhkcFJWNUFvcGF1V2NLczlReDVtQmdtVDJtUTNORmxfRENjZDEtQ2RfMkFQRmtiaDJIZ2tYV09scU8xdmE3Zlp6Y2NIeUhhc0tVVFgwcGlIMTRwVmc2S3BsSTcxRFM4c0lmV3U2NzJCS25EMlNtZTVDZHVYNnNzZlBTb0hmMHB3MWQ2bjdOaU9nOENBYTdiemxZNnpCVkd3emxydw?oc=5
+   - Por quê: +5 iptu (título); +1 fonte Google Notícias: reforma tributária imóveis
 
-9. **Decreto muda regra do ITBI para bens da Terracap**
-   - Fonte: DF Soberano · publicado 26/12 11:33 · **7 pontos**
-   - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxNNHN5WWJ1VXg5S2Q3V1JqQWNCSGJiRkxUZkZ6QmdNblFjdG1FUWhDWDF4cGcwSnc2MkdNNmNEaXMwSVVaa1J6b2RlNE93bk44cXdTQmN2RFZITU1SbXluenBQWEZhNnBOeXQtaHlKN3h0T2J5XzJ2UTVoTFFXamVrdGduR0NjQjhIQnZYNzlXMzhwQ1NKdkNkOXRabk9SRDlaazgzT1ZmU19IbmhIRGZ4SkVrVUxmZw?oc=5
-   - Por quê: +6 itbi (título); +1 fonte Google Notícias: financiamento imobiliário
-
-10. **Proprietária quer receber hóspedes pelo Airbnb e esbarra numa cláusula do condomínio que pode barrar reservas de poucos dias**
-   - Fonte: Crusoé · publicado 26/12 19:10 · **6 pontos**
-   - Link: https://news.google.com/rss/articles/CBMie0FVX3lxTFAyc2E3UnJXVEFXY3pKQTJKcm1UNTBvZjU2OG14WmY0NUNSNl9iUnBlY3lwLXV3eTNNdzQ2QTF6a01DZnRISzdENC1ENEo5LVhDSUNBOGEyZHVoODREWXRfOU1ZMUxSQUlWZVFIbnl3RmFYd3dZbS1vLXQ4WQ?oc=5
-   - Por quê: +5 condominio (título); +1 fonte Google Notícias: Lei do Inquilinato
+9. **Inquilino recebe cobrança de seguro-fiança e depósito antes de pegar as chaves e pode contestar a dupla exigência no contrato**
+   - Fonte: Crusoé · publicado 26/12 12:27 · **6 pontos**
+   - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUJiTUtDaWFsY21TQmRZYm85ZXRtZDFHQkx1bGhpU2p2T2paRGl6THE1RVBNcFFPSkxHTlNteVRDZ3hPLVgzbU90SktjRUJySVBfZlBwRDgtT09Cdjlmc1JLZkh2TzBsNzdHQmJkS3pMWEFzNlFCQ1NtQkEwVlVzaw?oc=5
+   - Por quê: +5 inquilino (título); +1 fonte Google Notícias: Lei do Inquilinato
