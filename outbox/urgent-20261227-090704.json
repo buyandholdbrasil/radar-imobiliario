@@ -1,0 +1,32 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-27T09:07:04.668832-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Incorporadoras propõem nova “faixa 5” do Minha Casa, Minha Vida para imóveis de até R$ 1,4 milhão",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbzRyb0JjaUNXSWxVczNLU016TFZXcUdtSU02ZTZRODA4SlFSNExfMEZkUGgxcFBCX2sxWWg5T0ZNenZSaHlhbEtyZTZudVhyN29XUHQ0d09hblJ6eXNCb1VocXFXWkFUYnFaZ1JnWTVJRGdhbkFIMnp1Mjk1VVZrUXlWcWVwakc1WGF0Q3picVNPM3dTS1dxN1FYYnhjSlhlX3I1UEc5NjVHRlRiU1FLWmhENVdRaFpxSXQyREZNSVFzd1hEZmEyZDliejY?oc=5",
+      "fonte": "Google Notícias: crédito imobiliário poupança SBPE",
+      "veiculo": "ES Hoje",
+      "tambem_em": [
+        "TV Sim Brasil"
+      ],
+      "publicado": "2026-12-27T11:55:13+00:00",
+      "pontos": 22.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imoveis (título)",
+        "+5 incorporador (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: crédito imobiliário poupança SBPE",
+        "+2 em 2 fontes",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
