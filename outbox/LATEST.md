@@ -1,50 +1,55 @@
-# Último lote: 27/12/2026 02:40 (horário de Brasília)
+# Último lote: 27/12/2026 09:07 (horário de Brasília)
 
-9 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261227-024000.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261227-090704.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Incorporadoras querem Minha Casa, Minha Vida para imóvel de até R$ 1,4 milhão; entenda**
-   - Fonte: Folha Mercado · publicado 26/12 23:00 · **30.5 pontos**
-   - Link: https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/incorporadoras-querem-minha-casa-minha-vida-para-imovel-de-ate-r-14-milhao-entenda.shtml
-   - Por quê: +2 imobiliari (resumo); +4 imovel (título); +2 imoveis (resumo); +5 incorporador (título); +8 minha casa minha vida (título); +3.5 sbpe (resumo); +1.5 poupanca (resumo); +3.5 abrainc (resumo); +1 fonte Folha Mercado
+1. **Fundos imobiliários: o que esperar de 2027?**
+   - Fonte: Seu Dinheiro · publicado 27/12 08:00 · **15 pontos**
+   - Link: https://www.seudinheiro.com/2026/colunistas/fundos-imobiliarios-o-que-esperar-de-2027-julw/
+   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +2 fiis (resumo); +1 fonte Seu Dinheiro; +2 recente
 
-2. **Com crédito imobiliário mais caro, compra da casa própria vai exigir mais planejamento em 2027**
-   - Fonte: Folha Mercado · publicado 26/12 23:00 · **20.5 pontos**
-   - Link: https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/com-credito-imobiliario-mais-caro-compra-da-casa-propria-vai-exigir-mais-planejamento-em-2027.shtml
-   - Por quê: +4 imobiliari (título); +2 imovel (resumo); +2 imoveis (resumo); +8 credito imobiliario (título); +1 financiamento (resumo); +1.5 poupanca (resumo); +1 juros (resumo); +1 fonte Folha Mercado
+2. **Minha Casa Minha Vida terá juros menores e novas opções de financiamento em 2027**
+   - Fonte: deolhonacidade.net · publicado 27/12 07:07 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1BiRmRmMW9FNG1vQ29QYjduY3MybmtidllpX3hBTzluTDNxczdfSEZkaWxHYmU5NHhPRGhreDRVemhZcUd1OEFsYkIxRXRfbE5wWmFzaTdJNUlWZnBhUVlqeTBZd1VzVExBV0I0NGJCUkVpZm4xSGxmbDNxOV84UWZDV1YyLVVSaWlXaW1iVEJLZjJvbjJTOXo0MFNVY0NQZ1RQREdIalVSMmFhc3pWdw?oc=5
+   - Por quê: +2 financiamento (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
 
-3. **Fundos imobiliários: o que muda em rendimentos, riscos e taxas**
-   - Fonte: BM&C · publicado 26/12 15:54 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlJRQm5LekhRb0FiZVRuLVhVRjBXdlFkWFFHd0ZoQWNsLUdBMmVZRUY4UnEtaE5wS09HTGJhRlVZZE5QMVBkX3ZyTWtBREJVazRnX21PdUl5RjRDd1pnM2pQMjJCNGlLT2ZTNF9zdml2cVFsUUF4ZHREdDlGQ2l3bkdaVHA1bnMtYnc?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +1 fonte Google Notícias: fundos imobiliários
+3. **Aluguel em Barueri em 2026: o balanço do ano e o que observar em 2027**
+   - Fonte: jornaldebarueri.com.br · publicado 27/12 08:02 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE5YTjNyNWplcjBDa1BqLTdYWEFDamdRU0hVWk1MemVIc200RTl6WVMzb1ZUTFlacWhtX2l2VEp4MnZvM3QtQWhTalJyNkI4a0F3VDBsU3NMQ2pxRkVIbGFyNzBTQUYtVlNDT0tYdTNDTDg1S2RHZjFTanZOYl8?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: IGP-M aluguel; +2 recente
 
-4. **Reforma tributária pode gerar economia de mais de R$ 100 mil na venda de imóvel**
-   - Fonte: Tribuna Online · publicado 26/12 18:39 · **8 pontos**
-   - Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE9wU0FseHZqQW11SUl1SnBWTlJEZV95eHJxbmVYR29BNWdCTEI4OGU4THJrakhFcnJ0Z3FfeTRWMmlQN2N1M0hxeUxQRGNQbGNWLXdUdkVzNlh4WjFKRUJKdmVxcHYzOFkySlpzYlNwZHNoeVJmR2otOFdxejRXdUk?oc=5
-   - Por quê: +4 imovel (título); +3 reforma tributaria (título); +1 fonte Google Notícias: reforma tributária imóveis
+4. **Fundos imobiliários giram R$ 114 bilhões, mas caem em 2026. O que pode mudar em 2027?**
+   - Fonte: Exame · publicado 27/12 02:00 · **11 pontos**
+   - Link: https://exame.com/invest/mercados/fundos-imobiliarios-giram-r-114-bilhoes-mas-caem-em-2026-o-que-pode-mudar-em-2027/
+   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +1 fonte Exame
 
-5. **A Liga Digital está entre as 10 ONGs selecionadas para projeto do Instituto Cyrela**
-   - Fonte: Observatório do Terceiro Setor · publicado 26/12 20:37 · **7 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM2FKSFFUbGE4Rl9PbGhGdXBVTklpNGl3M0x5bnRzYXd4dXJySndsSGM1NkdIU1dqTklsbmVBZEhNN0JxSy1KeVVQb0pxZkxxZzIzOXBvTEN5a3FaaWJyN1BRelNWWDkyR0lJZXBtNkhJbl9pTUFtMjg5bndsNFJOcFFBYlhveE91YzRmMmtjRjJybXR2cGhRS1plTmVCa1ZRUndIUlJiY1QxdW02NC1Bc1dpQm5SZmc2?oc=5
-   - Por quê: +6 cyrela (título); +1 fonte Google Notícias: Cyrela
+5. **Bem-estar dentro e fora de casa, acessibilidade e tecnologia são tendências do mercado imobiliário em 2027**
+   - Fonte: Bem Paraná · publicado 26/12 21:26 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMDdkN0NiRElrTmVyM0ppMEEtdFRFWExjc2hURDBRcFJrTnhWTUhLVW1PZmQwZUtFZ2Vmb0RqSHlrQlByRXE5aXhVZVR3cE5RRHZFNmJlam5mRWdXeHZGYlEyVF9fQ1VpMzJzMXdOTzkzV2pWdTg5aTVidFFVVm5ZQTlDWEFrZ2k5LTA3VndxZlJYdUJHWE1rN1JFdDV0eHNhTFhNc0c1cG1uVUtBNjFTX2VtNjVDU1NtZTJMOUFQV3VmeWxaQWNlSlRXWEc0a0xILThMa1ROUmRVeUV3ckt6UzJJbjVybHZF0gHuAUFVX3lxTE5hblJ5aUpkclNJcmhmdFNxQVlLSkVhRzNsU29iVzRSeVg2NGdhc2pWZkk3ODdraDZRcV9ub2x2VXRnN3JKa2xIN3F6eVl6clJQMUdUbkxpR1Q2N0dWUS1mbWxUc1FEQjd0b1JtaThJN19aSExPUDg1NXZoR3RIbTVBRGFBM2xVQlVhQXBka0VzZ1J3MzFPR0NRRmhqWFFjbnBBM1R1OEhWV0hBazNrWnkyYUJpTFNDMGNYeHA4VHpMa3RRLW5kMWRLaUdNUWI0QXUtcEpCXzVDaXV6QU1DdU9EblpLc0NhRm5DUVVoS2c?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: mercado imobiliário
 
-6. **Instituto Cury, Instituto Semear e Poli-USP lançam programa de apoio a estudantes de baixa renda da Engenharia Civil**
-   - Fonte: Observatório do Terceiro Setor · publicado 26/12 20:37 · **7 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYUlkMThycGFEMGVjXzZSYVhaRzN1b1N0b253T0RxMFRQOXduWVIyNFlkLUF4ejdmeXE4OW1iWkxpZnZveGx3LWRpZGE5VlRzckRWSVJBc3dkSGVvakg0VHhDZkREWTY1djF0QUx3T1BicGg0dXlUNFdPRWs4MUxENk14T05KRmhsVFFKR2x3VFFnMGRFU3NkeV9RTkt6d1F3VFhBTEdJQlozMkdkdm1oZ3poU1FtOWdkT1dldXB3Z0FLcFJTZDFDSjc2blFwN1FadjVwME1Ma2o1Zm9tT1BKQ1pXU0I?oc=5
-   - Por quê: +6 cury (título); +1 fonte Google Notícias: Cury construtora
+6. **Sophia Martins: o que a savana africana pode ensinar sobre o futuro do mercado imobiliário de luxo**
+   - Fonte: agitomax · publicado 26/12 16:48 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxNUTQ2OXk5U200N0NLcUxnXzRERmZGTU1reWdXZ3RHb2ZDTThVeHB1S0lObjlsVHBVQ1pGTWNJbGdJREhnU1pjM2dJajZ6cHVsb3BOOS1CQ0FRcV9OSWhUWmxqMHZvNnNRcUNiaWV3Q0FxeXM3Q19RVkJobkVXNTdxTzBPM2NleEJPZU5BdTdqX3VoRXNGRnRUQVlqaEc0NkJVNlIzMUgyRFhCU05JYVJEWHg5Q0pIX0R1azZKWU0yMm9NcTZBekJaVTNRNNIB0wFBVV95cUxNQ3lMbTdua3hVTjEyMTN2WTRfMHRTaG92MmVDcEVjNVZ3VjJCS3lVSFRWdGJPUFdDaXdYa1hzS1J2dkZROHlWMTN2UHA5Z0ZvQjZyejhZSVh1S2p1SzktRVNiOVc2X1owM0pRTXlJMF9UcXlXa3A5RzlHcmc1cHZtbzJueFFFRENIaTk3YnRaOFFWcjVkS3BfLTZLZWFyOFNSQjdaZThtSGpXRkFJakx3UXhpMEdjNUFEM0pubjViMWlnQzF0b0MtS2VWN0tMRzlzVUJn?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: mercado imobiliário
 
-7. **Confira mais de 800 vagas de emprego e estágio em empresas como Usiminas, Grupo Zelo, Eneva, Grupo Equatorial e MRV**
-   - Fonte: Click Guarulhos · publicado 26/12 15:54 · **7 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMUk0eUVSUVE5WnJuNExLTVhESTZBWTFLSzlma0Exb0hJSWZHai1vOEt4ekVUUTA2WjZlWXZQamo2QjN0YnRMTmNwWmdqSUw1d1hpYmR2emJBM2UxWlZ6TG1QRlN5VlNlNWJiZS1tSEFNd0lYZF9CanloR2wtd0R5Sjh2NDdZcmNLZl9pd0pyUXhlUnExYTY4SXZTTGp0LWQ2eVl1Uks0SUF6V0drU1diLU82bkNBcjR4RENiRWtmX2NpZjloSHFuaXdWdDdKR2wzSTZqOFJJZEJ1OWtIY0V6YWJubW1odjU0Q1RFcjAzTQ?oc=5
-   - Por quê: +6 mrv (título); +1 fonte Google Notícias: MRV
+7. **O que falta para a Eztec vender o complexo de R$ 1,4 bi que alugou inteiro ao Itaú**
+   - Fonte: Exame · publicado 27/12 08:03 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE15RTluSmdlYVJ4VndwN18xRWNmNlZwYTYyUzBkVlVGb2plQ2ZqRDVqX3NGY1Y5Z2V1ZDNQRFl4MmJGdC1JNFNxbW1GaG1LLTQzSU9IZzZ2YWFrNGx6VXpNanh2MGJZWTJrRl8xZWFSLUhmejZ4VWZkUjdn?oc=5
+   - Por quê: +6 eztec (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
 
-8. **Câmara de Guaxupé vota nesta segunda-feira projeto que prevê revisão do IPTU por decreto**
-   - Fonte: Revista Midia · publicado 26/12 20:36 · **6 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU3RIVldnVXo0SDJiUVVoOTNBNzRtank1QjkzZmc0MVJFZm1lN3Jud2M2NGxZTXVOLU5CTXlZMUpacXg2LVJwanRtUjhkcFJWNUFvcGF1V2NLczlReDVtQmdtVDJtUTNORmxfRENjZDEtQ2RfMkFQRmtiaDJIZ2tYV09scU8xdmE3Zlp6Y2NIeUhhc0tVVFgwcGlIMTRwVmc2S3BsSTcxRFM4c0lmV3U2NzJCS25EMlNtZTVDZHVYNnNzZlBTb0hmMHB3MWQ2bjdOaU9nOENBYTdiemxZNnpCVkd3emxydw?oc=5
-   - Por quê: +5 iptu (título); +1 fonte Google Notícias: reforma tributária imóveis
+8. **Além do aluguel de lojas: a aposta em publicidade que rendeu R$ 82 milhões à Allos em três meses**
+   - Fonte: Exame · publicado 27/12 06:00 · **9 pontos**
+   - Link: https://exame.com/negocios/alem-do-aluguel-de-lojas-a-aposta-em-publicidade-que-rendeu-r-82-milhoes-a-allos-em-tres-meses/
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Exame
 
-9. **Inquilino recebe cobrança de seguro-fiança e depósito antes de pegar as chaves e pode contestar a dupla exigência no contrato**
-   - Fonte: Crusoé · publicado 26/12 12:27 · **6 pontos**
-   - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUJiTUtDaWFsY21TQmRZYm85ZXRtZDFHQkx1bGhpU2p2T2paRGl6THE1RVBNcFFPSkxHTlNteVRDZ3hPLVgzbU90SktjRUJySVBfZlBwRDgtT09Cdjlmc1JLZkh2TzBsNzdHQmJkS3pMWEFzNlFCQ1NtQkEwVlVzaw?oc=5
-   - Por quê: +5 inquilino (título); +1 fonte Google Notícias: Lei do Inquilinato
+9. **48% querem comprar um imóvel, mas cai a parcela que pretende fechar negócio em até um ano**
+   - Fonte: Revista Empreende · publicado 27/12 08:12 · **7 pontos**
+   - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxNYTl2RU9VNHBVVW14TDNsZWxnVnJ4Y1VWM0ItM0NGNDlvUGNnMTBMeVRrZndLaWozMzFyOE5TNVBjeDRBWHVzSWRQSFZ0Rmd2dU5pZDZEUUQ4ZGMyVUNLdEhhUDlmUVVUVUllMHN2Sm9aT25qMnBYdFljN1dabkhiYjNxNmpEOWpTdlhQQnRKVERHYk81ZllTdEI4ZmZpUFBZYWNlN1NwUlZuWC1CZGN5NDlJMTRsMWpYdUFRYw?oc=5
+   - Por quê: +4 imovel (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+
+10. **Posso derrubar uma parede não estrutural mesmo se o síndico proibir?**
+   - Fonte: Exame · publicado 27/12 08:03 · **7 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR2MxZmtoTncxbzczUUxpUkh6dEFSSVlHVm1fTzJGcUlkbWdPcEhCRk10cmVxM1JROHp3QXRYQlFHTmJFUHJJNHZNaVdlQ2MtWXZ4ZUgwTDUyVUdMZU1KVm0xOENfVFcxenprdnF1d0M1MXc2RDdlaTI2ZjczakxUemFCMWVxU2RkSXM5bnJ0TUZobC1nNVpMZ0lWR3pJaWFabXU5dS1FNUU1dw?oc=5
+   - Por quê: +4 sindico (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente

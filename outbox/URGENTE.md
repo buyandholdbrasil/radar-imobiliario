@@ -1,8 +1,6 @@
-# Último urgente: 26/12/2026 21:11:25 (horário de Brasília)
+# Último urgente: 27/12/2026 09:07:04 (horário de Brasília)
 
-Arquivo completo: `urgent-20261226-211125.json`.
+Arquivo completo: `urgent-20261227-090704.json`.
 
-- **Inquilinos contestam multa sobre o valor cheio do aluguel e conseguem no STJ um cálculo que leva em conta o desconto no vencimento** (Crusoé)
-  - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE1scFktR0Q3S09SWk9qeGdZX3NIenl6YnlfVEl3TkdBWjZUS0VJdHU4UkJwcVhUdk1SR2toLVJKSFJHcU9CUVg0WnJyTDZydllUbGlJQmtJVzFNMVVkU1FSWEdqaHFaTVlQMDA1aWhMS29fdV9MUFE?oc=5
-- **Niterói reduz alíquota do ISS para incentivar construções do Minha Casa, Minha Vida** (RioPress)
-  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWVBYcWN5OG85ZXcyZlkzaHk1S1RwNmoyTl8ydy0yd0pVMm12S1VCaEtYNDJSVlNPdlUwaDJFSUJOWG5kNDdlSHRUNjJtcFdiR1NNaEhHbWhtQU9BQ0tCamZOaFFPcFRfSmZ0c3NSSTctbjJYczBpcjBnVWE1QTBiYzdlSjBUekgyVGRlNGNGdVFGQS01OUhWNXVXSk1SVUFyMmptVUgyTWRobUU?oc=5
+- **Incorporadoras propõem nova “faixa 5” do Minha Casa, Minha Vida para imóveis de até R$ 1,4 milhão** (ES Hoje)
+  - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxQbzRyb0JjaUNXSWxVczNLU016TFZXcUdtSU02ZTZRODA4SlFSNExfMEZkUGgxcFBCX2sxWWg5T0ZNenZSaHlhbEtyZTZudVhyN29XUHQ0d09hblJ6eXNCb1VocXFXWkFUYnFaZ1JnWTVJRGdhbkFIMnp1Mjk1VVZrUXlWcWVwakc1WGF0Q3picVNPM3dTS1dxN1FYYnhjSlhlX3I1UEc5NjVHRlRiU1FLWmhENVdRaFpxSXQyREZNSVFzd1hEZmEyZDliejY?oc=5
