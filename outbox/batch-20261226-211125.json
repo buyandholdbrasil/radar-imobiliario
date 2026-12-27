@@ -1,0 +1,191 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-26T21:11:25.108660-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Condomínio pode proibir aluguel por Airbnb? STJ vai decidir",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PbWRoaEhEOVdLS2pFZ1pVLVlibnR2MW9hbElKWVJjU2FpbkZQclBOd2NzT3JQNUZUVUJjRU9TeVoyazdrRURIUUlBS0xGQ3FRa2lMMTBhSGhVRTFGWE1OZWJhV1A3SlFRT1VHOUFSSm5fV2ViZEpmZ0VtV3lmQQ?oc=5",
+      "fonte": "Google Notícias: condomínio STJ",
+      "veiculo": "Jornal SERRANOSSA",
+      "tambem_em": [],
+      "publicado": "2026-12-26T19:42:38+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "(já saiu outro alerta 'STJ: condomínio / locação' nesta execução)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 condominio (título)",
+        "+1 fonte Google Notícias: condomínio STJ"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida: saiba quem fica com o imóvel após a separação",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mZ3pveGlzUnVOd21VUFVjXzNqRC1IRjhpaVk5N21rbmd0TjVSSkpvTUI1Q2h6VlFEOHVydUlSU3BBYWhoMWNtSGVtejVpNGQ1NjRtQVE3VjNNQWc?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Jornal do Parabrisa",
+      "tambem_em": [],
+      "publicado": "2026-12-26T14:48:07+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Entre 20 cidades, só uma capital do Norte passa de 50% no déficit habitacional antes do contrato do Minha Casa Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jc0dmblpXSTNSejFMRmdiQ29vQlhiRkM4TjdUVTV2QXBxaWpZeW40Zno0SGx2WHQ0TlMtLUlmb1B0TXptQXRQbDljUnFYQ3pJWnZIZHhQbUJDd0NIWXRwMGk4WGxCbF9IZDZCdWJxQm5JdmRyUXc?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Crusoé",
+      "tambem_em": [],
+      "publicado": "2026-12-26T14:25:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 habitacional (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Governo Federal libera contratação de mais 176 moradias populares em Palmas pelo Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYmR4WGZPQUc2SElMa0pfSS1xbXNqY2FTWGJQbEdoYjh6aDJ0cVYtLUl3b1lTMDhsenNfWXladXBHcVRTVGV0OHBaUlFaYW84WFBKS0FxWUdwWjI5Y1RNcDVicVJNLVdQRWRGNS1WcTlPWGNJQ2Q1SXJwdGJpZjFNb1ZTVllYcmtlYjlQVWszUEt5TnRBNWVsTkVJa0pvMTB0MG1QQmJmNG9ELW1BRFhvMEZSRmUyQkxjaFJ5UmFIU1hIaDcydThfV0lLVFUxRUVz?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "AF Notícias",
+      "tambem_em": [],
+      "publicado": "2026-12-26T19:16:00+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Bahia será contemplada com 650 novas moradias do Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeTM3UFZud1drMk13MlhXMFpFT3BnYnVNMUhrT29obXJpT2FGMmF4Z0FsMmNkMVd3R3YzSEk2dnFwbThNSUs4ZTRib2ROaGRBZ1VSNG5mSHU5WVMzVkJER01pN2lVaFdBcHlMZjRDUnFDbHBZVXVzSXlUeHlORktpcjdTajN5M1lSdXpWUGd1N25RYVBpZ2R6cmFuZWprVjg?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Portal Salvador FM",
+      "tambem_em": [],
+      "publicado": "2026-12-26T18:14:45+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Niterói reduz ISS para obras do Minha Casa, Minha Vida; veja quem será beneficiado",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa3BTNm5YVWN3UGhzaHFUYUN0Qy11aEp5TjJHQXNRdE9icTB4M3RJUE05VjBCRElsQjNxblJIeTg4OE83NXo1b01hVlZxWlZPNjM2VEkyYnRMeWRHd2xBSy1OYjBOYzJHa0lJNkZ6RzBtTVUxU18zYm9PWmlvaEtIX0hPWEhzWVp0enFRalY0R09tTm9ZTWV6QllKbHA1QWhOcDVyWGd2Mm5xZXplNk5WVWo5WEpqLXA5M0hIWTBBQTFfY0N4V2c?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Enfoco",
+      "tambem_em": [],
+      "publicado": "2026-12-26T22:00:00+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Vai comprar a casa própria? Minha Casa, Minha Vida muda em 4 de janeiro, com juro menor e teto maior",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFNldXlaQUJyc0c3YWNQYXVIbl9aWWhmNXpBdnpneFk4Qnh6VmhBbWd6enVvZUZiTW1jdEFBZjFJblhOTmhqWnJXMURoR0tKdWktN0lvelJ3bE9fOGlYTDNjNWx6bmhWUG1zNVBTY1UyTFhVRC1iSnlJU0hRR0l6UDNIMGcwNVZKbjQ4SE1FMkxQZUNNWmd4Y0RqdnZscGNCcU1OdVVJZ0VQTFJwNVduNG5lRUxkU1BHSlE?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "JP Agora",
+      "tambem_em": [],
+      "publicado": "2026-12-26T15:30:00+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "LCI/LCA 92% CDI (+7,38% real) e FIIs superam imóvel em R$ 28.500/ano",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZE00TXlwdWZWV0M2bjNwNmh5SDVjNm8wem5IVGUxdlRvQmJiaks0c003V24wU2xnVFZTM0NheTBqRG9xak5JaTlmYWtEaE5ZUHR2cnYtbFNja051M2U2UGlmTHRudGxFZW5MRFo4bG05Tnk4alpJZEJBRm5WSFpHRmJrRHAtenRDQVhDLUFUUQ?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "PIRANOT",
+      "tambem_em": [],
+      "publicado": "2026-12-26T11:20:16+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+4 fiis (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Decreto muda regra do ITBI para bens da Terracap",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNHN5WWJ1VXg5S2Q3V1JqQWNCSGJiRkxUZkZ6QmdNblFjdG1FUWhDWDF4cGcwSnc2MkdNNmNEaXMwSVVaa1J6b2RlNE93bk44cXdTQmN2RFZITU1SbXluenBQWEZhNnBOeXQtaHlKN3h0T2J5XzJ2UTVoTFFXamVrdGduR0NjQjhIQnZYNzlXMzhwQ1NKdkNkOXRabk9SRDlaazgzT1ZmU19IbmhIRGZ4SkVrVUxmZw?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "DF Soberano",
+      "tambem_em": [],
+      "publicado": "2026-12-26T14:33:00+00:00",
+      "pontos": 7.0,
+      "motivos": [
+        "+6 itbi (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Proprietária quer receber hóspedes pelo Airbnb e esbarra numa cláusula do condomínio que pode barrar reservas de poucos dias",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyc2E3UnJXVEFXY3pKQTJKcm1UNTBvZjU2OG14WmY0NUNSNl9iUnBlY3lwLXV3eTNNdzQ2QTF6a01DZnRISzdENC1ENEo5LVhDSUNBOGEyZHVoODREWXRfOU1ZMUxSQUlWZVFIbnl3RmFYd3dZbS1vLXQ4WQ?oc=5",
+      "fonte": "Google Notícias: Lei do Inquilinato",
+      "veiculo": "Crusoé",
+      "tambem_em": [],
+      "publicado": "2026-12-26T22:10:00+00:00",
+      "pontos": 6.0,
+      "motivos": [
+        "+5 condominio (título)",
+        "+1 fonte Google Notícias: Lei do Inquilinato"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
