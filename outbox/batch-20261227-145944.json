@@ -1,0 +1,196 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-27T14:59:44.624187-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Setor imobiliário quer Minha Casa, Minha Vida para imóveis de até R$ 1,4 milhão",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRVMyaHV0cElNRndKYkNqckJ5MGNqOEpGUGRCbzRIajEwSXp3cmJHaHlwYXFJZEJXbXN0YndERVprSV9uS3ZTTEZjQ2hmRGd3RlotT1hMTFlxb0pwX3dUSHhsS1BQU0thalJyQWl1ZlFuejZmYUd5b2M4UEFhNktiNEEydEhrZXd5SzFqT2pXdEJIWjM4UFh2U1Ntc0RiVldlRG1vcEdsNURtMEVSSFlWVWx0Z0VaZHhXejZ6ZUYwYw?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "MT HOJE",
+      "tambem_em": [],
+      "publicado": "2026-12-27T17:20:59+00:00",
+      "pontos": 19.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida pelo Itaú: veja quem pode financiar um imóvel",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVXhBbWlGb2d4TnhXelpmRzh0NmttcUpSZFlwS3ZfUVZxOFduVVdBdGE5QjVMVmNtX04wN1ZVY1BRQnpuNWg2bGdtU0ZxN2k0NHpHeVFnblFuUERyUkJVOGJsYkFLRWNQUld0cVVpMHppU3ZJVEFseDd0WG55aVM3UmdVZ1dsbkV0cU1rbFJZSDdRZXVLTWRjR1lFU3VUWEZhMkpZ?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Agência GBC",
+      "tambem_em": [],
+      "publicado": "2026-12-27T14:09:44+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida terá 542 novas moradias em oito cidades do Maranhão",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNczc0bmFvSGx5d3B3TXBTWE1raFBMMFYxQ3pTUDRBYUlsdE8xVk1FTmdHRWpSdDNUY0h4ZUQyc2NVMkUxOVJka29zVDliMktZSEdZbjFDdlJjaXhrMjlIUDl1SFF1RU82T3ZHQ0M2bnljTUhZTzhtYkhiM0ZLc09WbXhSZTBlUGFodXRxTGtxQ2dIdDZJa2hXQVlXelc1MWlXS2FnSm5nbmhmazBiNURBYdIBtgFBVV95cUxPbUVYUTBmeUhGQ0VCQklpWFQ1VDRORjdmU3pDSmhkQXFUMW9oY3BIMjd5VU93b1hEX29wZ3RmUXpSbmpjSXB4a0NsOUVCUGxOQm1fS3JLQVF2WWZPd05keHExVFAzMTN3QUlZdXBUa19lUFh0dS1KaG5EalBUMTVyZXlZSWdzckpZODQtblBsbU9ERFZVeWt0WlV5bE16dHdvczZCRlliZmlQV1N1QUR4MDg5bml5dw?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Imirante.com",
+      "tambem_em": [],
+      "publicado": "2026-12-27T12:48:00+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "De mansão de R$ 45 milhões a aluguel de R$ 140 mil: veja os novos endereços dos famosos em 2026",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Fa2JiejdIMFRtTWxuRnVWb3FXSTNfdG9FT2M2NEVWOWhySTRfem5sUkJTREN6Nmo4eV93MEN1aFNZZkNWak5LVGVMRzl1djZfQVBqaEpSY3Y4Z0ZFMVBCb0xJUWphSGY5aDBrSjM1ZkVNZkcwelpj?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "NCNews",
+      "tambem_em": [],
+      "publicado": "2026-12-27T17:17:47+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Segurança Cidadã fiscaliza aluguel irregular de jetski e atividades náuticas em Ipioca",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQjJuTTNFSW5FRUhBUndhaUVaUC0xVjZ0YVBwVTViTjJhRklaUUl6QzloOW1hdDNUZk5LU1pkNmczWmNUWHhnQV9SVUJUUHhIU29QRXZLVjFjblFvQno1ekZCc1hMRm1OOW9pdmplejJPaElzRWFIdi1Sdi1yU2M1YWxzakpMOU41Ul9icDdVdFFiMktrZ1kybW5ZbFYtaGhNNGZ2NGx2dTBWcEg1TFp6N1hvbk5qcjduRlJqLTN0ZFJFTTgw?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Prefeitura de Maceió",
+      "tambem_em": [],
+      "publicado": "2026-12-27T17:13:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Vereador Gabriel Biologia gastou R$ 304,9 mil com combustíveis e aluguel de veículos",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVJHQ3hQZDFKMzNZUHJaX3ZFYzBUdVI2Qkc4MmVVd1hZX0x5aXV4VUdtVS1KdVlacmZTVXd0QXQ1WEhvb3owZ2hkTFFYaGdrU0NhNGRFREIwRGswUkhoX1hGVE9MS1ZkVERaMFh2Y19HYlV1VGdHWUJWbmNwY1pPYW5yQS1uOVVXOU1IWFdKMDR3bnlQc3VZLUpRSmN3TG5SSTVPOFVQRlBvTEFGX1VKaHJjZ1pGNGVrSVBzNk9PSQ?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Portal VV8",
+      "tambem_em": [
+        "Diário 360 Notícias"
+      ],
+      "publicado": "2026-12-27T15:21:21+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Arrematação em 2ª praça com ITBI STJ Tema 1.113 supera 100% do CDI em R$ 26.095 em 18 meses (imóvel R$ 500 mil)",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbWFDVUhqY0gzU0dHa2RQYTNFcjE3X3NBMVJ3TXRGZUticWRjQjczZnMxYlBzcUNZVGo2VlQ3ejM5ZGhKMngzRU1UNEx3TWl4dVJjRFNUcnZVRzNZNEhIenp3T05zSVFrYTRfUldTWEJTREZpdVFJSFk4bGp2WEp0S0NCb25SRDViaHI2RW9yZDNOOWN0VWhlRE01OGF3a1U?oc=5",
+      "fonte": "Google Notícias: Selic imóveis",
+      "veiculo": "PIRANOT",
+      "tambem_em": [],
+      "publicado": "2026-12-27T13:20:45+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+6 itbi (título)",
+        "+1 fonte Google Notícias: Selic imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Consórcio, financiamento ou poupar no CDI em 2027? Estudo com juros reais do Banco Central mostra economia de R$ 71,9 mil no carro e R$ 836 mil no imóvel",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQTQ1azFfZ2RwYXN4d3BZT01wLVZJeHNpNHZsaFZ1ZHVuVnNMSlpZbGVEQTRKYXp3ZXppQmNKM0pEXzZ3VnByTDg0VzVWWVAxNG00anVQd3Y4bHFoVllTbUhNNzBDb3ZHNnJXNVJxSkFWc2U4LXlXLWQtcVJrT3Q2RDFTTUdabWlOZUppdUpTYkp4YVVm?oc=5",
+      "fonte": "Google Notícias: Selic imóveis",
+      "veiculo": "PIRANOT",
+      "tambem_em": [],
+      "publicado": "2026-12-27T15:57:46+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+2 financiamento (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Selic imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Sem dinheiro para o aluguel, mas perto de herdar fortunas: o paradoxo da Geração Z",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMk5vUWNLT0ptb05fX2xXMTY1dzNpbXMwOGpFYVlVX3FGMmh2a0VFQ1BfbHJTMUU5ZDJ3c1lZSl9neHQxeVNvRktNZE5PNnpDNGtyRzM3czY4SERUckJfY2hOWlpGOEZ4bjRfTzlfUVVMOWd6ZjlQZFpTcHVCbk00clRveFFIdmZXZ2ZUaVEwaGJqbjUzTUlLTFY2TXI5emZnZ1N4V004OE9ySXNfbFpwR0xpQmt0enZYcjJ0Mk9maGlyVVkzbEdOcjVFRy1nWU03Ump5YVpEZnJjUkt5aVpCT3ZHR2JwdGNDUGFVaVBxWXNQakQxWnMzZUhBSGhyYUxWQnVJUTJmclRaZw?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Terra",
+      "tambem_em": [],
+      "publicado": "2026-12-27T15:06:00+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Vereadores de Manaus gastam R$ 13,7 milhões com cota parlamentar em 2026; aluguel de veículos lidera despesas",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVdIU0wzS2VndWdpUFZWUTVpYnNac1pWS3NjRVhWWDJ6STdMM0pSWHV4WXJUMVRyOGlPVGJKR1oyX0lmRmg3Ti1kYzVTQWhtdEcydWEtUjJ2ZUYwQjR3RlJ2OTQzS3FkVHlWQ3NORVFWbzV6Tm5LOFpXclFqVTVDR01ZUmlUSkdkYVdiUnZQb1ZVRU43M0c1MXVUanItUW42ejhCbEJyRkRPNGtlM3ZSTXdPZDZVbk92SjhBWTdJMlhvSkJZN3BtTk9XUWhNMm91azhLRWxOMms?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Portal - Rios de Notícias",
+      "tambem_em": [],
+      "publicado": "2026-12-27T14:33:39+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}

@@ -1,55 +1,55 @@
-# Último lote: 27/12/2026 09:07 (horário de Brasília)
+# Último lote: 27/12/2026 14:59 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261227-090704.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261227-145944.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Fundos imobiliários: o que esperar de 2027?**
-   - Fonte: Seu Dinheiro · publicado 27/12 08:00 · **15 pontos**
-   - Link: https://www.seudinheiro.com/2026/colunistas/fundos-imobiliarios-o-que-esperar-de-2027-julw/
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +2 fiis (resumo); +1 fonte Seu Dinheiro; +2 recente
+1. **Setor imobiliário quer Minha Casa, Minha Vida para imóveis de até R$ 1,4 milhão**
+   - Fonte: MT HOJE · publicado 27/12 14:20 · **19 pontos**
+   - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPRVMyaHV0cElNRndKYkNqckJ5MGNqOEpGUGRCbzRIajEwSXp3cmJHaHlwYXFJZEJXbXN0YndERVprSV9uS3ZTTEZjQ2hmRGd3RlotT1hMTFlxb0pwX3dUSHhsS1BQU0thalJyQWl1ZlFuejZmYUd5b2M4UEFhNktiNEEydEhrZXd5SzFqT2pXdEJIWjM4UFh2U1Ntc0RiVldlRG1vcEdsNURtMEVSSFlWVWx0Z0VaZHhXejZ6ZUYwYw?oc=5
+   - Por quê: +4 imobiliari (título); +4 imoveis (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
 
-2. **Minha Casa Minha Vida terá juros menores e novas opções de financiamento em 2027**
-   - Fonte: deolhonacidade.net · publicado 27/12 07:07 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1BiRmRmMW9FNG1vQ29QYjduY3MybmtidllpX3hBTzluTDNxczdfSEZkaWxHYmU5NHhPRGhreDRVemhZcUd1OEFsYkIxRXRfbE5wWmFzaTdJNUlWZnBhUVlqeTBZd1VzVExBV0I0NGJCUkVpZm4xSGxmbDNxOV84UWZDV1YyLVVSaWlXaW1iVEJLZjJvbjJTOXo0MFNVY0NQZ1RQREdIalVSMmFhc3pWdw?oc=5
-   - Por quê: +2 financiamento (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+2. **Minha Casa, Minha Vida pelo Itaú: veja quem pode financiar um imóvel**
+   - Fonte: Agência GBC · publicado 27/12 11:09 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxNVXhBbWlGb2d4TnhXelpmRzh0NmttcUpSZFlwS3ZfUVZxOFduVVdBdGE5QjVMVmNtX04wN1ZVY1BRQnpuNWg2bGdtU0ZxN2k0NHpHeVFnblFuUERyUkJVOGJsYkFLRWNQUld0cVVpMHppU3ZJVEFseDd0WG55aVM3UmdVZ1dsbkV0cU1rbFJZSDdRZXVLTWRjR1lFU3VUWEZhMkpZ?oc=5
+   - Por quê: +4 imovel (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-3. **Aluguel em Barueri em 2026: o balanço do ano e o que observar em 2027**
-   - Fonte: jornaldebarueri.com.br · publicado 27/12 08:02 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE5YTjNyNWplcjBDa1BqLTdYWEFDamdRU0hVWk1MemVIc200RTl6WVMzb1ZUTFlacWhtX2l2VEp4MnZvM3QtQWhTalJyNkI4a0F3VDBsU3NMQ2pxRkVIbGFyNzBTQUYtVlNDT0tYdTNDTDg1S2RHZjFTanZOYl8?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: IGP-M aluguel; +2 recente
+3. **Minha Casa, Minha Vida terá 542 novas moradias em oito cidades do Maranhão**
+   - Fonte: Imirante.com · publicado 27/12 09:48 · **12 pontos**
+   - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNczc0bmFvSGx5d3B3TXBTWE1raFBMMFYxQ3pTUDRBYUlsdE8xVk1FTmdHRWpSdDNUY0h4ZUQyc2NVMkUxOVJka29zVDliMktZSEdZbjFDdlJjaXhrMjlIUDl1SFF1RU82T3ZHQ0M2bnljTUhZTzhtYkhiM0ZLc09WbXhSZTBlUGFodXRxTGtxQ2dIdDZJa2hXQVlXelc1MWlXS2FnSm5nbmhmazBiNURBYdIBtgFBVV95cUxPbUVYUTBmeUhGQ0VCQklpWFQ1VDRORjdmU3pDSmhkQXFUMW9oY3BIMjd5VU93b1hEX29wZ3RmUXpSbmpjSXB4a0NsOUVCUGxOQm1fS3JLQVF2WWZPd05keHExVFAzMTN3QUlZdXBUa19lUFh0dS1KaG5EalBUMTVyZXlZSWdzckpZODQtblBsbU9ERFZVeWt0WlV5bE16dHdvczZCRlliZmlQV1N1QUR4MDg5bml5dw?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-4. **Fundos imobiliários giram R$ 114 bilhões, mas caem em 2026. O que pode mudar em 2027?**
-   - Fonte: Exame · publicado 27/12 02:00 · **11 pontos**
-   - Link: https://exame.com/invest/mercados/fundos-imobiliarios-giram-r-114-bilhoes-mas-caem-em-2026-o-que-pode-mudar-em-2027/
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +1 fonte Exame
+4. **De mansão de R$ 45 milhões a aluguel de R$ 140 mil: veja os novos endereços dos famosos em 2026**
+   - Fonte: NCNews · publicado 27/12 14:17 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE9Fa2JiejdIMFRtTWxuRnVWb3FXSTNfdG9FT2M2NEVWOWhySTRfem5sUkJTREN6Nmo4eV93MEN1aFNZZkNWak5LVGVMRzl1djZfQVBqaEpSY3Y4Z0ZFMVBCb0xJUWphSGY5aDBrSjM1ZkVNZkcwelpj?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel; +2 recente
 
-5. **Bem-estar dentro e fora de casa, acessibilidade e tecnologia são tendências do mercado imobiliário em 2027**
-   - Fonte: Bem Paraná · publicado 26/12 21:26 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMDdkN0NiRElrTmVyM0ppMEEtdFRFWExjc2hURDBRcFJrTnhWTUhLVW1PZmQwZUtFZ2Vmb0RqSHlrQlByRXE5aXhVZVR3cE5RRHZFNmJlam5mRWdXeHZGYlEyVF9fQ1VpMzJzMXdOTzkzV2pWdTg5aTVidFFVVm5ZQTlDWEFrZ2k5LTA3VndxZlJYdUJHWE1rN1JFdDV0eHNhTFhNc0c1cG1uVUtBNjFTX2VtNjVDU1NtZTJMOUFQV3VmeWxaQWNlSlRXWEc0a0xILThMa1ROUmRVeUV3ckt6UzJJbjVybHZF0gHuAUFVX3lxTE5hblJ5aUpkclNJcmhmdFNxQVlLSkVhRzNsU29iVzRSeVg2NGdhc2pWZkk3ODdraDZRcV9ub2x2VXRnN3JKa2xIN3F6eVl6clJQMUdUbkxpR1Q2N0dWUS1mbWxUc1FEQjd0b1JtaThJN19aSExPUDg1NXZoR3RIbTVBRGFBM2xVQlVhQXBka0VzZ1J3MzFPR0NRRmhqWFFjbnBBM1R1OEhWV0hBazNrWnkyYUJpTFNDMGNYeHA4VHpMa3RRLW5kMWRLaUdNUWI0QXUtcEpCXzVDaXV6QU1DdU9EblpLc0NhRm5DUVVoS2c?oc=5
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: mercado imobiliário
+5. **Segurança Cidadã fiscaliza aluguel irregular de jetski e atividades náuticas em Ipioca**
+   - Fonte: Prefeitura de Maceió · publicado 27/12 14:13 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxNQjJuTTNFSW5FRUhBUndhaUVaUC0xVjZ0YVBwVTViTjJhRklaUUl6QzloOW1hdDNUZk5LU1pkNmczWmNUWHhnQV9SVUJUUHhIU29QRXZLVjFjblFvQno1ekZCc1hMRm1OOW9pdmplejJPaElzRWFIdi1Sdi1yU2M1YWxzakpMOU41Ul9icDdVdFFiMktrZ1kybW5ZbFYtaGhNNGZ2NGx2dTBWcEg1TFp6N1hvbk5qcjduRlJqLTN0ZFJFTTgw?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel; +2 recente
 
-6. **Sophia Martins: o que a savana africana pode ensinar sobre o futuro do mercado imobiliário de luxo**
-   - Fonte: agitomax · publicado 26/12 16:48 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxNUTQ2OXk5U200N0NLcUxnXzRERmZGTU1reWdXZ3RHb2ZDTThVeHB1S0lObjlsVHBVQ1pGTWNJbGdJREhnU1pjM2dJajZ6cHVsb3BOOS1CQ0FRcV9OSWhUWmxqMHZvNnNRcUNiaWV3Q0FxeXM3Q19RVkJobkVXNTdxTzBPM2NleEJPZU5BdTdqX3VoRXNGRnRUQVlqaEc0NkJVNlIzMUgyRFhCU05JYVJEWHg5Q0pIX0R1azZKWU0yMm9NcTZBekJaVTNRNNIB0wFBVV95cUxNQ3lMbTdua3hVTjEyMTN2WTRfMHRTaG92MmVDcEVjNVZ3VjJCS3lVSFRWdGJPUFdDaXdYa1hzS1J2dkZROHlWMTN2UHA5Z0ZvQjZyejhZSVh1S2p1SzktRVNiOVc2X1owM0pRTXlJMF9UcXlXa3A5RzlHcmc1cHZtbzJueFFFRENIaTk3YnRaOFFWcjVkS3BfLTZLZWFyOFNSQjdaZThtSGpXRkFJakx3UXhpMEdjNUFEM0pubjViMWlnQzF0b0MtS2VWN0tMRzlzVUJn?oc=5
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: mercado imobiliário
+6. **Vereador Gabriel Biologia gastou R$ 304,9 mil com combustíveis e aluguel de veículos**
+   - Fonte: Portal VV8 (também em: Diário 360 Notícias) · publicado 27/12 12:21 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVJHQ3hQZDFKMzNZUHJaX3ZFYzBUdVI2Qkc4MmVVd1hZX0x5aXV4VUdtVS1KdVlacmZTVXd0QXQ1WEhvb3owZ2hkTFFYaGdrU0NhNGRFREIwRGswUkhoX1hGVE9MS1ZkVERaMFh2Y19HYlV1VGdHWUJWbmNwY1pPYW5yQS1uOVVXOU1IWFdKMDR3bnlQc3VZLUpRSmN3TG5SSTVPOFVQRlBvTEFGX1VKaHJjZ1pGNGVrSVBzNk9PSQ?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel; +2 em 2 fontes
 
-7. **O que falta para a Eztec vender o complexo de R$ 1,4 bi que alugou inteiro ao Itaú**
-   - Fonte: Exame · publicado 27/12 08:03 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE15RTluSmdlYVJ4VndwN18xRWNmNlZwYTYyUzBkVlVGb2plQ2ZqRDVqX3NGY1Y5Z2V1ZDNQRFl4MmJGdC1JNFNxbW1GaG1LLTQzSU9IZzZ2YWFrNGx6VXpNanh2MGJZWTJrRl8xZWFSLUhmejZ4VWZkUjdn?oc=5
-   - Por quê: +6 eztec (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+7. **Arrematação em 2ª praça com ITBI STJ Tema 1.113 supera 100% do CDI em R$ 26.095 em 18 meses (imóvel R$ 500 mil)**
+   - Fonte: PIRANOT · publicado 27/12 10:20 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxPbWFDVUhqY0gzU0dHa2RQYTNFcjE3X3NBMVJ3TXRGZUticWRjQjczZnMxYlBzcUNZVGo2VlQ3ejM5ZGhKMngzRU1UNEx3TWl4dVJjRFNUcnZVRzNZNEhIenp3T05zSVFrYTRfUldTWEJTREZpdVFJSFk4bGp2WEp0S0NCb25SRDViaHI2RW9yZDNOOWN0VWhlRE01OGF3a1U?oc=5
+   - Por quê: +4 imovel (título); +6 itbi (título); +1 fonte Google Notícias: Selic imóveis
 
-8. **Além do aluguel de lojas: a aposta em publicidade que rendeu R$ 82 milhões à Allos em três meses**
-   - Fonte: Exame · publicado 27/12 06:00 · **9 pontos**
-   - Link: https://exame.com/negocios/alem-do-aluguel-de-lojas-a-aposta-em-publicidade-que-rendeu-r-82-milhoes-a-allos-em-tres-meses/
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Exame
+8. **Consórcio, financiamento ou poupar no CDI em 2027? Estudo com juros reais do Banco Central mostra economia de R$ 71,9 mil no carro e R$ 836 mil no imóvel**
+   - Fonte: PIRANOT · publicado 27/12 12:57 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxOQTQ1azFfZ2RwYXN4d3BZT01wLVZJeHNpNHZsaFZ1ZHVuVnNMSlpZbGVEQTRKYXp3ZXppQmNKM0pEXzZ3VnByTDg0VzVWWVAxNG00anVQd3Y4bHFoVllTbUhNNzBDb3ZHNnJXNVJxSkFWc2U4LXlXLWQtcVJrT3Q2RDFTTUdabWlOZUppdUpTYkp4YVVm?oc=5
+   - Por quê: +4 imovel (título); +2 financiamento (título); +2 juros (título); +1 fonte Google Notícias: Selic imóveis
 
-9. **48% querem comprar um imóvel, mas cai a parcela que pretende fechar negócio em até um ano**
-   - Fonte: Revista Empreende · publicado 27/12 08:12 · **7 pontos**
-   - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxNYTl2RU9VNHBVVW14TDNsZWxnVnJ4Y1VWM0ItM0NGNDlvUGNnMTBMeVRrZndLaWozMzFyOE5TNVBjeDRBWHVzSWRQSFZ0Rmd2dU5pZDZEUUQ4ZGMyVUNLdEhhUDlmUVVUVUllMHN2Sm9aT25qMnBYdFljN1dabkhiYjNxNmpEOWpTdlhQQnRKVERHYk81ZllTdEI4ZmZpUFBZYWNlN1NwUlZuWC1CZGN5NDlJMTRsMWpYdUFRYw?oc=5
-   - Por quê: +4 imovel (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+9. **Sem dinheiro para o aluguel, mas perto de herdar fortunas: o paradoxo da Geração Z**
+   - Fonte: Terra · publicado 27/12 12:06 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiigJBVV95cUxOMk5vUWNLT0ptb05fX2xXMTY1dzNpbXMwOGpFYVlVX3FGMmh2a0VFQ1BfbHJTMUU5ZDJ3c1lZSl9neHQxeVNvRktNZE5PNnpDNGtyRzM3czY4SERUckJfY2hOWlpGOEZ4bjRfTzlfUVVMOWd6ZjlQZFpTcHVCbk00clRveFFIdmZXZ2ZUaVEwaGJqbjUzTUlLTFY2TXI5emZnZ1N4V004OE9ySXNfbFpwR0xpQmt0enZYcjJ0Mk9maGlyVVkzbEdOcjVFRy1nWU03Ump5YVpEZnJjUkt5aVpCT3ZHR2JwdGNDUGFVaVBxWXNQakQxWnMzZUhBSGhyYUxWQnVJUTJmclRaZw?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
 
-10. **Posso derrubar uma parede não estrutural mesmo se o síndico proibir?**
-   - Fonte: Exame · publicado 27/12 08:03 · **7 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR2MxZmtoTncxbzczUUxpUkh6dEFSSVlHVm1fTzJGcUlkbWdPcEhCRk10cmVxM1JROHp3QXRYQlFHTmJFUHJJNHZNaVdlQ2MtWXZ4ZUgwTDUyVUdMZU1KVm0xOENfVFcxenprdnF1d0M1MXc2RDdlaTI2ZjczakxUemFCMWVxU2RkSXM5bnJ0TUZobC1nNVpMZ0lWR3pJaWFabXU5dS1FNUU1dw?oc=5
-   - Por quê: +4 sindico (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+10. **Vereadores de Manaus gastam R$ 13,7 milhões com cota parlamentar em 2026; aluguel de veículos lidera despesas**
+   - Fonte: Portal - Rios de Notícias · publicado 27/12 11:33 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVdIU0wzS2VndWdpUFZWUTVpYnNac1pWS3NjRVhWWDJ6STdMM0pSWHV4WXJUMVRyOGlPVGJKR1oyX0lmRmg3Ti1kYzVTQWhtdEcydWEtUjJ2ZUYwQjR3RlJ2OTQzS3FkVHlWQ3NORVFWbzV6Tm5LOFpXclFqVTVDR01ZUmlUSkdkYVdiUnZQb1ZVRU43M0c1MXVUanItUW42ejhCbEJyRkRPNGtlM3ZSTXdPZDZVbk92SjhBWTdJMlhvSkJZN3BtTk9XUWhNMm91azhLRWxOMms?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
