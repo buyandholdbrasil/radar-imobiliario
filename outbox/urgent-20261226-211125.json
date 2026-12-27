@@ -1,0 +1,47 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-26T21:11:25.108660-03:00",
+  "quantidade": 2,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Inquilinos contestam multa sobre o valor cheio do aluguel e conseguem no STJ um cálculo que leva em conta o desconto no vencimento",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1scFktR0Q3S09SWk9qeGdZX3NIenl6YnlfVEl3TkdBWjZUS0VJdHU4UkJwcVhUdk1SR2toLVJKSFJHcU9CUVg0WnJyTDZydllUbGlJQmtJVzFNMVVkU1FSWEdqaHFaTVlQMDA1aWhMS29fdV9MUFE?oc=5",
+      "fonte": "Google Notícias: Lei do Inquilinato",
+      "veiculo": "Crusoé",
+      "tambem_em": [],
+      "publicado": "2026-12-26T21:35:00+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 inquilino (título)",
+        "+1 fonte Google Notícias: Lei do Inquilinato"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Niterói reduz alíquota do ISS para incentivar construções do Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWVBYcWN5OG85ZXcyZlkzaHk1S1RwNmoyTl8ydy0yd0pVMm12S1VCaEtYNDJSVlNPdlUwaDJFSUJOWG5kNDdlSHRUNjJtcFdiR1NNaEhHbWhtQU9BQ0tCamZOaFFPcFRfSmZ0c3NSSTctbjJYczBpcjBnVWE1QTBiYzdlSjBUekgyVGRlNGNGdVFGQS01OUhWNXVXSk1SVUFyMmptVUgyTWRobUU?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "RioPress",
+      "tambem_em": [],
+      "publicado": "2026-12-26T22:43:06+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
