@@ -1,6 +1,6 @@
-# Último urgente: 27/12/2026 23:00:31 (horário de Brasília)
+# Último urgente: 28/12/2026 06:39:22 (horário de Brasília)
 
-Arquivo completo: `urgent-20261227-230031.json`.
+Arquivo completo: `urgent-20261228-063922.json`.
 
-- **Setor imobiliário quer ampliar Minha Casa, Minha Vida para atender classe média** (Enfoque MS)
-  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxNNUJETnFBcm5ZS25nYlIxSmZfblNma3V6bjh1ZHZ3NldJMmVuZjBxX1QtWWFlRXNVdXlDMFNLVXU0V0x6aWNCeDdDb1VOZEJURExpT3h5OUY4cm9UZzVTclhuLWxubUdvbmFWMTlCSEFEakhoTTVQNGNJS0RFendjVkFSVlpZOE9mbEszeWZNX2dtcWdPclV4YjRuWmFWU1l3cDFLdjhtVWNSWF9E?oc=5
+- **Dono de imóvel se recusa a receber as chaves sem que a inquilina aceite a vistoria e descobre que, para o STJ, os fiadores não devem os aluguéis depois da desocupação** (Portal 6)
+  - Link: https://news.google.com/rss/articles/CBMipgJBVV95cUxQLTgtamdnT3IxSVhjRVJMTEJLT3NDMTJYb2Q1enRjY3h1MGxNemZNeU1UWjdMUGQxRi1OTnFGVFRINTlYZFlvRXNTalZ0d2J0Y3pRZjZJXzRTVDFacjJvUzAtVUpYbkZpVFRXUk1IRUk1ajFjYk53T24zUXo4NndqdHQ5WHNEMnM2QzkwRnpoM1poTjdNejQyY3dRaGgxeTkxXzRsa01CMmx4VDVXWjE3RWJVal9zZ3hIaHpTSklkZWJWQXhpWWZ6OC1weVVpdmkxdkVWeEtCMUk2cHlfb0ZGMWpyZHV2ZGxyT0UtcEpCNG1JWGUySjZMR3Y1aTNUWk4tc2J0eTBndk5YaW1veF9uTGNua1ptamlDVkV2T0l1RGM5QmxOM0E?oc=5
