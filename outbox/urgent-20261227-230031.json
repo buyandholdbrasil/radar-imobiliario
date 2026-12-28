@@ -1,0 +1,27 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-27T23:00:31.024495-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Setor imobiliário quer ampliar Minha Casa, Minha Vida para atender classe média",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNUJETnFBcm5ZS25nYlIxSmZfblNma3V6bjh1ZHZ3NldJMmVuZjBxX1QtWWFlRXNVdXlDMFNLVXU0V0x6aWNCeDdDb1VOZEJURExpT3h5OUY4cm9UZzVTclhuLWxubUdvbmFWMTlCSEFEakhoTTVQNGNJS0RFendjVkFSVlpZOE9mbEszeWZNX2dtcWdPclV4YjRuWmFWU1l3cDFLdjhtVWNSWF9E?oc=5",
+      "fonte": "Google Notícias: crédito imobiliário poupança SBPE",
+      "veiculo": "Enfoque MS",
+      "tambem_em": [],
+      "publicado": "2026-12-27T21:00:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imobiliari (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: crédito imobiliário poupança SBPE"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
