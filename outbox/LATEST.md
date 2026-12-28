@@ -1,55 +1,55 @@
-# Último lote: 27/12/2026 19:03 (horário de Brasília)
+# Último lote: 27/12/2026 23:00 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261227-190336.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261227-230031.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Fundos imobiliários movimentam R$ 114 bilhões em 2026, mas IFIX recua**
-   - Fonte: Traders Union · publicado 27/12 05:10 · **16 pontos**
-   - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHl6Q25lTVR1MU9IWUZ3U1R0allvSVZaZzRENl9uN0N3ZklsdW8zV29sV3hlR2tXaW5NMlNKYVoxV1g2ZnBXcVBSNEp0RDIyOU15a3JMT3ZDUkdzYjM1ZkdlUngyUnFpcmhJckUxYWphM3BwTFRLb3UwSzVCejFUNUxqMWk0elN3N2FSOE5DamJDVEJ1NWl0bHh3?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +5 ifix (título); +1 fonte Google Notícias: fundos imobiliários
+1. **Mercado imobiliário encerra 2026 com estoque recorde, alta dos distratos e pressão sobre construtoras**
+   - Fonte: estadomaior.com.br · publicado 27/12 12:00 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdUtBaTRKWW9OLUlubHR4NUZ2XzZCTVdrNFI2Mnh1RU5MLVA5VHM0eHlMX0lNRkUwWnFYbENNMGh3WTlDOGdPWDJ2bVMxTTFqaUhLV3VNSnpsN3Z5WjhZNXBRUUJidFloX2dNOXZxX1lyR09NSUd5Nmo2bko2MWhxeVA4aHNmMDJXZWF5ZTBsSnFGbWVIWERTV01ZbUJDdVNBVXJpcVBMd0xPeERjRWhsVjhBMlhEQ28tWGNNUlhTS0Z2NDVTYnBZY2ktcUFvdGkxR0Z6ZHNCcWNCdw?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +4 construtora (título); +1 fonte Google Notícias: mercado imobiliário
 
-2. **Prefeitura de Cabedelo simplifica lançamento do ITBI para facilitar acesso aos descontos do programa Meu Imóvel Legal**
-   - Fonte: Poder Paraíba · publicado 27/12 09:26 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZnVJVnhuckM4cmVGLUQxeWRFYS12WWxvRmVWQlY1VmFIc01QeTRONzFPbFZWbW90cjd0dVJwNXlFRDBTSGxueUhrSGJpeWRDTUpGUXh5YTFFUkVmaG53cDl5N3hGb0lQSGNubWxYbVR4dHlJRHNqSF9kOHBUVUhfcEJRQlctTHREQWFJblVMc2lVaDNaM1JVeVNvdDlMbnl4SVRQZ2ZITHkzU3JEOUdWc2hKNnk5STFMYTRoRENhVDlab0RKSy1WNUVjWm5seTJKX3FkUm51Q0EyUk5EZ05N?oc=5
-   - Por quê: +4 imovel (título); +2 lancamento (título); +6 itbi (título); +1 fonte Google Notícias: reforma tributária imóveis
+2. **Minha Casa, Minha Vida atinge 94,8% da meta de moradias do Governo Lula**
+   - Fonte: A Tribuna · publicado 27/12 21:48 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxNNURnams2amN1WjF1cHcyclZQSHRvWnpVNG5NektsWUI4Z3BWaVpkcTI1b2JKaUVDdV9DY3ZMS093eDRrTm1sX0dMQldod2lMYlp3UjVSZFhpVGV6TDNFMTk4bkdiN1lON0E2RlVQbV9PcGlqRnRSeF9SeUFsRUZ3YmRXdXdSSHZaX0dDcTl4RDZfU3B0LVkxd0NndFFhdFF6T3dpQ1JvcWp6Zy1QR2VQOG5qdHhTcGs5aVZ1XzNTc0YwRjV0N2xEaTBJY3Ztdw?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
 
-3. **Em Natal, dois salários mínimos de 2027 não pagam comida e aluguel, mostra simulação**
-   - Fonte: O Cafezinho · publicado 27/12 11:30 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPaDU3dTJWaE5MRGtoOEZkX2lkSmVhc2xvVElIdHJubm12Y3l5c2VmNzVEc18tNFc4OGJueXpnc09rSFY4VTJUY1Q5NW5fZTgxYVJRUDM3N19UY3hpUDViWTcwbUJOdzF4dlBFVGc3X1pwX3FyZWd2VkxyMElBMExRU2dFT0ZPTnBLb1RFaU5ZMTByVU9ocDcyS1lUaUVBamZ0V2RnZl94a3kydVhWODU4XzFyRmxRaENGTlBWUjhn0gHDAUFVX3lxTE5HY1k2bE9BNFRIMmJxQWlwQUdXQlhVZmpURlgyNWJoS0x0cU9jaHFPRkJtM25pcm1Hbm5JNFpNbDhDU19ZZGpIUlViZzNFY0I5aS1yb1pzRW00dXRKalltQmxVT0FNd2U0Ni1EQk9Ja2t4QXlGUDFXTUtEeUtCUUhwRXFMTU1saWJ4MHdnV21oZWxfVWp6U0xybno4RV9lbktEdWhIeS1HVFptSy1mOXdhOHBmOUdjY3lwUmQ1UUJ1akFWcw?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+3. **Professores poderão ter prioridade no Minha Casa, Minha Vida; saiba mais**
+   - Fonte: Rede Onda Digital · publicado 27/12 21:24 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQSERMeUVESVNMc2ZPQ1V0Um40c2J0X1dMZG53R3EySEg2SVZoVWdpdFdFWXI2ZkxPVXVERG96QUNFQ1c5THlBTnUzSk1fdloxZVVLdTJGYVo0Y1EwQ1J2azdPT1VFUUNkek9kdnN2WkJPeGpPWWJkWTRac2ZEaGhlVHJKbHFXSVRWanlXZk93Y1llblJOckVzYUI0a3ZDd2t6d2h4ZGlMWC00b2JB?oc=5
+   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
 
-4. **Aposentadoria INSS sobe para 94 e 104 pontos em 1º de janeiro de 2027; ferramenta simula regra de transição, saque-aniversário e amortização de imóvel com FGTS**
-   - Fonte: PIRANOT · publicado 27/12 06:50 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGRWSjNwWlJHcndhbWtIZmhodjd1ZUY0YnNOMFQwNkZKcnU5c1I0OVpZam0xU0s5Qkx5d2lxak1MNmVxTTFPcnhkVnJiWW5yNEhvOW8wMGNUV1Z2U0lIdW5OeHF0SHVMbzFFaUJ0a0ZmZzdwaWUzcFhiZWZBSk5YY0VsSXY?oc=5
-   - Por quê: +4 imovel (título); +4 fgts (título); +1 fonte Google Notícias: Selic imóveis
+4. **Por que a Piper Sandler acredita em uma recuperação do mercado imobiliário em 2027**
+   - Fonte: Investing.com Brasil - Finanças, Câmbio e Investimentos · publicado 27/12 13:35 · **11 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZkZ1QXppVlVhNGF2TUdfUDdidmt3WjMzQWhEZzN2SGRDNTZnOXczRHhkSEplRnN3MGtNUloxb1ZfV3BfQUZ1MmM3LS1PTnphZHY2LTEtOFJFc3hHeDNMMVNUU25lTkhJaWhacFQtZVNSWE9xTExrRmtzM3RjR3R4dDV0b29mSUhYTVJkT2tZZVhWbklvVlZjVy02Y3hEeG8tZ3VOdVo0S0hOOVZ2OHVCcE1aS3U4cUEyc1VvV1V5ZnlldmE1WkNrMnhRY0JBWDcwX0pnZw?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: mercado imobiliário
 
-5. **Prédios comerciais se transformam para atender turistas em busca de aluguel por temporada**
-   - Fonte: O GLOBO · publicado 27/12 00:00 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT1d2N0ZNT1VNZU9VZWVibjNpbE9sb1FiTzY5ZzVnRTFrc3BFa0EzS3BMdEJyWVJaN21FYXVvWXhsU1ZWTXpQcFdIVkNfN0t5bXZKdm5OQlZjbHBLWnVlWEtiQk1kdTBaWHo0M0doMFRidENQTFlhRVU5dmJVXzR6WC1DTm1JQ0ZKdHlFVVAtN3dVbzE5TEc4VzlKVWJOT3BuVDk1ZXRTYmY1UjdaNmhWVm9xMGVWQ3A4angtRFZwWGtYSzBoTy1ySE1VdDI5SFJYRmNod1FKY0hWVWdFX3k2TFJWQzJkUVp6bnF2dDNR0gH8AUFVX3lxTE9MNWlZTURaNlRESTBhcHpTODVTcjdUSUhYRHNBWnM2TXJzQ1gwdVlDTENqSkxaX2hZM3JWZzV4ajJlVE5SS1ctS2w2Tl90WFlzRVhlY1hhSE91S2RVUGpaUWhfa3NPdGNzS2RFb0dZN3JKUFNoOGtBNTR4amhYYTk2OVl0S1l4YXJxLVRoNVl6b2lWaXlxVHFYcS1DTTVYbk9sNGVpaDZHWGFOdUNYbk9uRU1XLXpTcDRkd2picjFtd3VzY0RmSkNTQW00V2tWQmFCa0xEdUZieHItVHVLWml5NVhVVXZJc041TUNJRzRQYjFMdmlKdk5HMlljQQ?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+5. **Jandira propõe limitar reajustes de aluguel e locações por temporada**
+   - Fonte: Congresso em Foco · publicado 27/12 17:00 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUtsSzNQTExLUTBneVNjRmJ3TngxYU16bVFMaFBRSmZMNEh3Vl9Pa2t2TmxSYkUwWGpNRkstRzZaalhsWmdVam5uUExPWFlSelFYX0lha2d2M3NIMXpNWGhCaXY2clZ2WGVUYy1PV1RULVEyZGd5blIzNWx3RFBUVEhHX2dDLTBCTklva3pwMGNRZ2ZxNk1YTkxPT3B5UTFTZVZnOUxudnZiTXQyT2trLWRhM01VeERzN1E?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: IGP-M aluguel
 
-6. **GTA 6: por que Jason mora sem pagar aluguel na propriedade de Brian**
-   - Fonte: jeu.video · publicado 26/12 20:43 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxQMWVzaGxFeEhxa0tBeUFrMHRSZTNoVVlPcDJjdXVhSG9hZ0lhVWtBZ09KMDEweWM3UkhTYzdfbU9ab21YLS1UUU4zOGl6S2dSaUNUTFlMV2xYSjkwcy1JNnhmRkpVQkdHWjllWDZPZi02SlJPRkg0eUtLWDdTQkk1c09FVVRnS2NQQ2xvRGJ3bmxJbjBiZWc?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+6. **542 RESIDÊNCIAS DO MINHA CASA, MINHA VIDA PARA 2027**
+   - Fonte: Blog do Acélio · publicado 27/12 16:01 · **9 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjRZZjE3TjJJQjZ4UklXZXNncERVb1FpbEZ1TURQS1kxY0lHUDB5ODJRQlFaSmpaVlEwRzR2R0dNakNaWkZhN2tsWU1KaEFVQ0FfQldfLXlZVV94MmFCU2lqSnZBdm5raU1Xakt5M3ZuNEk2a0ZralhITVBpdy1zelFsRmJJazIyeGpn?oc=5
+   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-7. **Justiça manda TV paga devolver aluguel do ponto extra a consumidora de Ouro Preto**
-   - Fonte: Regionalzão · publicado 26/12 17:16 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFA0QmpiLTliVEdyN2RoczQzX2Nzd1ktWUV5bGZVWHA3bGVPMk85RV9OLXgyUHdwWTRQMDJvMmR6dW9VeWwyRlgtUzlVcTdKckV4MHNWSjNNN2pGdlo1eXRWSEM0QllDRkF1OXA0UlFtUGktbEE5bGwzRg?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+7. **GCAP 2027 e Ganho de Capital em Imóveis: Apuração, DARF 4600, Isenções e Declaração**
+   - Fonte: Jornal Contábil · publicado 27/12 13:30 · **8 pontos**
+   - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE15WTFHM21ROU9ZbTdrb1lHeGJNRW1nWkQ4QTNlVXU0OUtIZU1IblVRN3FhcjAzOHViVkNBel91aGU3ZldiZW9RRTl4WmxvY0s4ZmdxazF1ckhFa2MxdkNhc3dYa1BHTG85d3lFLWxuOEhKMGJzWjlUTkpvNjdrdw?oc=5
+   - Por quê: +4 imoveis (título); +3 ganho de capital (título); +1 fonte Google Notícias: reforma tributária imóveis
 
-8. **Aluguel caro no Rio leva morador a deixar região próxima à praia**
-   - Fonte: Jornal da Cidade Online · publicado 26/12 16:00 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFJucmZLTGNYdlZHQk5TNkJsLVY3VUV3NlNBeDVBSmg2eWdzSmtWaFpfQ0ZkZ2gyVklSTklsX3pzY3ZnMGdQZS1vTFQzQnV0VlFTTEVsMjBTNllCR1ZDcWdJVlR5Wk1FcFp4ekRkNUxkNTFKal8xS3pERjlJUmpyUGZwRFRIdWVCOUI3cWFvbkJPaEU4a2xtSjBKOTUyTTRtNklKSmRobXpTY1lPa0lSbWg5SUxMQ1g0bzJB0gHAAUFVX3lxTFBzdUZmb3FvcER4a1c2a2RobG4xWmczTlN2Nm1TRmJhZ3Z3S05odkRzOUFaY1BnTkhxQ0N4QjUyWFBoZm9vNnRqV25RdHo3N3N5dDBxVm9iTXhQbXAzWjByNVNXRjR6ZThiWWZ3WUdTR09XTGgtRTMzZDd5dHpsZ3BzYW1GMHgwTHBWbHhrNGVwNEwzb3FXYi1HaHRQLThaSTdYUXBfSGwyeWJ2VnVKRE03VTQ0TGhMb2VJNmhWRVlkQg?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+8. **Kinea alcança R$ 150 bi e soma R$ 27 bi em FIIs**
+   - Fonte: SpaceMoney · publicado 27/12 18:31 · **7 pontos**
+   - Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxPMi1seHZMU1FaNzljVEJDNlU1VmlFUlowQUhjU1Y2OXdQZEpsbDBuYTV6dDk5V1U1dmRrVHBzRzFUTG4tek00UW1CdzZkeW5aU0pOVk5pejJaSmJ6cURiMHplRnRjeE5CME45RzhINFNYODhRUDBlS21WMFFHSk5mX2hzMWxZWFAyODRveTNQV21QUXkzaTVtcEdlSQ?oc=5
+   - Por quê: +4 fiis (título); +1 fonte Google Notícias: fundos imobiliários; +2 recente
 
-9. **IGP-M e desemprego em 29/12; ata do Fed sai dia 30**
-   - Fonte: SpaceMoney · publicado 27/12 17:20 · **8 pontos**
-   - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxOaUdYVlhOc01iVl84UmRnRUNiOFAtZ2ZlMHEtckdXZGp4WllrOUFOM3hrRDRqVTZaVnZsbHlhMllBOEtQZnZTVVJmRWR1YTFQaElUbnJWWDJZT2JSUWpGX1JQN0p5OVFRWVh3cXdjbVoyOUduZGhuaURxa3NJeVZEU3FiQURKQXFONzNRSXR3aV9MWlJDMktmaHZLb1VSZlRndWpWRWJTUHkySGJ6akpF?oc=5
-   - Por quê: +5 igp m (título); +1 fonte Google Notícias: fundos imobiliários; +2 recente
+9. **Trump diz que Fed é o "maior" inimigo dos EUA, à frente de China e Rússia**
+   - Fonte: g1 Economia (também em: Folha Mercado) · publicado 27/12 21:17 · **6 pontos**
+   - Link: https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml
+   - Por quê: +1 juros (resumo); +1 fonte g1 Economia; +2 em 2 fontes; +2 recente
 
-10. **Aos 64 anos, ela realiza o sonho da casa própria em condomínio para idosos de MT**
-   - Fonte: MT HOJE · publicado 27/12 13:50 · **8 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRk5rUjFVVGx4cFFXSEVMLWNCd0pvTzdkdENfWWlGQTFUWkJJUnFfY3gxdGtGaWdkeXNVbFo0Y0VqWFVYQS1ZMnVIWkJnZFRtWlVtVTR1UkhmamxxV1J4ODY3QUNSWkszU2x1b3JRNl96ZFhrMGpXRXZjWDNNRF8tMm42RWtiZWZFNkQ1LW1lb0VOa0hlclJPOFBFNTk4X3hwM2NXOGkzeVJqNE55NHBWLUhTUUNvNzJzVGVBaDJlRVNCdw?oc=5
-   - Por quê: +5 condominio (título); +1 fonte Google Notícias: aluguel; +2 recente
+10. **Mappin Financeira completa 26 anos e reforça protagonismo nacional no crédito planejado**
+   - Fonte: Valor Econômico · publicado 27/12 13:27 · **6 pontos**
+   - Link: https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/27/mappin-financeira-completa-26-anos-e-reforcaprotagonismo-nacional-no-credito-planejado-1.ghtml
+   - Por quê: +2 imoveis (resumo); +2 fonte Valor Econômico; +2 recente
