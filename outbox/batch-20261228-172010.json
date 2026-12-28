@@ -1,0 +1,202 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-28T17:20:10.245505-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Comprar ou alugar? Preço dos imóveis sobe mais que o dobro do aluguel; veja altas",
+      "link": "https://www.moneytimes.com.br/comprar-ou-alugar-preco-dos-imoveis-sobe-mais-que-o-dobro-do-aluguel-veja-altas/",
+      "fonte": "Money Times",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-28T17:25:27+00:00",
+      "pontos": 23.5,
+      "motivos": [
+        "+3 mercado imobiliario (resumo)",
+        "+2 imobiliari (resumo)",
+        "+4 imoveis (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+4 credito imobiliario (resumo)",
+        "+1.5 poupanca (resumo)",
+        "+1 fonte Money Times"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Os preços de venda dos imóveis residenciais subiram mais que o dobro do ritmo registrado pelos aluguéis no país nos últimos 12 meses encerrados em novembro, é o que apontam os dados do Índice Geral do Mercado Imobiliário Residencial (IGMI-R), divulgado nesta segunda-feira (28) pela Associação Brasileira das Entidades do Crédito Imobiliário e Poupança (Abecip) […]"
+    },
+    {
+      "titulo": "Golpe do falso aluguel: como a validação de identidade está protegendo as locações",
+      "link": "https://publicidadeimobiliaria.com/golpe-do-falso-aluguel-como-a-validacao-de-identidade/",
+      "fonte": "Publicidade Imobiliária",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-28T17:55:41+00:00",
+      "pontos": 18.5,
+      "motivos": [
+        "+3 mercado imobiliario (resumo)",
+        "+2 imobiliari (resumo)",
+        "+2 imoveis (resumo)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+2.5 inquilino (resumo)",
+        "+1 fonte Publicidade Imobiliária"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Portal Publicidade Imobiliária - O maior canal de conteúdo do Mercado Imobiliário, com notícias, dicas e conteúdo exclusivo para corretores de imóveis bem informados Golpistas já utilizam imóveis reais, visitas presenciais e contratos falsos para enganar proprietários e inquilinos. Entenda como a validação de identidade e a rastreabilidade das assinaturas ajudam a proteger as operações imobiliária"
+    },
+    {
+      "titulo": "Fundo imobiliário fecha acordo de R$ 172,8 milhões para venda de imóveis, mas há uma condição",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQlJMenBYb1puUjBSSG1MYm1IRnBfQ25JZVc0SXRMQ1FuOFlXbUJpbldlQTVzOGpKTnJJaXV2ZnlycnJoZGVGcmdQT2RLZVR2bHZCcV9QQUx2cHdiY0pYZ0pSS3VIaFoyUEgwYTE3Vl9nSU9uRWZXb3lxQWU0OUFxblY5dlhEX0x6UTMwN2REU0tvT1E0VjhZbTRTeHdhWlluSEdNMFljbTBPUWNOckRhOVhGV2VHUTJYbFRwOE54VTZLeXlr?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Money Times",
+      "tambem_em": [],
+      "publicado": "2026-12-28T14:09:00+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+4 imoveis (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Cury volta às origens: construtora patrocina o Bonsucesso F.C. e prepara pacotão de lançamentos na Zona Norte do Rio",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONUtMZjNYbkExSGtSRjVDWVhIaVB4MkJ6eVE0QzI1cmh6WWhxeTFCeHZ1bmNIODQyX0dzZUo4R1dTa0ZsS29tX1o1LXp6c05zUHo3d0wwWGNEZ21fMWVxX0NHeDlFMl9yekdjZ0s3LVdSdDF4Y05qUVhmMlJwQVhneXREcF9COHp1UEtKNzhBSG1NcDNURDJKTkRqcjNnbkU4VFhjN0dyTTg4NFhhSTdSWUg1ZUp3OEttc2tlLXJIRTd5TW05SVV4OV9JRVhUcVFLeE05WTgwaXc1ZWMyaDNXUW5uMGhlay00MDdwNEFIVE1lRFcxVVpWQUJuVUNxUjdTR3A4X05TMDVSdGkwNGVQMg?oc=5",
+      "fonte": "Google Notícias: Cury construtora",
+      "veiculo": "Diário do Rio",
+      "tambem_em": [],
+      "publicado": "2026-12-28T12:00:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 construtora (título)",
+        "+2 lancamento (título)",
+        "+6 cury (título)",
+        "+1 fonte Google Notícias: Cury construtora"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "INCC-M fecha 2026 com alta de 6,78%: o que observar no imóvel na planta",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTjAzM2JhSUROMzFtazRZODRTc3dvVE1DOThQVkMydmx1UTVyZVpWVTRrWTVBSXFwVGswak1ndklRX0VpMkxVbXZUVkVUd0JNR3dPMWMwYXFrc0ppOGpSMjJCRGxPaFphZlMtd2JlM3VDY0sxN2djLTV5R0xtZzF6V3I1dUdZQzlSckE5OGFWaHQ?oc=5",
+      "fonte": "Google Notícias: INCC",
+      "veiculo": "Revista Empreende",
+      "tambem_em": [],
+      "publicado": "2026-12-28T18:00:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+6 incc (título)",
+        "+1 fonte Google Notícias: INCC"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Fundos imobiliários: BRCO11, GARE11, HGRU11 e mais trazem atualizações aos cotistas; confira",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHdrSXNMWkZFYVdvYjRYTWpvcHRDeWlrYWFXQy00U1BTUXQ1dF9HdGJQOGk3WFU5MlBCRTlrMFJBVVRiVExhS3FYbVBQdDAteXYxYk1yLUVPLW1UcnZaYnpETDhkZVhkcVc1by11WEtfNVlUaF9XdXdidm1HUUlaLWoxN3JfVGVkcGpxTmVpaEtpeUVKdmJnUmp1ZHRmTThxMnZRZ0Q1dEloSEpyY0lCSlQyOWVlYVhlRVo1Mm5EMU41TWwwUGQwZnR3V19pTFNBVEV3dWVOTGU1YXhkUkE?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Empiricus",
+      "tambem_em": [],
+      "publicado": "2026-12-28T17:14:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundos imobiliarios (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Especial Mercado Imobiliário 2027 reúne expectativas de especialistas",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSGlQblF0WVVFbnI2MV91Y2g5Q2JoQ0FXTk5LWkwzYjd1aXRHZlFpX19CVjhickgxUXpBc01CcVpTMVNUXzB1M3k2TURXMmVfblJlS0RycmItRjZOdEpFSWNTMjB2M2YxSm5mSmdyYlBPZEpjQWQ1ZFdIRzgwc2RCWTJqZ1JoTHRYby1FUk5IdklVV21odUhsUHV6NzNRSGVTdTJRWFR3R0g0Vm1DWXZMSjhlanRsUmRoZlVBQXdXanlFWEFhaC1jVFdjUEpTT0hwT0huM1poVVVBQdIB3wFBVV95cUxPZmhsNEl1RTVwSEtQU1E5SHZSbG80aXVWLWpmcTJCN1dhLXdrb3hOUU5yQ0JsMWFrcExkeDFkbGx3YjhDdFFVOWhmRER1WUFwTHlPTTV4UzVQQnZMeWxnWVIwRWdOOEZpSElfSzlSVFBFWUgxYkMzdjNWcjBvLVVpd1pkVWNPdVJjcE4tN0NLTXc2SjFxRlVHS2RTUUNlT05XU1VqUDJ5VEhKV3c5Um1ETHVMNGZqeEJnWGw1TGo1NmlJYVhtMnRnTDRMcC03NzlQQVUyX1JaZ1RTZXExbWlN?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "O Dia",
+      "tambem_em": [],
+      "publicado": "2026-12-28T13:57:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Kinea triplica patrimônio sob gestão. Fundos imobiliários ampliam presença no mercado",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXVTVnUzVUVvNmxKNHdwbU5Oam9BXzdvc2N5NFM0M2dhNWQwOXlTRDNDYW5VMHl6S3RQVEZMWDhQUUYzdW1FR0hWMWZnRExLMjZrTXpDTjhib3FVT2JEVXRmbFczcGQ1NFlFS29WaV9mSmRtTGJ3dTBELUxOdUhvMTltMjc2b2VnSmx5Y1gxSFpvYWYtWTVYNmZ5X21pY2JFSnZzNTVLSzhyWlRma3V4X2RsdnVRakd5TGwydQ?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "ADVFN",
+      "tambem_em": [],
+      "publicado": "2026-12-28T13:24:38+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundos imobiliarios (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Segurança de imóveis exige atenção em pontos de acesso",
+      "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/28/seguranca-de-imoveis-exige-atencao-em-pontos-de-acesso-1.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [
+        "Portal Chapada Grande"
+      ],
+      "publicado": "2026-12-28T13:05:17+00:00",
+      "pontos": 10.0,
+      "motivos": [
+        "+2 imovel (resumo)",
+        "+4 imoveis (título)",
+        "+2 fonte Valor Econômico",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "A segurança de uma casa ou estabelecimento comercial começa antes mesmo de uma tentativa de invasão. Observar os pontos de acesso, entender as vulnerabilidades do imóvel e contar com recursos capazes de identificar movimentações suspeitas são medidas importantes para reduzir riscos. Isso porque a proteção não depende apenas de portas e fechaduras: janelas, garagens e áreas externas também precisam"
+    },
+    {
+      "titulo": "Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed",
+      "link": "https://valor.globo.com/financas/noticia/2026/12/28/para-a-trowe-price-real-deve-se-desvalorizar-diante-de-combinao-de-cortes-na-selic-e-alta-de-juros-do-fed.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-28T13:19:59+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+2 juros (título)",
+        "+5 selic (título)",
+        "+2 fonte Valor Econômico"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "A perspectiva de uma redução dos juros no Brasil em meio à continuidade do aperto monetário nos Estados Unidos pode enfraquecer um dos principais pilares de sustentação do real em 2027. E, em um ambiente de menor dinamismo da economia brasileira e de força do dólar no mundo, será fundamental que o governo evite novas “surpresas negativas” na frente fiscal, avalia Christopher Kushlis, estrategista-"
+    }
+  ]
+}
