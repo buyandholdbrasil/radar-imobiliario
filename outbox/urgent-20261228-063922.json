@@ -1,0 +1,27 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-28T06:39:22.779555-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Dono de imóvel se recusa a receber as chaves sem que a inquilina aceite a vistoria e descobre que, para o STJ, os fiadores não devem os aluguéis depois da desocupação",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQLTgtamdnT3IxSVhjRVJMTEJLT3NDMTJYb2Q1enRjY3h1MGxNemZNeU1UWjdMUGQxRi1OTnFGVFRINTlYZFlvRXNTalZ0d2J0Y3pRZjZJXzRTVDFacjJvUzAtVUpYbkZpVFRXUk1IRUk1ajFjYk53T24zUXo4NndqdHQ5WHNEMnM2QzkwRnpoM1poTjdNejQyY3dRaGgxeTkxXzRsa01CMmx4VDVXWjE3RWJVal9zZ3hIaHpTSklkZWJWQXhpWWZ6OC1weVVpdmkxdkVWeEtCMUk2cHlfb0ZGMWpyZHV2ZGxyT0UtcEpCNG1JWGUySjZMR3Y1aTNUWk4tc2J0eTBndk5YaW1veF9uTGNua1ptamlDVkV2T0l1RGM5QmxOM0E?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Portal 6",
+      "tambem_em": [],
+      "publicado": "2026-12-27T19:45:00+00:00",
+      "pontos": 8.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+4 imovel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
