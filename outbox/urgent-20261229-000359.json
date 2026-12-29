@@ -1,0 +1,28 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-29T00:03:59.524303-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Primeiro imóvel em 2027: como usar FGTS, subsídios e as novas regras do Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRC1YVGo5OUtJTDFoLWhZa1dVVk5fbE9KZFJaMlRqU2xXVkFxeDJ1czdyd2RPb21oOU1KTVRxN0VtWGgyY2tPTG1sUDdIV3FwYVozV2RacUpjNmdacDJPdWtEUm5ueWlVNjBKdFlkTXRBYXZaWUUzSnotaGxaT05DOWpNdEdaMV9ockpFOXJSdXhxUFYyNW1aWGtnVEItdWZTSTI3YXMyWUgxMk5QZGFDNWxwMFREeEt5bk1qYk4wcGYyMlo2VlFKYmh0YTQ?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Diário de Curitiba",
+      "tambem_em": [],
+      "publicado": "2026-12-28T21:37:16+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imovel (título)",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
