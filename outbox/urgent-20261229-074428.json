@@ -1,0 +1,67 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-29T07:44:28.896203-03:00",
+  "quantidade": 3,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Minha Casa, Minha Vida 2027: veja o que muda nas regras de financiamento",
+      "link": "https://exame.com/mercado-imobiliario/minha-casa-minha-vida-2027-veja-o-que-muda-nas-regras-de-financiamento/",
+      "fonte": "Exame",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-29T06:53:05+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+2 imoveis (resumo)",
+        "+2 financiamento (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 juros (resumo)",
+        "+1 fonte Exame"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": "Quem pretende comprar a casa própria no próximo ano poderá pagar menos juros e ter acesso a imóveis de maior valor, a depender da renda familiar"
+    },
+    {
+      "titulo": "Inquilina reforma imóvel em Goiás, atrasa o aluguel e descobre que, para o STJ, terá de sair antes de receber o dinheiro que gastou na obra",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdlNTbkM2eFF5eUpmd2kxQWk3dzRoMk1CSFg5UWpVU3E2T2tDQ3BHSk8wUEZEaV8tTVZaMEZKTHVXU2JPWkxNT2xRc3Z5ejNBV01HSXNaU1pnQTIwZE1DdFhWeng2T3RIVkRjdFFGb2VSd05qUnJlZWNpVTVBV3I3enQybDdyWVhGZXJoSVVXRlJKSHlQYTBGYnU5RVhCcmF5c1VkMUJRNjBUMVcxbVJ2RFctTWhhNFVjX0VNeDB6QllhNk1YcjdzY216UlpaakpUVE9vcmw4eGVwYXhoWWFvd3dHOFlEUUZCTGMxcUVIc2tEQkl4LXVydE9HZXF6M1hn?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Portal 6",
+      "tambem_em": [],
+      "publicado": "2026-12-28T18:50:19+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: STJ: condomínio / locação",
+        "+4 imovel (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": true,
+      "regra_urgente": "STJ: condomínio / locação",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Lucro da Cyrela (CYRE3) cresce +37% no 4T25",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fRWlxVnRjWWNvUnVoU2xYdHRsaDFsUFNpSlU0NUJ5WlowZVROTGoxOERTaTJLSUdaTHdvcUZkSjdiRkZXSjFacmtMa2RNNGRqb2xUQmw1QU9oTXdWcEVRUnNEMXVhakcwR1FlZ0pqa0s5UGE3WTJFblBSMNIBgAFBVV95cUxPWTFSYkp4aXEyczRNWUdqVGJZSFJKZmhYYWZDNVRsWlQ2c19mNU9zd0lBSHpZRHk0T3NsT05tRWtYcTY5aGVPVlE4LUNGdVE3R0tRZkxRaXdvNTRXZl9JVWtFckdPbjNjUGZwNnc5d3pJT0kwVzN5a281WGl0M0ptMQ?oc=5",
+      "fonte": "Google Notícias: Cyrela",
+      "veiculo": "Nord Investimentos",
+      "tambem_em": [],
+      "publicado": "2026-12-29T05:29:15+00:00",
+      "pontos": 7.0,
+      "motivos": [
+        "URGENTE: Grande notícia de incorporadora",
+        "+6 cyrela (título)",
+        "+1 fonte Google Notícias: Cyrela"
+      ],
+      "urgente": true,
+      "regra_urgente": "Grande notícia de incorporadora",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
