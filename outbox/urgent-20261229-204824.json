@@ -1,0 +1,28 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-29T20:48:24.426354-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Minha Casa, Minha Vida 2027: tetos de imóvel sobem e juros caem para parte das faixas; veja o que muda",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kbE9FTUM5dmlNTXdoTDkwTDJicXRCdDdyUTJKYUsxbENTYjZ3c2NQYnlMNWVrUWo2TXNBdWYwLThTa2RoYjFMazBkZjlzLVViNmo4M29yUEVpTjFSUERmdlFKakxRbUdRcm1yNVFzZw?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Espaço do Povo",
+      "tambem_em": [],
+      "publicado": "2026-12-29T19:19:47+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imovel (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
