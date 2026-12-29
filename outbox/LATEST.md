@@ -1,55 +1,55 @@
-# Último lote: 28/12/2026 17:20 (horário de Brasília)
+# Último lote: 29/12/2026 00:03 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261228-172010.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261229-000359.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Comprar ou alugar? Preço dos imóveis sobe mais que o dobro do aluguel; veja altas**
-   - Fonte: Money Times · publicado 28/12 14:25 · **23.5 pontos**
-   - Link: https://www.moneytimes.com.br/comprar-ou-alugar-preco-dos-imoveis-sobe-mais-que-o-dobro-do-aluguel-veja-altas/
-   - Por quê: +3 mercado imobiliario (resumo); +2 imobiliari (resumo); +4 imoveis (título); +5 aluguel (título); +3 alugue (título); +4 credito imobiliario (resumo); +1.5 poupanca (resumo); +1 fonte Money Times
+1. **Cartórios de SP passam oferecer ajuda para comparar juros de financiamento imobiliário**
+   - Fonte: Folha Mercado (também em: Folha de S.Paulo, Repórter PB) · publicado 28/12 20:00 · **23 pontos**
+   - Link: https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/cartorios-de-sp-passam-oferecer-ajuda-para-comparar-juros-de-financiamento-imobiliario.shtml
+   - Por quê: +4 imobiliari (título); +2 cartorio (título); +8 financiamento imobiliario (título); +2 financiamento (título); +2 juros (título); +1 fonte Folha Mercado; +4 em 3 fontes
 
-2. **Golpe do falso aluguel: como a validação de identidade está protegendo as locações**
-   - Fonte: Publicidade Imobiliária · publicado 28/12 14:55 · **18.5 pontos**
-   - Link: https://publicidadeimobiliaria.com/golpe-do-falso-aluguel-como-a-validacao-de-identidade/
-   - Por quê: +3 mercado imobiliario (resumo); +2 imobiliari (resumo); +2 imoveis (resumo); +5 aluguel (título); +3 alugue (título); +2.5 inquilino (resumo); +1 fonte Publicidade Imobiliária
+2. **Mercado prevê taxa Selic de 13% ao ano até o final de 2027 e impacto no crédito imobiliário**
+   - Fonte: boca.com.br · publicado 28/12 08:17 · **18 pontos**
+   - Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE40UTdULTBZV2JqVnBaR3ZVMEwtUjF5NWJGa2k3dzFpQ2NfWnJLeUdwQU1Oa1BjMGE4Qjd3RlNmdWFTMHI1bUdnay1oQWlCbkRfYUJnYm9zNFAxVkt4ODRJVDJmUWM0c3ZSNW91ZQ?oc=5
+   - Por quê: +4 imobiliari (título); +8 credito imobiliario (título); +5 selic (título); +1 fonte Google Notícias: financiamento imobiliário
 
-3. **Fundo imobiliário fecha acordo de R$ 172,8 milhões para venda de imóveis, mas há uma condição**
-   - Fonte: Money Times · publicado 28/12 11:09 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxQQlJMenBYb1puUjBSSG1MYm1IRnBfQ25JZVc0SXRMQ1FuOFlXbUJpbldlQTVzOGpKTnJJaXV2ZnlycnJoZGVGcmdQT2RLZVR2bHZCcV9QQUx2cHdiY0pYZ0pSS3VIaFoyUEgwYTE3Vl9nSU9uRWZXb3lxQWU0OUFxblY5dlhEX0x6UTMwN2REU0tvT1E0VjhZbTRTeHdhWlluSEdNMFljbTBPUWNOckRhOVhGV2VHUTJYbFRwOE54VTZLeXlr?oc=5
-   - Por quê: +4 imobiliari (título); +4 imoveis (título); +6 fundo imobiliario (título); +1 fonte Google Notícias: fundos imobiliários
+3. **Prefeitura de Teresina divulga 3ª lista de convocados do Minha Casa, Minha Vida; veja**
+   - Fonte: G1 (também em: Portal Clube News, 180graus, A10+, Meio News) · publicado 28/12 13:14 · **17 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUJKcGhqVmdPbTdkVXRuVW1oWWZGc2U1Z0lNbk43bDBTMUZaeUM1VkdRREJhQ1NlM1NjQjVuNGZER1NCYWZKWFVYbEIyanVyNnh6YVJfR0pWSmZXM3dYVVgtRU1RaGFMelNfbHIxMWhiNEFsNFNrM2lxLTVEbXZ3SmFOVTA0eFR20gGXAUFVX3lxTE5mclN0YnJwZmpmOG5fQVhqQmJBQUpvTW5ZakIxT2Zhb0w3UTRSMDNFTnBfZDc5eHEyTXlfRVFaRGhnQVVEcnZJeHp2ZE05UmE4WlNENFZ3c0t4c3pLaWJFczdjNW1lTnljYzNzaC1SWnlnZnlBYmtBNXkzMmxnSHpIUEduUnQ5QWU5WFE2QkZFYWdndWhWWkE?oc=5
+   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +8 em 5 fontes
 
-4. **Cury volta às origens: construtora patrocina o Bonsucesso F.C. e prepara pacotão de lançamentos na Zona Norte do Rio**
-   - Fonte: Diário do Rio · publicado 28/12 09:00 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMikAJBVV95cUxONUtMZjNYbkExSGtSRjVDWVhIaVB4MkJ6eVE0QzI1cmh6WWhxeTFCeHZ1bmNIODQyX0dzZUo4R1dTa0ZsS29tX1o1LXp6c05zUHo3d0wwWGNEZ21fMWVxX0NHeDlFMl9yekdjZ0s3LVdSdDF4Y05qUVhmMlJwQVhneXREcF9COHp1UEtKNzhBSG1NcDNURDJKTkRqcjNnbkU4VFhjN0dyTTg4NFhhSTdSWUg1ZUp3OEttc2tlLXJIRTd5TW05SVV4OV9JRVhUcVFLeE05WTgwaXc1ZWMyaDNXUW5uMGhlay00MDdwNEFIVE1lRFcxVVpWQUJuVUNxUjdTR3A4X05TMDVSdGkwNGVQMg?oc=5
-   - Por quê: +4 construtora (título); +2 lancamento (título); +6 cury (título); +1 fonte Google Notícias: Cury construtora
+4. **Minha Casa, Minha Vida pode financiar imóveis de até R$ 1,4 milhão e incluir famílias com renda de R$ 21 mil**
+   - Fonte: Agora Floripa (também em: A TARDE) · publicado 28/12 16:09 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxOOFpqQWllUFdyQ0N0QXRjVktINElTU3lUNFEyX1RNck5oQ0VwMExudUV5VkVfRUlSRXNUcTJwaWVVb3c5VWd6WVlXNFZEcnZ5eGdjN3lLeXlQSnN5aktZZnktU2pSamF3NmU5RnBKb2hwY0JrSzFmRVRjRmhYX3E5eVpISV9nZlFIWUlLNGpOSVFuVG5OelFnN1JfLXlMd3JHRG1KU0E5cmRDOGhLR3V0T19CNm15ZGhjYXFxRXhTTW5FdEFaa1FvSUxCSUV5QQ?oc=5
+   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Abrainc; +2 em 2 fontes
 
-5. **INCC-M fecha 2026 com alta de 6,78%: o que observar no imóvel na planta**
-   - Fonte: Revista Empreende · publicado 28/12 15:00 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxOTjAzM2JhSUROMzFtazRZODRTc3dvVE1DOThQVkMydmx1UTVyZVpWVTRrWTVBSXFwVGswak1ndklRX0VpMkxVbXZUVkVUd0JNR3dPMWMwYXFrc0ppOGpSMjJCRGxPaFphZlMtd2JlM3VDY0sxN2djLTV5R0xtZzF6V3I1dUdZQzlSckE5OGFWaHQ?oc=5
-   - Por quê: +4 imovel (título); +6 incc (título); +1 fonte Google Notícias: INCC
+5. **Minha Casa, Minha Vida eleva teto de imóveis e reduz juros das faixas 3 e 4** **[URGENTE]**
+   - Fonte: Diário da Capital · publicado 28/12 11:55 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxPclo5WmpxTkN4SG1lZUxaS1FlUmt3aERzRGtqRVFiUF9BSkdxeVdlZGM5NWpHU2RPam9IcEd6aW5UQXJqUjVQRmVQY2NpM1ZWLWRLUTRmcXlkV2hyN2FSdlFORDI5SzNyQlIyT0tlYURFV2ZpMVQ5cENHeFRnLUNCNGZBZkVSbmRPcEU5SEhGbFJ0aXhwWGhxY0tLUXVjWERYejA5QThhZlkyczFYUXNMdHpB?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE
 
-6. **Fundos imobiliários: BRCO11, GARE11, HGRU11 e mais trazem atualizações aos cotistas; confira**
-   - Fonte: Empiricus · publicado 28/12 14:14 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHdrSXNMWkZFYVdvYjRYTWpvcHRDeWlrYWFXQy00U1BTUXQ1dF9HdGJQOGk3WFU5MlBCRTlrMFJBVVRiVExhS3FYbVBQdDAteXYxYk1yLUVPLW1UcnZaYnpETDhkZVhkcVc1by11WEtfNVlUaF9XdXdidm1HUUlaLWoxN3JfVGVkcGpxTmVpaEtpeUVKdmJnUmp1ZHRmTThxMnZRZ0Q1dEloSEpyY0lCSlQyOWVlYVhlRVo1Mm5EMU41TWwwUGQwZnR3V19pTFNBVEV3dWVOTGU1YXhkUkE?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +1 fonte Google Notícias: fundos imobiliários
+6. **Beneficiários do Minha Casa, Minha Vida assinam contratos de imóveis em Feira de Santana**
+   - Fonte: Acorda Cidade (também em: Caldeirão do Paulão) · publicado 28/12 11:11 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcjlRYnNvNThDWWgybHhQSVh3Y2NQb3luclM0Qng1ZnRobXJfemYzM21DVzA3N2g2aUFMQWIxcXJnSVd6cDk1NWh2Nnd6bGktSjd3M2w4SXNBci1GNm0tTU5naEE2VjNsa1VZNDQxcjltcUlJczRhM3FaVk84NFgyYzB3OGhSXzlxNjJ4ZzEzSGpqQ0w0RGxzRFZHMkttdW9CdHBkeWdqUGZhWUNWM2FBMDZxcFlfd19qWVFlVnRqSGt4LXhaR3A5Ymk2bUxJSlJfbzZ3?oc=5
+   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 em 2 fontes
 
-7. **Especial Mercado Imobiliário 2027 reúne expectativas de especialistas**
-   - Fonte: O Dia · publicado 28/12 10:57 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSGlQblF0WVVFbnI2MV91Y2g5Q2JoQ0FXTk5LWkwzYjd1aXRHZlFpX19CVjhickgxUXpBc01CcVpTMVNUXzB1M3k2TURXMmVfblJlS0RycmItRjZOdEpFSWNTMjB2M2YxSm5mSmdyYlBPZEpjQWQ1ZFdIRzgwc2RCWTJqZ1JoTHRYby1FUk5IdklVV21odUhsUHV6NzNRSGVTdTJRWFR3R0g0Vm1DWXZMSjhlanRsUmRoZlVBQXdXanlFWEFhaC1jVFdjUEpTT0hwT0huM1poVVVBQdIB3wFBVV95cUxPZmhsNEl1RTVwSEtQU1E5SHZSbG80aXVWLWpmcTJCN1dhLXdrb3hOUU5yQ0JsMWFrcExkeDFkbGx3YjhDdFFVOWhmRER1WUFwTHlPTTV4UzVQQnZMeWxnWVIwRWdOOEZpSElfSzlSVFBFWUgxYkMzdjNWcjBvLVVpd1pkVWNPdVJjcE4tN0NLTXc2SjFxRlVHS2RTUUNlT05XU1VqUDJ5VEhKV3c5Um1ETHVMNGZqeEJnWGw1TGo1NmlJYVhtMnRnTDRMcC03NzlQQVUyX1JaZ1RTZXExbWlN?oc=5
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: reforma tributária imóveis
+7. **MCMV sustenta lançamentos e vendas de imóveis no Brasil**
+   - Fonte: Regionalzão · publicado 28/12 05:00 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDJreHJVZ01kdm9DQjFfbzdTWE5vUVd6ZjFDWXNXMnhwdl9aNG4zTEc4eTJYOVJMcjdLbmdPaUp5YXZseEtYNnFaZ1BRQjhsOWNwZFZmS2p2SHFqZUV0YkdCMnBUN09RVGlOQ1pXMkotbEY2RVY2cnlWM2hoVFF2cWVjeG92SEZoTURZa3htMFlqMUFYYm5aeVg4Yw?oc=5
+   - Por quê: +4 imoveis (título); +2 lancamento (título); +8 mcmv (título); +1 fonte Google Notícias: Abrainc
 
-8. **Kinea triplica patrimônio sob gestão. Fundos imobiliários ampliam presença no mercado**
-   - Fonte: ADVFN · publicado 28/12 10:24 · **11 pontos**
-   - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXVTVnUzVUVvNmxKNHdwbU5Oam9BXzdvc2N5NFM0M2dhNWQwOXlTRDNDYW5VMHl6S3RQVEZMWDhQUUYzdW1FR0hWMWZnRExLMjZrTXpDTjhib3FVT2JEVXRmbFczcGQ1NFlFS29WaV9mSmRtTGJ3dTBELUxOdUhvMTltMjc2b2VnSmx5Y1gxSFpvYWYtWTVYNmZ5X21pY2JFSnZzNTVLSzhyWlRma3V4X2RsdnVRakd5TGwydQ?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +1 fonte Google Notícias: fundos imobiliários
+8. **Minha Casa, Minha Vida terá mais de 10 mil novas moradias em 18 estados**
+   - Fonte: Gazeta de Toledo (também em: ANF - Agência de Notícias das Favelas) · publicado 28/12 17:44 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxQdjBaeDdNX3pMYVBBRDh2SXA1aWFXWnFubHNuRW9YU2JpRUx6WG9vZDJZZTRwa2djVVNrMVlZODhWLV94dk5kakpUdmNDaHBTSC1FSFlZYTBrakNwTDR6U0FtcnlGZkNYcXAxUzFHbjNDSDdNWGg1bjRyR09nbnh4S01BVTdXRWdNa3dWYUZVckFySklxVDRac3VaYkVqeG52dFJZ?oc=5
+   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 em 2 fontes
 
-9. **Segurança de imóveis exige atenção em pontos de acesso**
-   - Fonte: Valor Econômico (também em: Portal Chapada Grande) · publicado 28/12 10:05 · **10 pontos**
-   - Link: https://valor.globo.com/patrocinado/dino/noticia/2026/12/28/seguranca-de-imoveis-exige-atencao-em-pontos-de-acesso-1.ghtml
-   - Por quê: +2 imovel (resumo); +4 imoveis (título); +2 fonte Valor Econômico; +2 em 2 fontes
+9. **Minha Casa, Minha Vida pode ganhar nova faixa para financiar imóveis de até R$ 1,4 milhão**
+   - Fonte: CBN Total · publicado 28/12 14:40 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1FlMWFyR0pUTG03T1ZXZTFUYUc3WVI5MnVfS19paWppYUVjZGtoMDJxYTBNaDQzbEJmbzZKQ1JJb3MwZFNfN013U0NUSmw1QXVpcGlRdncweHRQU1gyWnhtWFpGLUlQUDV0enpTZGloMkJTeDQ5eVdjeE05amxRSWNqV1BJNnl3VkhXZUFuRFYxVnBpa0pleU5WUHJ2ajJDdVpYazFHRTNlZTlLeEVyRDBDV2l5SmRYRUpR?oc=5
+   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Abrainc
 
-10. **Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed**
-   - Fonte: Valor Econômico · publicado 28/12 10:19 · **9 pontos**
-   - Link: https://valor.globo.com/financas/noticia/2026/12/28/para-a-trowe-price-real-deve-se-desvalorizar-diante-de-combinao-de-cortes-na-selic-e-alta-de-juros-do-fed.ghtml
-   - Por quê: +2 juros (título); +5 selic (título); +2 fonte Valor Econômico
+10. **Nova proposta do Minha Casa, Minha Vida prevê imóveis de R$ 600 mil a R$ 1,4 milhão**
+   - Fonte: Seu Crédito Digital · publicado 28/12 14:30 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmFJWlJBMHRSOGV4NF9RejhteG84VExfczhUUUp3SEc5a1B3ZHpiSTVFX3BodXpHb0JxRk5BblhiR0NILUJ0cmFuOWI0bVNKSFduTzZldWNNUDdMZnRPS2tMU0xDTmJfOWtyZURnblZSZFVNay15YWhmUm9QOTdtWm9aZmlabG41dVQtWkVMNmNyZmFnSXZn?oc=5
+   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE

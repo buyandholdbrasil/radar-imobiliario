@@ -1,6 +1,6 @@
-# Último urgente: 28/12/2026 17:20:10 (horário de Brasília)
+# Último urgente: 29/12/2026 00:03:59 (horário de Brasília)
 
-Arquivo completo: `urgent-20261228-172010.json`.
+Arquivo completo: `urgent-20261229-000359.json`.
 
-- **Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento** (ADVFN)
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ3RhWkJOZ2M1YUt5OE1URVFVZXhfY3BUWlVLOFlPV0xTaXVSNm1pVGlWMnlBbVBQNEN0SDFKblUwcURXT0lYdmhCTENKSWZFeUdiTmVyOTVvSVdCX09OVzY0R2lCLU5xR1VKQlkwaXpycVJzSVItZG5IRkFib3VsdHB2N21XZXN3cGQ5QXQyVXd4bjRLblptTWczZEV6N2s5Q0VBVFY2RjQ5WTc3N3MwM2NWQWhHRWtqQ2E2aDlGcHI?oc=5
+- **Primeiro imóvel em 2027: como usar FGTS, subsídios e as novas regras do Minha Casa, Minha Vida** (Diário de Curitiba)
+  - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxNRC1YVGo5OUtJTDFoLWhZa1dVVk5fbE9KZFJaMlRqU2xXVkFxeDJ1czdyd2RPb21oOU1KTVRxN0VtWGgyY2tPTG1sUDdIV3FwYVozV2RacUpjNmdacDJPdWtEUm5ueWlVNjBKdFlkTXRBYXZaWUUzSnotaGxaT05DOWpNdEdaMV9ockpFOXJSdXhxUFYyNW1aWGtnVEItdWZTSTI3YXMyWUgxMk5QZGFDNWxwMFREeEt5bk1qYk4wcGYyMlo2VlFKYmh0YTQ?oc=5
