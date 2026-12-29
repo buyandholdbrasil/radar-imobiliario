@@ -1,0 +1,204 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-29T07:44:28.896203-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Nova regra do aluguel começa a valer a partir de 2027 e advogado explica como donos de imóveis alugados podem se preparar para emitir nota",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQ3hIY0s0andUbThhaWtiTnVhc0o0LVB4LTdUa2lfQjJRb01XOGFSTkpvaTZTb0xvQ3NiZEY1a2lqVGJCLVhPTFZqTmpPaC0wOUduWjF0WjNfWEdTUF9kcThfY0VhNVdjeGZpeExNVFZlXzJQU0Uya19Lb1JtMy1ycTFmVkMzek1EV0QydjFlTUNTV3J2aVI5Ulc4M0NxeG16OW5oQW96U19wVHBSUDF0bkZ0WFR5M3pXVjhmeXRVdGYwSnRtZHdOWkp5VHhJcktoZGVrV1VOVVpFM3F2ZkI0c0VUdzlWUTJjRmJ1NFFNZ19RcmlPaGJwWmI3c25fMnJ6WW0w?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Portal 6",
+      "tambem_em": [],
+      "publicado": "2026-12-29T08:54:14+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Tempo real: Ibovespa reage à ‘inflação do aluguel’ e dados do mercado de trabalho",
+      "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/",
+      "fonte": "Money Times",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-29T09:00:00+00:00",
+      "pontos": 13.5,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+2.5 igp m (resumo)",
+        "+1 fonte Money Times",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Resumo: Na reta final do ano, Ibovespa (IBOV) reage a novos dados econômicos. Entre eles, o IGP-M, considerado a “inflação do aluguel” de dezembro e a taxa de desemprego de novembro. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo real:"
+    },
+    {
+      "titulo": "Inquilina reforma o imóvel e atrasa o aluguel: até onde vai o direito de ficar na casa enquanto espera o reembolso pela obra",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcF9XZENGc1oxXy1neGd6OEpwV0g3TVBQcTVvbUc3bFdXbEkzd2cyYUZxLVBYWXBoZF84WnJmYWVvRlJrS05IYlJsVEdXUUJkTzhldVRDQmpQcmhvQWFJblZfWFB5aHVLTmE2X1V5TjBFcGdSTzVodXVQMTZwMTJxQnZDMlpZWmc?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Crusoé",
+      "tambem_em": [],
+      "publicado": "2026-12-28T18:17:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida convoca novos candidatos em Teresina; veja a lista",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTHVpbGRJT0QtZDRPS1ltRENfRm1ZbVN6UktOLTNWdnAyOXZpcnRRNGpzdUJRUk5CNDlRQkJ5RWZxS0pNRzEwU3B1UjU4TkNGR0pjbkE2VHNpakhfUlN6dnZNbXQwZkFfekNkM2Y0a1lsVmFXTWEzYy1tUENxUmtvaEZ1R1oyZXVXTS1pSV9QbDdKVTRMOVpuX3Z3QmdUQVZxMmYxa1U1YWJiUmJzUGtN?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "CidadeVerde.com",
+      "tambem_em": [
+        "Portal Piauí Hoje",
+        "Jornal Diário do Povo"
+      ],
+      "publicado": "2026-12-28T15:30:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+4 em 3 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Novas regras do Minha Casa, Minha Vida ampliam poder de compra e facilitam acesso a imóveis em todo o país",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaDVEaWxOcWhYdFIxQm9maVU2TXcwTE1Vak04SGI0T0FJZ0xFMXJ5ZHlqTEJxMUhHMURGVHZBQjA5emFCWFQyRk9uXzdGLXhGSDNwRG5fNnJ5LTZnSFFYdDJobWlQWG9FcndXY2hrM1Q4QnFSSk9xSHZvUGMxM1huS09PcG02VWU1QkN1UG9nVlZnUUk5VzBkVUNIX29Sd2s2QW1jRHBqbWNlamR0TUM1aFFlYmhwU1dUdGV4cmlDV19OZjZ3aHV1dDFuNzZweTV5NnBDTUwyMA?oc=5",
+      "fonte": "Google Notícias: crédito imobiliário poupança SBPE",
+      "veiculo": "A Crítica",
+      "tambem_em": [],
+      "publicado": "2026-12-28T13:55:17+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: crédito imobiliário poupança SBPE"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Aluguel de temporada: procura por imóveis no fim do ano também aumenta risco de golpes",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZEUxR19CcWwwRTFRNVBxMmw4OUlfM25ZYVdWTVIzVzNpcC0yaXRNRWd3bTVJUzNKZ3htVE5QYWdZNnI2dGctY2ZjODFNUUh5LU5pUUNKc1FUUjhMTDh1ekJnYy1tUlVub0FramkyelhCM3BkRW1aYUlxTVlkYVo2TEp5TFhfUnpmQ29GUkR3VnhXWWgwU1FZbjFMZklTenFxOUJkZE9ndGlFbWxKR1QzejhWNWt0dm1rU0E?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Revista Nossa",
+      "tambem_em": [],
+      "publicado": "2026-12-28T13:24:33+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "2027 será o ano da maturidade do mercado imobiliário português?",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR0hQMHQ3YnRUem5vT0ZTZkVjTjRrMUVHSmxjT3ZKYUp2QThDTlNqbDJCNjlvQTNaRGRWcXUySkJWNDRoR0xlWUM0M0xabVQ4UU5qZ1p5dFd3UXNuRmVuQ0t3SWJSMmFpdFVzbU42S2t4bklMVnEwX3pxVmdTVkxNajFublRFOFNIdWFHNzRpdVVMdw?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Forbes Portugal",
+      "tambem_em": [
+        "SAPO 24"
+      ],
+      "publicado": "2026-12-28T13:16:28+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Crédito imobiliário: mudança prevista para 2027 entra em revisão",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTjYwNWRBYkxOSEhyRDJQUWdUYm10M2xPUVIxZWN0OTBWTzJsZWNCT2ZBd0RJUzNmMlpraFh3YU4wbGR4SmdjcXAyWGZWWkNjQjVOWXY2Unh3aDhaNE1kektfTDV6ZHhJZzhYNk5kVDZ2ZmpjYkhxWDBQeXJtLUtQV2JGMkRES1hHaDdOSzNlVkZfVHp2U1k1WEZQYw?oc=5",
+      "fonte": "Google Notícias: crédito imobiliário poupança SBPE",
+      "veiculo": "Paraíba Business",
+      "tambem_em": [],
+      "publicado": "2026-12-28T10:01:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+4 imobiliari (título)",
+        "+8 credito imobiliario (título)",
+        "+1 fonte Google Notícias: crédito imobiliário poupança SBPE"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Mauá conquista autorização para construir mais 120 moradias do Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONVppODFPTy1tNHZ1V1p6Und2ZU9mNTQxcG4yWjhfRzRzLTNMZ1pOVFJpeXpER0ViZG81YmgxRzNtQU1rZDJtT1N1UHlTa0RFa1NWN20xaC1Eb25MRXRsSmRzWVYzZ1ZhTGU4MVo3OENFY3kxMC1mYjc1VENwa21mYVFHTmxlOFY2UklYY3BxVzBsTTdIWnNJczJzMHZvZE5CZDQxNU5NNDB1OFFuOXVLOEZETHY2YzFoQWRNVk96eXBkdDg?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Diário do Grande ABC",
+      "tambem_em": [],
+      "publicado": "2026-12-28T16:50:00+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Governo do RN entrega 34 moradias do Minha Casa, Minha Vida na Grande Natal",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmRvaVpfTzJLUGZVTkthSWlUaThMMDAzWXVmem5LTDgwWk1LRWFRUHd6eU94dUw4V2tWOUFiTkMyTzlUVnNSa0ZQV1NsTDRsdFRhUXJ0dmp5V2ZaZXVHTGl3OFI2SVNJaXJQM1FaNUQxQWhpYXAyMmVPLTMyOVJvRlNWeVZ3RFhQVnQ3LTZ1clYwOWl1Vk5CMFBSQlpXbnVwRlFqNUlrNFBjZXBiUGVFa0VyVmZ4NWdiWDdwVnFLUnrSAcYBQVVfeXFMUDNmcmlNUGZQR1ZVVUpjS3UtSkZlb3Z2RmRYaWRJaEVWempYZ0RBUFpiSmtCanp6Q0VkQWFCdmM0a2t2WFprNVVRQjJQTld1aDBwekd0MjJYTTJmWVZjZGZGcHVQR2hBd2s2LU43YUxWNXRqMTh3UVBzSEF5eDItWU9kNHU5R2NyLWF5S3JmY21IMUFYMFJhSDZPUjh5dHZ2R0xmWTFNVzVlZTdBVTNHT09NUldwQXVWUmVQNHQxRzRtaUdkNjh3?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "BNews RN",
+      "tambem_em": [],
+      "publicado": "2026-12-28T14:35:33+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
