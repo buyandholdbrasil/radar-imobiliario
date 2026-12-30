@@ -1,0 +1,26 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-30T00:49:00.890409-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Casa nova em 2027? MRV sorteia R$ 270 mil para compra de apartamento com Márcia Sensitiva",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWZNY3RjVERleHE2UUc2OWljX0h1d0ZtM0g1MXgzNlJjNE1wV09TalRmRzcydGg1Tlk1ZEo5dTVnNnBqQkVmSW82WDVYYnFQTWlwNHNGQWJ0MlUtaU1VUUtjZXI5by14WV9UTERzdDRvcGhRY1ROQUFFVHV0bHl1X3FmZG1NMjg5THJlWm9CaVRyXzFreXZDVFMtNW9wa25pMjl4MA?oc=5",
+      "fonte": "Google Notícias: MRV",
+      "veiculo": "RADAR DIGITAL BRASÍLIA",
+      "tambem_em": [],
+      "publicado": "2026-12-29T18:25:14+00:00",
+      "pontos": 7.0,
+      "motivos": [
+        "URGENTE: Grande notícia de incorporadora",
+        "+6 mrv (título)",
+        "+1 fonte Google Notícias: MRV"
+      ],
+      "urgente": true,
+      "regra_urgente": "Grande notícia de incorporadora",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
