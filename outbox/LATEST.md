@@ -1,55 +1,55 @@
-# Último lote: 30/12/2026 08:21 (horário de Brasília)
+# Último lote: 30/12/2026 15:34 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261230-082146.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261230-153419.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Aluguel em 2027: quem tem imóvel alugado vai precisar tirar CNPJ?**
-   - Fonte: Exame · publicado 30/12 04:00 · **15 pontos**
-   - Link: https://exame.com/mercado-imobiliario/aluguel-em-2027-quem-tem-imovel-alugado-vai-precisar-tirar-cnpj/
-   - Por quê: +4 imovel (título); +2 imoveis (resumo); +5 aluguel (título); +3 alugue (título); +1 fonte Exame
+1. **FII vende o único imóvel da carteira por R$ 50,9 milhões ao inquilino**
+   - Fonte: Funds Explorer · publicado 30/12 12:04 · **19 pontos**
+   - Link: https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-rblg11-vende-galpao-inquilino
+   - Por quê: +2 imobiliari (resumo); +4 imovel (título); +5 inquilino (título); +3 fundo imobiliario (resumo); +4 fii (título); +1 fonte Funds Explorer
 
-2. **Fundos imobiliários hoje 29-12-2026. Veja as informações dos Fiis**
-   - Fonte: Portal UAI · publicado 29/12 15:21 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxQdWlKaFRfZ2ZWeEp2alRPUG4zcmJQcWFiMXgzVVI5SEhadklsVGhWV0oyZGxjSFVlYXc3emNqUVhXekhUT2pYbmN3ZHhMZ3licXVVWWk5ZWxjU2NwWWFXTmZISmVnWTlKWnliU2Z6U2paWE4tNGZWVjQzQ3lodzg4SlM2VXQ?oc=5
-   - Por quê: +4 imobiliari (título); +6 fundos imobiliarios (título); +4 fiis (título); +1 fonte Google Notícias: fundos imobiliários
+2. **Réveillon 2027: aluguel por temporada ou locação tradicional? O que pesa na rentabilidade do imóvel**
+   - Fonte: Capital News · publicado 30/12 13:10 · **17 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMGxVcExVTFFVUE5hM2lXWHVCOHIzTTJibzZjUDhuTHFCT1BPM1hVbUZ5OVZqalp4WXZVY3NLcG96dE5XTTdfYUlnVnF6UGx2ekE1ZTNBc3VSNVRFRGlWTGFwMjBMLXl4cFdVSUlsOTlhY2k1VDd3Y2JYdnJDSDV5NFp0eHZTMl9QYXJsTTZCTkFUajZCRkg1RFZKUl9aS1MxSTh3UDNJYVNjVjM3RENWRDR3aXo0Nk1EZ1hLcUYwbndYdVJNbkxlU2ZvRU1VZGd4YmZ3OEwxOGd4eTQ?oc=5
+   - Por quê: +4 imovel (título); +5 aluguel (título); +3 alugue (título); +4 locacao (título); +1 fonte Google Notícias: aluguel
 
-3. **As projeções da XP para o mercado imobiliário de média e alta renda em 2027**
-   - Fonte: Money Report · publicado 30/12 07:01 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQdkNsc0FyNzB0WmxlT0JpTVI4QWYxTzVrSlhZM2hLMjA5bEpRNC1QdEQ4Zmd6R3FBemF3ZE5rTDVYSGxEc0czd0tncnBPSFpqWk8zelhnOWRNWDdQaHFDd2o3b0hDT0lzT3Fsa2FSU21BMmh4Z3dJRnFqYkdUcHQ0bmRJRVZNR2JYTmVqY2wwb09Ydnh6OHg1MnVHaG1oaFY1enZfb0liUG91X0sySTlHcHdfYzN3ZzQ?oc=5
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: INCC; +2 recente
+3. **IGP-M fecha 2026 em 6,73% e reajusta contratos de aluguel**
+   - Fonte: SpaceMoney · publicado 30/12 14:07 · **16 pontos**
+   - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVN5cURqVG52Z0ZPUGxzMG9kY3g4dFdJYTFyTGVaN3dDYU43bk5rY3ROQjZnSzlKalQtRXJtZjdqdDV0MFY4WWhNZHJXbkswMTRUTDFZVTd4NFJjVWtPbkNqRHlnNUFYREdkdkRZSlBCM1hYYVJzTmdjaGlGcV8zVmFLOEU?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 igp m (título); +1 fonte Google Notícias: aluguel; +2 recente
 
-4. **Índice do aluguel desacelera para 0,43% em dezembro, mas fecha 2026 com alta acumulada de 6,73%**
-   - Fonte: Região Noroeste (também em: Portal R10, Página 1 MT) · publicado 30/12 06:00 · **13 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPbGFkdXhaVzVmRXdzcGVNUjdWNFZSNk9fbkFxdzdITnNPUmlqSUNiZE9KLUQwWUdRc3huOXN4Y05NSVFJSWg1MW1oOF9aYmFnbEZMQnlTZzR5WUZsankzbmdwemJKd0NfREFFQWR1ekxKLXZRZUttXzBBX3QtR0NHekVBSG01WHVFZnk3NWtVR2lkYTJEM3dIcVdZenk3Tzh1M2wzdE1raWZOYnNmSlI4RWdvUXlNb3ZRRVE?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: INCC; +4 em 3 fontes
+4. **Construtora prevê 7 mil novas unidades do MCMV até 2029**
+   - Fonte: ES Brasil · publicado 30/12 15:02 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE9oTjdpNVFfTXNVRE1TMnd1VzU0eFV2TEJ4X3k3a1BJcndvLS1SaUpVWS11bGs0aDUwT3ZndFZ3N0NJcG9HSkV5eU1ZVklfLVdxeURxcWxnVl9VTEkxX0VETTAwa0d2R0MwaEpCb2QyOWVlQjJ4XzlKcA?oc=5
+   - Por quê: +4 construtora (título); +8 mcmv (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
 
-5. **Proprietário pode exigir que o inquilino deixe o imóvel para vendê-lo?**
-   - Fonte: O Dia · publicado 30/12 00:00 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUm9TSUlNUWhRZklwWi1hX3dfYmE4bkQ0dEVIeDlQYXNhR29aUGV4WDJoUjhQaUNiMnZQQ3huVklsaFhBU2k3VEFuU0M1Qk85QUR3NGRycGRrR19QcUZTY2J5cjFzYVhxb1lOZEZrWDZuTjFZUW1ENzVmaTZJVXVMSzZiNUU3MlNaUnlWQXpLYTRMVXZCZmNqVU83SzZvWkoySHdhZmdlTEVoVkFNWUg2ZnBUNFNfT2V1Y1ZWdS01VGNIOGE1ejRleC1yUFE1ckRYLWpCTNIB2gFBVV95cUxQS1lQWm50ZUY4NkhWLVRTbjZRUE1zc3hkMXlnNFI1akl4aDBkSTBvZ2ZmcmRXWWQxWUtKclFpX0daS1NveWZkdHF4MV94dktNZXpLemNVamNkeUI2STNtLVRTbnZFRllZejhlU3hJT0x4ZmNvelRHOFJ6eGdsLW9mc3F5ZFc5b1BMMHp3XzE3ejh1Y0pzZUFaVi12VHB0Ujc5UDBnSjRPM2U1TGRJUE9ENDA0NS13YnZUeTBVVkNuWFI0RXpJcjVLem5ZWTJHcnpnTEVfYkZwNVNaQQ?oc=5
-   - Por quê: +4 imovel (título); +5 inquilino (título); +1 fonte Google Notícias: Lei do Inquilinato; +2 recente
+5. **O ajuste fiscal pede atenção do mercado imobiliário e dos cartórios**
+   - Fonte: Migalhas · publicado 30/12 14:40 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxPMDlFZkVndFRIRVU2NW5zcC1yeU1NU3pJYzEzdXVHa05tSDVKYzBXM29oVjA2SjFaLTBnWlZGcXFLLXBwOTlIMnR1YmtlaGJfeVRQLUhGZHV1amdBYWRBUTU4T3FZMVNCcFZ1c0ZPbkt3dURoMXBVMjhDaUtRLUNGRGtaSlhTRHZHLTVlR3BRaW94VEhxUHBFYjRTOVA5YmlFNXpGd3U0cHBRNG1oX0E?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +2 cartorio (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
 
-6. **Tenda (TEND3) transforma parcelas de imóveis em CRI; entenda**
-   - Fonte: Funds Explorer · publicado 29/12 20:22 · **12 pontos**
-   - Link: https://www.fundsexplorer.com.br/noticias/tenda-tend3-parcelas-imoveis-cri
-   - Por quê: +2 imobiliari (resumo); +4 imoveis (título); +2 construtora (resumo); +3 tenda (título); +1 fonte Funds Explorer
+6. **Minha Casa, Minha Vida: famílias de crianças e adolescentes com câncer terão preferência**
+   - Fonte: Primeira Página (também em: Fatos de Mato Grosso, VG Notícias, Rádio Itatiaia) · publicado 30/12 12:28 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxQemh6ODZmMkxTMkpGRnk1Z2lxRUpzWlRaOHBzbGlFUTZ0LTJTdWM3Sy15dk1yWWZ3SnRHR0J5VWpRbVUzY0tWWWlMNHNRUEQxbDZvdzBwVlNrTEtIWFZ5a1hmY0loa19WcEdjeVMwdnVsSU5wX0huNWRLa2xpWXVxcjdpZy1RUHR1d2RjZjRlNzNxSGlQcEZscGtHZEdaZ0dSdVJ2c0ZxcjROWThmVllXWUdoM3pmcTFoUHZjR05TT1FOMl92RFE?oc=5
+   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +6 em 4 fontes
 
-7. **Minha Casa, Minha Vida: Palmas terá mais 176 moradias após parceria entre Estado e União**
-   - Fonte: NCNews · publicado 29/12 14:38 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE04cjVLZTkwTFZNQlFkbHZCM3U2NDByNGJNZzc5aGJfZFBzY2kyZ3pLSWw5eTNlYUM0YlBuOHdBWDdhY3FuMWtoTFNPVzU5bFpPQ0lKdUVhc2c5NjBlUWJKSm9ibHRSc1hTS1pCSGhYcTlmeE5BWmdEUW9rSHlZLUE?oc=5
-   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+7. **Minha Casa, Minha Vida terá juros menores e permitirá financiar imóveis mais caros em Goiás a partir de 4 de janeiro**
+   - Fonte: Portal 6 · publicado 30/12 11:25 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZVZJclRrMzUtOFJtZWNWbnBCQlFNLXdVZXEwaUJrU2toLUVOTFVMRjd6RDlMSmJrMEJzcWpLNVJOckIwYmotUW1BX3ZMQ1lSaTNnQmxwRWR6YmFEQ2dvQk5sdkMyNklNYjhnR0NDcFVaN3JOQm5ldVoxWTZVM2pxMmhxTS1SNWIydWhBOVVqbXBodWNPYXJpekZ1alFlaXBRZDdsMnFYMzV5a0V0d1QzNVdpZVNEWlBIamkxWWRVMXFTcmcybU1DZGNMNFZ5NEc3OUY3amxqMFllWFgzeHgyUVI1M1c?oc=5
+   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-8. **Aluguel de US$ 950 no centro do Brooklyn — no mais novo sorteio de moradia acessível com 60 unidades, que conta com spa, terraço na cobertura e academia**
-   - Fonte: Secret NYC · publicado 29/12 13:11 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxOalVWV2M4cDE2a2pnMWI3ODlkeUR2VmlpbWRfYnlqVktyQmMwR1dlTUNwMDhyaE0xb3JZWDF6TXRJaUs2R0taOURqRmpwVEFPX1FlRjlnN2pkTElOT21ISVlWSVI4dGFteGd5Y3hNOXVYVGNSN2lEMTR5RDR6R3RLUXBvTG00aGdUa0pGN0dsX09qY2tWMFg2MFpNYmNHVlQ0?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +3 moradia (título); +1 fonte Google Notícias: aluguel
+8. **Aumento de renda no início do ano pode facilitar financiamento imobiliário**
+   - Fonte: boca.com.br · publicado 30/12 09:51 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkRMYkxOMWxOQUNqZk9VX2ZVYlhJUWJxSmtheURrNktleXRsd0w4RDBrYXdLd0I4TmVGMzd3OUsxMUdRc2xHTmFFSlpqcHI0dnVGdTRlSjVxdUVmazB1d053NVdtZjFMVnFXd2l6aGRqYzROTTJyTnVKM05IeXM0elowX044cDREWHBQemFkYw?oc=5
+   - Por quê: +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +1 fonte Google Notícias: financiamento imobiliário
 
-9. **Palmas terá mais 176 moradias populares com inclusão de novo residencial no Minha Casa, Minha Vida**
-   - Fonte: Portal Agora Tocantins · publicado 29/12 10:43 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGJ5Yjktay1RS00xaG9PamVNXzB4U3daRDNNTk9HdHN5M01EbmtfbE1IRm1CVkhHcTRvNjMybmNpcHhBaDJpZlppTUl6cVJHaHgzS0xwM0pWUnRScHJkWlNEZ09zcmJRMU9aNXZ6alhfNXM5ZmdHM2IzajRXZ0dYMk1tZWdVWmY4YXZ5cGtSRktsYnExWFJDeDB2dlBSc2NsNFN3UVpsOGZRRWdTVkpUY1h0R0ktZVVzbmo1b1pGTQ?oc=5
-   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+9. **Gesvalt prevê que o défice habitacional continue a condicionar o mercado imobiliário em 2027**
+   - Fonte: Demócrata · publicado 30/12 06:56 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxPeE9pbkNBZ2tZYmhjaTFoOWxwZTIxeVdSMTl0Zkp5c3ZLVEFZWkZjY04tMkVYVl9ESTNsZXBOdnpuemFwZjdSdFdMeHgxZVdaWEJOZ2tNVi11SnVyN2d5bUkyNFZmVDA5RVJiNW9TNEVDM01nYnFYREp6UFQzbXZrWWVmOXhOTlZ5S09kTVViLWljZnkySDhqUUhHVkloMWMxbENPY0dYcE5NX2wweThWSjZILTRsLUhiLWNZTGJUcVJqcDdqZTM1MGNR0gHPAUFVX3lxTE41dGY5UnZJdlZxNXF3dDJpeHhZWkxfMWk2anVIc0lMTHRGYlFyZEtIVDVJMGpCblpHeEw3dG1GbDl0MzNmaEYxMWRubl9MbzFzanp6UHhHWWhSY0VCZWU1bkI4VHpvZWFTWXhVUjN2THFleW9jZlRxbkkzU2dnNjhRb3htbDJ4ZU03M25vRkc0T1NPOEJtdEFPcGdWZHBuUkpKMGNFeVhMbGlVanVIRW5wVUo5Q1VnbmY2Rjd4VGVwaTUwY1Y2NFdTMmt1ZVJnQQ?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +4 habitacional (título); +1 fonte Google Notícias: mercado imobiliário
 
-10. **Estado | Ministério das Cidades aprova mais 176 moradias do MCMV na Arso 92, em Palmas** **[URGENTE]**
-   - Fonte: T1 Notícias · publicado 29/12 10:29 · **12 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG1sTTZ4MG9mazJfc3huVUtyR1hFS21ic3BIWU0tcG53b0JGVFMxaGcxbXZ1Z01nNU0zX0JscFlIQ0xERDA4b1VmRWxLeTRhTDl0VW5TTjdwU0RRcnpBM2tjMVEtbjF6RXR3eU82eHBmRlBSWWxzNHNpVUdsSjJLbi1tLWlVQWVnTE1HSjJ2Mm9FR29oX09UVGdTeUZmZUlPeHYwVUdJRnRXdktVYzFSXzBMeUEzdGY3?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +3 moradia (título); +8 mcmv (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+10. **Aluguel de curta temporada: segurança dos condomínios aparece em 67,5% das decisões judiciais**
+   - Fonte: Portal Juristas · publicado 30/12 10:00 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUVKcUIyRkJzcmFLSHVYZ1JRYnp1dWYxemFWS2Jqc2lVazhDRjJVV0RwWHhmRVVtYl9QdmxsVE1KU05Yd0FpMTRySm9LQkpUc1VBRi1jczRSZnhhSndneGw5NmFWbDFVSkJFZzd6dkQtcl9lLUlmRnNKOFdTSkdzQW9VcjhiUQ?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 condominio (título); +1 fonte Google Notícias: aluguel

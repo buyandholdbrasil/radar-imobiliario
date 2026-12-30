@@ -1,6 +1,6 @@
-# Último urgente: 30/12/2026 00:49:00 (horário de Brasília)
+# Último urgente: 30/12/2026 15:34:19 (horário de Brasília)
 
-Arquivo completo: `urgent-20261230-004900.json`.
+Arquivo completo: `urgent-20261230-153419.json`.
 
-- **Casa nova em 2027? MRV sorteia R$ 270 mil para compra de apartamento com Márcia Sensitiva** (RADAR DIGITAL BRASÍLIA)
-  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWZNY3RjVERleHE2UUc2OWljX0h1d0ZtM0g1MXgzNlJjNE1wV09TalRmRzcydGg1Tlk1ZEo5dTVnNnBqQkVmSW82WDVYYnFQTWlwNHNGQWJ0MlUtaU1VUUtjZXI5by14WV9UTERzdDRvcGhRY1ROQUFFVHV0bHl1X3FmZG1NMjg5THJlWm9CaVRyXzFreXZDVFMtNW9wa25pMjl4MA?oc=5
+- **Georgiano projeta ampliar Minha Casa, Minha Vida no Piauí com Kassab no Ministério** (180graus)
+  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxPSVJRUU4yQl9IZDVSTFM4dEZab3FPUVpwRUl5cGJFQ1lvQmpUbVZocVg1d0p3X1VZUENJMEFUVUlTR3JFRk5oMHVIZGxzT0FEWlVxbHk1ZlJJZ1VteHYwTjZteE5kUC0zZ0taYkFWRDRVR1F1SF8zWU1SbTdjMGxaaEJZOXdBX0xxRzJNN2h6TWp6N3g0ZlhlcVgtaUh0b2JKY25DSWRkQXpDc0RGWWFHbzZDXzZmZw?oc=5

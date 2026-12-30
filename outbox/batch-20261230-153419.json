@@ -1,0 +1,206 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-30T15:34:19.664101-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "FII vende o único imóvel da carteira por R$ 50,9 milhões ao inquilino",
+      "link": "https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-rblg11-vende-galpao-inquilino",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-30T15:04:09+00:00",
+      "pontos": 19.0,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+4 imovel (título)",
+        "+5 inquilino (título)",
+        "+3 fundo imobiliario (resumo)",
+        "+4 fii (título)",
+        "+1 fonte Funds Explorer"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O fundo imobiliário RBLG11 fechou a venda do único imóvel de sua carteira, um galpão em Parauapebas (PA), por R$ 50,91 milhões. O comprador é a Sotreq, atual inquilina do imóvel, que exerceu seu direito de preferência. O contrato foi assinado em 28 de dezembro e divulgado no dia seguinte. Perguntas frequentes sobre a venda […] The post FII vende o único imóvel da carteira por R$ 50,9 milhões ao in"
+    },
+    {
+      "titulo": "Réveillon 2027: aluguel por temporada ou locação tradicional? O que pesa na rentabilidade do imóvel",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMGxVcExVTFFVUE5hM2lXWHVCOHIzTTJibzZjUDhuTHFCT1BPM1hVbUZ5OVZqalp4WXZVY3NLcG96dE5XTTdfYUlnVnF6UGx2ekE1ZTNBc3VSNVRFRGlWTGFwMjBMLXl4cFdVSUlsOTlhY2k1VDd3Y2JYdnJDSDV5NFp0eHZTMl9QYXJsTTZCTkFUajZCRkg1RFZKUl9aS1MxSTh3UDNJYVNjVjM3RENWRDR3aXo0Nk1EZ1hLcUYwbndYdVJNbkxlU2ZvRU1VZGd4YmZ3OEwxOGd4eTQ?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Capital News",
+      "tambem_em": [],
+      "publicado": "2026-12-30T16:10:00+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+4 locacao (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "IGP-M fecha 2026 em 6,73% e reajusta contratos de aluguel",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVN5cURqVG52Z0ZPUGxzMG9kY3g4dFdJYTFyTGVaN3dDYU43bk5rY3ROQjZnSzlKalQtRXJtZjdqdDV0MFY4WWhNZHJXbkswMTRUTDFZVTd4NFJjVWtPbkNqRHlnNUFYREdkdkRZSlBCM1hYYVJzTmdjaGlGcV8zVmFLOEU?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "SpaceMoney",
+      "tambem_em": [],
+      "publicado": "2026-12-30T17:07:00+00:00",
+      "pontos": 16.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 igp m (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Construtora prevê 7 mil novas unidades do MCMV até 2029",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oTjdpNVFfTXNVRE1TMnd1VzU0eFV2TEJ4X3k3a1BJcndvLS1SaUpVWS11bGs0aDUwT3ZndFZ3N0NJcG9HSkV5eU1ZVklfLVdxeURxcWxnVl9VTEkxX0VETTAwa0d2R0MwaEpCb2QyOWVlQjJ4XzlKcA?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "ES Brasil",
+      "tambem_em": [],
+      "publicado": "2026-12-30T18:02:24+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 construtora (título)",
+        "+8 mcmv (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "O ajuste fiscal pede atenção do mercado imobiliário e dos cartórios",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMDlFZkVndFRIRVU2NW5zcC1yeU1NU3pJYzEzdXVHa05tSDVKYzBXM29oVjA2SjFaLTBnWlZGcXFLLXBwOTlIMnR1YmtlaGJfeVRQLUhGZHV1amdBYWRBUTU4T3FZMVNCcFZ1c0ZPbkt3dURoMXBVMjhDaUtRLUNGRGtaSlhTRHZHLTVlR3BRaW94VEhxUHBFYjRTOVA5YmlFNXpGd3U0cHBRNG1oX0E?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Migalhas",
+      "tambem_em": [],
+      "publicado": "2026-12-30T17:40:08+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+2 cartorio (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida: famílias de crianças e adolescentes com câncer terão preferência",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQemh6ODZmMkxTMkpGRnk1Z2lxRUpzWlRaOHBzbGlFUTZ0LTJTdWM3Sy15dk1yWWZ3SnRHR0J5VWpRbVUzY0tWWWlMNHNRUEQxbDZvdzBwVlNrTEtIWFZ5a1hmY0loa19WcEdjeVMwdnVsSU5wX0huNWRLa2xpWXVxcjdpZy1RUHR1d2RjZjRlNzNxSGlQcEZscGtHZEdaZ0dSdVJ2c0ZxcjROWThmVllXWUdoM3pmcTFoUHZjR05TT1FOMl92RFE?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Primeira Página",
+      "tambem_em": [
+        "Fatos de Mato Grosso",
+        "VG Notícias",
+        "Rádio Itatiaia"
+      ],
+      "publicado": "2026-12-30T15:28:51+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+6 em 4 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida terá juros menores e permitirá financiar imóveis mais caros em Goiás a partir de 4 de janeiro",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZVZJclRrMzUtOFJtZWNWbnBCQlFNLXdVZXEwaUJrU2toLUVOTFVMRjd6RDlMSmJrMEJzcWpLNVJOckIwYmotUW1BX3ZMQ1lSaTNnQmxwRWR6YmFEQ2dvQk5sdkMyNklNYjhnR0NDcFVaN3JOQm5ldVoxWTZVM2pxMmhxTS1SNWIydWhBOVVqbXBodWNPYXJpekZ1alFlaXBRZDdsMnFYMzV5a0V0d1QzNVdpZVNEWlBIamkxWWRVMXFTcmcybU1DZGNMNFZ5NEc3OUY3amxqMFllWFgzeHgyUVI1M1c?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Portal 6",
+      "tambem_em": [],
+      "publicado": "2026-12-30T14:25:06+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Aumento de renda no início do ano pode facilitar financiamento imobiliário",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkRMYkxOMWxOQUNqZk9VX2ZVYlhJUWJxSmtheURrNktleXRsd0w4RDBrYXdLd0I4TmVGMzd3OUsxMUdRc2xHTmFFSlpqcHI0dnVGdTRlSjVxdUVmazB1d053NVdtZjFMVnFXd2l6aGRqYzROTTJyTnVKM05IeXM0elowX044cDREWHBQemFkYw?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "boca.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-30T12:51:34+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+8 financiamento imobiliario (título)",
+        "+2 financiamento (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Gesvalt prevê que o défice habitacional continue a condicionar o mercado imobiliário em 2027",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeE9pbkNBZ2tZYmhjaTFoOWxwZTIxeVdSMTl0Zkp5c3ZLVEFZWkZjY04tMkVYVl9ESTNsZXBOdnpuemFwZjdSdFdMeHgxZVdaWEJOZ2tNVi11SnVyN2d5bUkyNFZmVDA5RVJiNW9TNEVDM01nYnFYREp6UFQzbXZrWWVmOXhOTlZ5S09kTVViLWljZnkySDhqUUhHVkloMWMxbENPY0dYcE5NX2wweThWSjZILTRsLUhiLWNZTGJUcVJqcDdqZTM1MGNR0gHPAUFVX3lxTE41dGY5UnZJdlZxNXF3dDJpeHhZWkxfMWk2anVIc0lMTHRGYlFyZEtIVDVJMGpCblpHeEw3dG1GbDl0MzNmaEYxMWRubl9MbzFzanp6UHhHWWhSY0VCZWU1bkI4VHpvZWFTWXhVUjN2THFleW9jZlRxbkkzU2dnNjhRb3htbDJ4ZU03M25vRkc0T1NPOEJtdEFPcGdWZHBuUkpKMGNFeVhMbGlVanVIRW5wVUo5Q1VnbmY2Rjd4VGVwaTUwY1Y2NFdTMmt1ZVJnQQ?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Demócrata",
+      "tambem_em": [],
+      "publicado": "2026-12-30T09:56:35+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+4 habitacional (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Aluguel de curta temporada: segurança dos condomínios aparece em 67,5% das decisões judiciais",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUVKcUIyRkJzcmFLSHVYZ1JRYnp1dWYxemFWS2Jqc2lVazhDRjJVV0RwWHhmRVVtYl9QdmxsVE1KU05Yd0FpMTRySm9LQkpUc1VBRi1jczRSZnhhSndneGw5NmFWbDFVSkJFZzd6dkQtcl9lLUlmRnNKOFdTSkdzQW9VcjhiUQ?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Portal Juristas",
+      "tambem_em": [],
+      "publicado": "2026-12-30T13:00:34+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 condominio (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
