@@ -1,55 +1,55 @@
-# Último lote: 30/12/2026 15:34 (horário de Brasília)
+# Último lote: 30/12/2026 20:57 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261230-153419.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261230-205715.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **FII vende o único imóvel da carteira por R$ 50,9 milhões ao inquilino**
-   - Fonte: Funds Explorer · publicado 30/12 12:04 · **19 pontos**
-   - Link: https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-rblg11-vende-galpao-inquilino
-   - Por quê: +2 imobiliari (resumo); +4 imovel (título); +5 inquilino (título); +3 fundo imobiliario (resumo); +4 fii (título); +1 fonte Funds Explorer
+1. **Ricardo Inacio Abreu une mercado imobiliário, construção e gestão patrimonial**
+   - Fonte: Valor Econômico · publicado 30/12 16:10 · **14 pontos**
+   - Link: https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/30/ricardo-inacio-abreu-une-mercado-imobiliario-construcao-e-gestao-patrimonial-1.ghtml
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +2 construcao civil (resumo); +2 fonte Valor Econômico
 
-2. **Réveillon 2027: aluguel por temporada ou locação tradicional? O que pesa na rentabilidade do imóvel**
-   - Fonte: Capital News · publicado 30/12 13:10 · **17 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMGxVcExVTFFVUE5hM2lXWHVCOHIzTTJibzZjUDhuTHFCT1BPM1hVbUZ5OVZqalp4WXZVY3NLcG96dE5XTTdfYUlnVnF6UGx2ekE1ZTNBc3VSNVRFRGlWTGFwMjBMLXl4cFdVSUlsOTlhY2k1VDd3Y2JYdnJDSDV5NFp0eHZTMl9QYXJsTTZCTkFUajZCRkg1RFZKUl9aS1MxSTh3UDNJYVNjVjM3RENWRDR3aXo0Nk1EZ1hLcUYwbndYdVJNbkxlU2ZvRU1VZGd4YmZ3OEwxOGd4eTQ?oc=5
-   - Por quê: +4 imovel (título); +5 aluguel (título); +3 alugue (título); +4 locacao (título); +1 fonte Google Notícias: aluguel
+2. **Aluguel custa 76% mais do que o inquilino pode pagar. E agora?**
+   - Fonte: Estado de Minas · publicado 30/12 15:34 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxNUTN5VEtxVTBJQS1BMHVLeU43OGxUS2pRODRIRmpPMjB2cTM3cm94OU5xT0JoR1Jha01zbU55WXVHbnk2LTRCUmJlVFR5VmpiSVJfVlRjb2k5cnVVanBka3pPWEVwd3huREJHMjRpOENGLWpyX3lnbktoYUtkNzRtOERwdV9Gby1uaTNCUEVTbExEMDJOZkdCcWFxNWplMHRwbElXWG5HWHpCMkFUN00zZE9UclNQX3NCaTh5SkZWQmVIV0k4Tml0YTVBTmFpQdIB0wFBVV95cUxOUWZPQ1BDMFpEamhOaExmS05abm9qck9wQkx2Rm9BcTRIMHpiZWg5ZXItcWp1VV9OWDN4c3hsaXA0X1B2YWdPSnFPZ0RtQ0h5UFluYlZWZVlVMjkydmQ3bGVqbGRERUtzLU9zTjlyS2U0MzhjcjBwNExMNGUyR1psMFlQbEVPMDVfMlNRUmhMN3pHRDNFcHdCc0NTM0FoeThpa0JxOTJzbEVnRVhOdXhOanZLUHNXT194ak16WGgxVTJuXzhsZ2dnem9icHRPTGZtUHNr?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 inquilino (título); +1 fonte Google Notícias: Lei do Inquilinato
 
-3. **IGP-M fecha 2026 em 6,73% e reajusta contratos de aluguel**
-   - Fonte: SpaceMoney · publicado 30/12 14:07 · **16 pontos**
-   - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVN5cURqVG52Z0ZPUGxzMG9kY3g4dFdJYTFyTGVaN3dDYU43bk5rY3ROQjZnSzlKalQtRXJtZjdqdDV0MFY4WWhNZHJXbkswMTRUTDFZVTd4NFJjVWtPbkNqRHlnNUFYREdkdkRZSlBCM1hYYVJzTmdjaGlGcV8zVmFLOEU?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +5 igp m (título); +1 fonte Google Notícias: aluguel; +2 recente
+3. **Reajuste do aluguel em 2027: veja efeito da alta de 6,73% do IGP-M**
+   - Fonte: portas.com.br · publicado 30/12 09:20 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiakFVX3lxTE9aRURUamJIMDJtWF9TYlBFVE5uQ2t4N01xTkwxMVRPRmxSRjExT0x5ZFJQWkd5WV9hWVZQaDNBRHZoRmxZTHFCNUpCbmVEZGxJamZ3ZHpWZUxLRHdQa2hkbE9ZZUtSMjFWa3c?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 igp m (título); +1 fonte Google Notícias: mercado imobiliário
 
-4. **Construtora prevê 7 mil novas unidades do MCMV até 2029**
-   - Fonte: ES Brasil · publicado 30/12 15:02 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE9oTjdpNVFfTXNVRE1TMnd1VzU0eFV2TEJ4X3k3a1BJcndvLS1SaUpVWS11bGs0aDUwT3ZndFZ3N0NJcG9HSkV5eU1ZVklfLVdxeURxcWxnVl9VTEkxX0VETTAwa0d2R0MwaEpCb2QyOWVlQjJ4XzlKcA?oc=5
-   - Por quê: +4 construtora (título); +8 mcmv (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
+4. **Onde os investidores enxergam oportunidades no mercado imobiliário comercial em 2027**
+   - Fonte: Times Brasil | CNBC · publicado 30/12 15:13 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjdQOHhhTjluSmhkUTItbXZXNjVxaXRMUkp6NzlSOEZKdEFiRC1fZVh1YlI0c1NvRWMzc1Q5Z0tjRy1qT25qTFpUSkV6aUFaSGJTTlhHTnNlQXhVZ1owUEhpc0J6SW42amI4YlR0eWJCV2lWbmZLY1h2VXBKT1lnX2RFenpjVm4zcDVaMEJEaW9iZlNydzI1aHlOV1FQSnBjVElJOV95UG1lX051YzJ3NXJIQk9XVlhvdmc?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
 
-5. **O ajuste fiscal pede atenção do mercado imobiliário e dos cartórios**
-   - Fonte: Migalhas · publicado 30/12 14:40 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxPMDlFZkVndFRIRVU2NW5zcC1yeU1NU3pJYzEzdXVHa05tSDVKYzBXM29oVjA2SjFaLTBnWlZGcXFLLXBwOTlIMnR1YmtlaGJfeVRQLUhGZHV1amdBYWRBUTU4T3FZMVNCcFZ1c0ZPbkt3dURoMXBVMjhDaUtRLUNGRGtaSlhTRHZHLTVlR3BRaW94VEhxUHBFYjRTOVA5YmlFNXpGd3U0cHBRNG1oX0E?oc=5
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +2 cartorio (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+5. **Prefeitura de Manaus entrega 576 apartamentos pelo Minha Casa, Minha Vida e transforma vidas em 2026**
+   - Fonte: No Amazonas é Assim (também em: Portal do Marcos Santos) · publicado 30/12 15:04 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWWxodEZadmk1dEFEZkw4X0FqMkRHUzh1LWMzS2tlRkpKa2RTVi1yQkJBMk9IVm1uN0Vkb0plbkh0ZlVDR2YyTkVjaUVORTQ5UlE3eUdRQ2NiZEFXLWIyeU1IRk1NVGQzd3lncG1wZExBM3ROS3JTbjJpZ1FsQ0FGMHN4WHhDYjkyeVNwUUFFWVB2WEdxR283bThnYVpIa1UzdEtsbGIzT1lFUnU3UDdvaVVXc3RlbmU1R1NGcHgxbTFKOXAybkRmdg?oc=5
+   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 em 2 fontes; +2 recente
 
-6. **Minha Casa, Minha Vida: famílias de crianças e adolescentes com câncer terão preferência**
-   - Fonte: Primeira Página (também em: Fatos de Mato Grosso, VG Notícias, Rádio Itatiaia) · publicado 30/12 12:28 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxQemh6ODZmMkxTMkpGRnk1Z2lxRUpzWlRaOHBzbGlFUTZ0LTJTdWM3Sy15dk1yWWZ3SnRHR0J5VWpRbVUzY0tWWWlMNHNRUEQxbDZvdzBwVlNrTEtIWFZ5a1hmY0loa19WcEdjeVMwdnVsSU5wX0huNWRLa2xpWXVxcjdpZy1RUHR1d2RjZjRlNzNxSGlQcEZscGtHZEdaZ0dSdVJ2c0ZxcjROWThmVllXWUdoM3pmcTFoUHZjR05TT1FOMl92RFE?oc=5
-   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +6 em 4 fontes
+6. **Flexibilidade, inovação e design: os pilares do novo mercado imobiliário urbano**
+   - Fonte: ND Mais · publicado 30/12 14:39 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxOQWNwRnczcFBMbjJld1k5X056V3NTb2VhNDJMeGZwYndzMXJGRXBDSWpnT2l1LVpBOHNTR2g4MUZVbGNQWkZyeVFzYU5iYnlscFFOaDFVbzJ3dE01RXczQnN5RVhlREQ4RWNXR2RlR0ZBWGpwb0dLR09KUThzQjVIN1QwVk90aTgwOVpqYVFlZ3RtVGZrcnZiZ3RzSXppbWJ2TUQxaWN5U3M4cXJOcEpVRm81TjUyNmFoT3c?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
 
-7. **Minha Casa, Minha Vida terá juros menores e permitirá financiar imóveis mais caros em Goiás a partir de 4 de janeiro**
-   - Fonte: Portal 6 · publicado 30/12 11:25 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZVZJclRrMzUtOFJtZWNWbnBCQlFNLXdVZXEwaUJrU2toLUVOTFVMRjd6RDlMSmJrMEJzcWpLNVJOckIwYmotUW1BX3ZMQ1lSaTNnQmxwRWR6YmFEQ2dvQk5sdkMyNklNYjhnR0NDcFVaN3JOQm5ldVoxWTZVM2pxMmhxTS1SNWIydWhBOVVqbXBodWNPYXJpekZ1alFlaXBRZDdsMnFYMzV5a0V0d1QzNVdpZVNEWlBIamkxWWRVMXFTcmcybU1DZGNMNFZ5NEc3OUY3amxqMFllWFgzeHgyUVI1M1c?oc=5
-   - Por quê: +4 imoveis (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+7. **Construtora capixaba prevê 7 mil apartamentos do Minha Casa Minha Vida no ES em três anos**
+   - Fonte: Folha do ES · publicado 30/12 12:28 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm1QSkplTWNET0x5X1JwTktENWl1S3JwNE5IV0g5bnYzWDVyODhUTkZ1cVZpaFJoUmpUR1ljd0JjeE5GMGw5bTFLODdicFN6LU55eDBkUW5LQUM5WVNHUVk2UGRscDliY2NwbXprSzNwUE8wM0lHRHFXeE1zNkhBUml2ZURvLUE0QktheEE3WjV1azlqYXJRa1ROQlBNb1JfeUxJZTNjVE5QemptSXZPQnln?oc=5
+   - Por quê: +4 construtora (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
 
-8. **Aumento de renda no início do ano pode facilitar financiamento imobiliário**
-   - Fonte: boca.com.br · publicado 30/12 09:51 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkRMYkxOMWxOQUNqZk9VX2ZVYlhJUWJxSmtheURrNktleXRsd0w4RDBrYXdLd0I4TmVGMzd3OUsxMUdRc2xHTmFFSlpqcHI0dnVGdTRlSjVxdUVmazB1d053NVdtZjFMVnFXd2l6aGRqYzROTTJyTnVKM05IeXM0elowX044cDREWHBQemFkYw?oc=5
-   - Por quê: +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +1 fonte Google Notícias: financiamento imobiliário
+8. **Nova lei dá prioridade no Minha Casa, Minha Vida a famílias com criança ou adolescente com câncer**
+   - Fonte: Rede Onda Digital (também em: Imprensa 24h, atlaspublico.com.br) · publicado 30/12 11:14 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUlabWlSbUROaEpEOWJvVjJSanNVeWlrSEFST2tYdXNfZkFLaHdtMmVKZ1JubUdtakN6R09SY0JEQ3FQOTlfTjE3X3N0NVl4aDctR2hXSW0xWlR3Y1pPOVFZUHZaRDI2b0dmZ0hHOXBzQVFiRGY1TXRzQW1abS1FMi1XSHdidXplQ2dweFBMaWU0N0JhOWtfWnZDSm1PVEx4X1h4QWxYQXktTVAxWEI0SDBFaTJ5Q2NJcmdyNkNtZ08zNlNhR1E?oc=5
+   - Por quê: +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +4 em 3 fontes
 
-9. **Gesvalt prevê que o défice habitacional continue a condicionar o mercado imobiliário em 2027**
-   - Fonte: Demócrata · publicado 30/12 06:56 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxPeE9pbkNBZ2tZYmhjaTFoOWxwZTIxeVdSMTl0Zkp5c3ZLVEFZWkZjY04tMkVYVl9ESTNsZXBOdnpuemFwZjdSdFdMeHgxZVdaWEJOZ2tNVi11SnVyN2d5bUkyNFZmVDA5RVJiNW9TNEVDM01nYnFYREp6UFQzbXZrWWVmOXhOTlZ5S09kTVViLWljZnkySDhqUUhHVkloMWMxbENPY0dYcE5NX2wweThWSjZILTRsLUhiLWNZTGJUcVJqcDdqZTM1MGNR0gHPAUFVX3lxTE41dGY5UnZJdlZxNXF3dDJpeHhZWkxfMWk2anVIc0lMTHRGYlFyZEtIVDVJMGpCblpHeEw3dG1GbDl0MzNmaEYxMWRubl9MbzFzanp6UHhHWWhSY0VCZWU1bkI4VHpvZWFTWXhVUjN2THFleW9jZlRxbkkzU2dnNjhRb3htbDJ4ZU03M25vRkc0T1NPOEJtdEFPcGdWZHBuUkpKMGNFeVhMbGlVanVIRW5wVUo5Q1VnbmY2Rjd4VGVwaTUwY1Y2NFdTMmt1ZVJnQQ?oc=5
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +4 habitacional (título); +1 fonte Google Notícias: mercado imobiliário
+9. **Mercado Livre fica mais cinco anos em galpão de FII na Bahia, mas aluguel cai**
+   - Fonte: InfoMoney · publicado 30/12 08:47 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPX2tjR3JuMnZQaGVMeENqUS1zbWJ1Qi1uNHBlSDlZdDNXQ3hyMjFadUVENHlVREJQazJoX1JCTFhxNlJnWjdkUG1RTWhwaXFjTEZiNUROd1M5V1ZHcU9QT0NOejhyOTF1VjV1ZktpWVNUU3hoVXktSlJVVFhmRXFPbkctaEhPQdIBkwFBVV95cUxPbG1oZUh4STNhMWZYMXpZalpJYmtLT2ZLMUkyQ3RaTzBYcExuUVhuRFlHYnFnM25PSWV0TjYxZFN1Nk14Umg0VEdyeTQ0RkpZN0dwZGFFRzQxbF9DMWxWNk90aEZ0Mjdma3JXcVRSazFvMFBLY09lQkhkNE4tN3paanZDNzd1ejhRZzVpbG1qSm5YWXc?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +4 fii (título); +1 fonte Google Notícias: mercado imobiliário
 
-10. **Aluguel de curta temporada: segurança dos condomínios aparece em 67,5% das decisões judiciais**
-   - Fonte: Portal Juristas · publicado 30/12 10:00 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUVKcUIyRkJzcmFLSHVYZ1JRYnp1dWYxemFWS2Jqc2lVazhDRjJVV0RwWHhmRVVtYl9QdmxsVE1KU05Yd0FpMTRySm9LQkpUc1VBRi1jczRSZnhhSndneGw5NmFWbDFVSkJFZzd6dkQtcl9lLUlmRnNKOFdTSkdzQW9VcjhiUQ?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +5 condominio (título); +1 fonte Google Notícias: aluguel
+10. **Tesouro Selic bate Ibovespa, FIIs e ouro no ranking dos melhores investimentos de 2026; veja a lista**
+   - Fonte: Money Times · publicado 30/12 19:01 · **12 pontos**
+   - Link: https://www.moneytimes.com.br/tesouro-selic-bate-ibovespa-fiis-e-ouro-no-ranking-dos-melhores-investimentos-de-2026-mlim/
+   - Por quê: +5 selic (título); +4 fiis (título); +1 fonte Money Times; +2 recente
