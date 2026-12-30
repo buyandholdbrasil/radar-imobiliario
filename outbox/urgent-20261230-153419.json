@@ -1,0 +1,30 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-30T15:34:19.664101-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Georgiano projeta ampliar Minha Casa, Minha Vida no Piauí com Kassab no Ministério",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSVJRUU4yQl9IZDVSTFM4dEZab3FPUVpwRUl5cGJFQ1lvQmpUbVZocVg1d0p3X1VZUENJMEFUVUlTR3JFRk5oMHVIZGxzT0FEWlVxbHk1ZlJJZ1VteHYwTjZteE5kUC0zZ0taYkFWRDRVR1F1SF8zWU1SbTdjMGxaaEJZOXdBX0xxRzJNN2h6TWp6N3g0ZlhlcVgtaUh0b2JKY25DSWRkQXpDc0RGWWFHbzZDXzZmZw?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "180graus",
+      "tambem_em": [
+        "CidadeVerde.com"
+      ],
+      "publicado": "2026-12-30T16:51:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+2 em 2 fontes",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
