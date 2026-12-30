@@ -1,0 +1,33 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-30T20:57:15.746038-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida",
+      "link": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-reduz-juros-do-fundo-social-para-parte-das-famlias-da-faixa-3-do-minha-casa-minha-vida.ghtml",
+      "fonte": "Valor Econômico",
+      "veiculo": null,
+      "tambem_em": [
+        "Money Times"
+      ],
+      "publicado": "2026-12-30T22:03:32+00:00",
+      "pontos": 19.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+1 financiamento (resumo)",
+        "+8 minha casa minha vida (título)",
+        "+2 fgts (resumo)",
+        "+2 juros (título)",
+        "+2 fonte Valor Econômico",
+        "+2 em 2 fontes",
+        "+2 recente"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01 a R$ 7.600,00. A decisão foi tomada em reunião extraordinária nesta quarta-feira (30). Segundo o Ministério da Fazenda, a taxa nominal passa de 8,16% para 7,50% ao ano para não cotistas do FGTS e de 7,"
+    }
+  ]
+}
