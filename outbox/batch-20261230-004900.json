@@ -1,0 +1,199 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-30T00:49:00.890409-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "IGP-M fecha 2026 em 6,73%, e reajuste de aluguel pelo índice fica mais caro",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXo0U2RkYmZYaE9GeTgyNUxvS3V3elJMc1VobTJST2l4LVFlTnFSd1ZXR0NBenZvcFpNcTU4S1l1X0JWV2M2UmY1U2ltSnZ3UFkxMVFfZ3BxMkRLaW5MdHIxZ2kxSklPQzI0Mm5jVFktLW9ZcG5ESGR3YTlJSl9vNmZqRWU5QQ?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Metrovale Notícias",
+      "tambem_em": [],
+      "publicado": "2026-12-29T21:42:05+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 igp m (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Pressão no bolso: inflação do aluguel dispara e preocupa inquilinos",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaVZsNThWR3ZGZGgteWU4eURGMzdxUHB4RDZHbGswUjBpOWZBX1p1aFllLVlzOWZwblVOcUFRVkxJSGlUdkdjMmk2R3JmdS1uZGRwZEp1VUNXQ0xYVGdiV05zY21RTTlYUGl5eXpkZjVQcGdRVi1naVByd3I4ZVZIbGMwOWg1V1NuamVNTm5HcS13ZU9GeW42T1paZk03STFDRnB2YzlHYWhkWWZpT1p4YWI4WdIBuAFBVV95cUxQa01HM21qbFhrWTVsd3J0eXdNc296Umtkb3AtRGtkS1dZck9teTJRVmZEMXgyWEhKTTZ2QkxINm9KOE1zRGc1QjI0c0Ffc0xjSHRVZjVOaGZwU0ZTMTgtWHE0S3VkTWRmRHFjdzk5eWplQXVUeVBDd3ZiVDBWNTRHZWd6ellxOS1hbGJfbllTWWZlLWo0R2lPYV9ucTBULTRSY2xxbFpFTTVpOUM0azVzdFlDN19Mb2M3?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "O Republicano",
+      "tambem_em": [],
+      "publicado": "2026-12-29T19:30:00+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 inquilino (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Discussão entre proprietários e inquilinos sobre pagamento de aluguel termina em confusão, disparos de arma de fogo e prisão de idosa em SC",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYXFMeGhVUGdrSnhkNmpDaEhKSGJxU294Z2cwTllWQW9xOVJIcm5MaFpUUllFd0hldDNiUzdXQ0RrME5BRl91X3plcTU3dHQzWTJtd1FYelV4YlNfMmhSTHZRcDVHcmFlLTE0TFl6bUxNYXBNcDNpV2lKZ21SYTJUNFVYd0ZodzBFMFd1a3ZWOTZLdF9FUUtSbW81QTFOckJXV1R5RDQ1b1dOdVlrcENMQlkxallrYWNuN2dLUXBCbkVVcndHVVRDdk9FeWh0M19xNnBaMzdJZU80S050MEFKQmlXZmpzejVxNll3ZDA2WnNLbTBNWU45Z3RDUnEwbUtZ?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "ND Mais",
+      "tambem_em": [],
+      "publicado": "2026-12-29T12:45:34+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 inquilino (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "IGP-M fecha 2026 em alta de 6,73% e coloca o reajuste do aluguel no radar",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oaUp0QjYyOXZ4c0xreFNwYWp5emswaUlGNE1oUEhxaktRNnlmY0p0ZkdqNTJOMWU3UG82Y2xrLWx4OGY0SkE?oc=5",
+      "fonte": "Google Notícias: IGP-M aluguel",
+      "veiculo": "gamepad.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-29T12:10:16+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 igp m (título)",
+        "+1 fonte Google Notícias: IGP-M aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "IGP-M acumula 6,73% em 2026 e pode elevar aluguel",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcFNRVE9peWJOaGEtaVZiNHd6WVBqcFFWLVREREluOTFHd2k0ek1aMzZpTVVTNmRMMmFjN1ZQX281YVREbGs0QU1zT05CbnBMMHVycTRrTFJYaE5KeldrSGFKLU85T2RKYTV2bjRFWERGODFkZXhFckE3UHJMd1EyNlZ6UDJnR2ta?oc=5",
+      "fonte": "Google Notícias: IGP-M aluguel",
+      "veiculo": "SpaceMoney",
+      "tambem_em": [],
+      "publicado": "2026-12-29T11:38:00+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 igp m (título)",
+        "+1 fonte Google Notícias: IGP-M aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Mercado imobiliário de Guaratuba avança no litoral paranaense após entrega da ponte",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzljb2NEVWI0QWduUWxwMFduQXlOcDQxOGZoMkxGS0pHLW1BaEYzWmQybU5sNWJRTlRZMmlmdjVvbVdHbnB1NE5RcjRybWtzbDdRVUtWb1NwMmRGaFdWandjRHVYcWxVQU1nNmt0NzJLVENGU3NCTGswSnNxTkhZUFJGMXNnSHlNSG1nNjc3Vzh4eXl0Rk5XbWc4ZUdOelpEQm9PYzBDM3R3NHNhWXpz?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "paranahoje.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-29T23:30:08+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: mercado imobiliário",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Operação mira invasões, aluguel indevido e abandono de imóveis em residenciais na Santa Amélia",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZDFsbDRnXzRyblE0WFVjeFZmUW9ZOWVtYVpVRDVHVWd0R2lhYWxYZndZZHA1M040Z095TWlUc1FFNDZKRTFxbzRzU1lUYm10Q2JrcDJ0bjJfTzAtQWN2eW8yTFNnUFpIWjNLalVRTFFDMUpPVWd0b05xT19rTFpqcDA2ZWo1eUZQeTR2MHFXR1ZBQUpVSk1mYW9kSlFUd0pRb3A4UkcxVWhrU3BWZkMzcG00S281eWxsVzdxb256clpHakdlVEI0T0FWQk1TM3EyalHSAdcBQVVfeXFMTUhWSmFqTGZQQ3BDSFFBX3Nkb0dTY1ZVbnQ4TG11NnFrTDI2SDE5YzA5R0hNdU9NRklDZ05vdHdFbVc1SEg3SGRFSEtaQ3piVWMzcXVkVVRnWV8tVU81UkdoZjIwQkgtSVBicm9kRjBmTklPZ20yRGRCZmtjY3hQRlBJNkVTd0NMVjctVjl6SGphMnh0QWxocnp4ODQxSnU1YnI5NjBsRTZPeWtZRVpMcEFSNTRFYldOWHdMX0V2bm12ZDJoaXA0WVJGQlFldWpHUGt4TVZ3eVU?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Alagoas 24 Horas",
+      "tambem_em": [],
+      "publicado": "2026-12-29T18:34:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "IGP-M fecha 2026 com alta de 6,73% e pode elevar aluguéis em 2027",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IT3drWFAtcTZ1UnFsUnJzUzVGN3ZvajlwME5McDhUU1ZscERhMlZlemtBVzF5MkNjUHkwNXl1c2dyZWxEMjFFbmZ0TkRvTGl2Q0wwRi1oclllamduWGppalAzUV9YRzZveWRhM3BLQ251MXFLbzE2RA?oc=5",
+      "fonte": "Google Notícias: IGP-M aluguel",
+      "veiculo": "OREPORTER.COM",
+      "tambem_em": [
+        "Portal do Agronegócio",
+        "CONEXÃO MT"
+      ],
+      "publicado": "2026-12-29T16:45:21+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+3 alugue (título)",
+        "+5 igp m (título)",
+        "+1 fonte Google Notícias: IGP-M aluguel",
+        "+4 em 3 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Floriano terá conjunto habitacional com 150 casas pelo Minha Casa, Minha Vida",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdURoY0wtOEpxX0JZQVljVmZPaG83akEtQmtudXc0MHR5ekVUR3BHS3Jjb25rMHNMam9yMVR1NzF5VE0yNUg0a01UNFlHV2l1UFZaWlUtRXo1bGVUTkRkZ2U1M3MwczBBYzlpOF9FSFh6c1NTTGtLVlpPcXdGVEREQ0JQUkIzZk1qNWlSY015RGJGSl95TTFVTDBqQUtLY3dtdG8wb05paGFNbUliQThZTE1YdG93MmpTLVE?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "FlorianoNews",
+      "tambem_em": [],
+      "publicado": "2026-12-29T13:18:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 habitacional (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Crédito imobiliário sobe 13,7%, enquanto inadimplência bate recorde",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RicGlKamk5dUpTRUlwaXJya1pCbGZtM0syVlhyd1lEd3VzX1JHZzF3T3dUSEtQVG1mMzhCV1hpX0VjV21pMUU0NmxMZ2lBWlV1MDF3Y0s2Tk84QmlPanM5NklxdDN6NkNUeURDMlJ4eTlFMEFmb1RkbEFYQ2c5cFk1RTgxcmJOOF9PbjJfZElmb19lWkc4UGpMREo?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Paraíba Business",
+      "tambem_em": [],
+      "publicado": "2026-12-29T11:00:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+8 credito imobiliario (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}

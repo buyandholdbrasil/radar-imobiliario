@@ -1,55 +1,55 @@
-# Último lote: 29/12/2026 20:48 (horário de Brasília)
+# Último lote: 30/12/2026 00:49 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261229-204824.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20261230-004900.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Corretor de imóveis, cuidado! Essa cláusula no contrato de locação pode gerar multa de até 12 aluguéis**
-   - Fonte: Publicidade Imobiliária · publicado 29/12 20:33 · **23 pontos**
-   - Link: https://publicidadeimobiliaria.com/corretor-de-imoveis-caucao-aluguel-antecipado-multa-contrato-locacao/
-   - Por quê: +3 mercado imobiliario (resumo); +2 imobiliari (resumo); +4 imoveis (título); +3 alugue (título); +4 locacao (título); +4 lei do inquilinato (resumo); +1 fonte Publicidade Imobiliária; +2 recente
+1. **IGP-M fecha 2026 em 6,73%, e reajuste de aluguel pelo índice fica mais caro**
+   - Fonte: Metrovale Notícias · publicado 29/12 18:42 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXo0U2RkYmZYaE9GeTgyNUxvS3V3elJMc1VobTJST2l4LVFlTnFSd1ZXR0NBenZvcFpNcTU4S1l1X0JWV2M2UmY1U2ltSnZ3UFkxMVFfZ3BxMkRLaW5MdHIxZ2kxSklPQzI0Mm5jVFktLW9ZcG5ESGR3YTlJSl9vNmZqRWU5QQ?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 igp m (título); +1 fonte Google Notícias: aluguel
 
-2. **Juros menores do MCMV podem gerar economia de até R$ 48 mil no financiamento**
-   - Fonte: Paraíba Business · publicado 29/12 19:00 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRDdicTFuOFBwemNVREs4OVBqdExmelA4ZnhDUWhDbTVJZTJWWEJkZWVUcVRHMGZRMW9oR0Q5dllGZ19jcVp0M1ZrRGdpb2QtelZSamxBOVl4M09zdy1RVFNXcmpia3h6T3FIWVhBTXhHOVpWdWZDRVcwU19qc05xaFZhZWx0SXdWX3VDN3JwRmExY3ktMzVfeUhZa0o5dmplcUFZSUxlWXVSYkk?oc=5
-   - Por quê: +2 financiamento (título); +8 mcmv (título); +2 juros (título); +1 fonte Google Notícias: financiamento imobiliário; +2 recente
+2. **Pressão no bolso: inflação do aluguel dispara e preocupa inquilinos**
+   - Fonte: O Republicano · publicado 29/12 16:30 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPaVZsNThWR3ZGZGgteWU4eURGMzdxUHB4RDZHbGswUjBpOWZBX1p1aFllLVlzOWZwblVOcUFRVkxJSGlUdkdjMmk2R3JmdS1uZGRwZEp1VUNXQ0xYVGdiV05zY21RTTlYUGl5eXpkZjVQcGdRVi1naVByd3I4ZVZIbGMwOWg1V1NuamVNTm5HcS13ZU9GeW42T1paZk03STFDRnB2YzlHYWhkWWZpT1p4YWI4WdIBuAFBVV95cUxQa01HM21qbFhrWTVsd3J0eXdNc296Umtkb3AtRGtkS1dZck9teTJRVmZEMXgyWEhKTTZ2QkxINm9KOE1zRGc1QjI0c0Ffc0xjSHRVZjVOaGZwU0ZTMTgtWHE0S3VkTWRmRHFjdzk5eWplQXVUeVBDd3ZiVDBWNTRHZWd6ellxOS1hbGJfbllTWWZlLWo0R2lPYV9ucTBULTRSY2xxbFpFTTVpOUM0azVzdFlDN19Mb2M3?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 inquilino (título); +1 fonte Google Notícias: aluguel
 
-3. **Mercado imobiliário: preço dos imóveis em Manaus sobe 9,49% em 12 meses**
-   - Fonte: G1 · publicado 29/12 11:34 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZnhabTVHN09lRTV1bFlWRGQ2Vmd0Qk9PTW5rNWl2QlRMOThXbjJEcjVXS0FDM1U1YjVONGhQWEY1TmNuWGgzN252cWYxdEhqVVhEbDFwLW95Q3ppNm1ybFNuZ3BnR2lpWXU4cHdvZEF2RnNxWnRtd2Y2VC1zX1BJM1pyQk9aNDlKWC1LMmJaQkR6ZW9ZX2lMeFZtSVR2aV9Wc0NTb0tZM2loR203TXZzY04tbWtSRTNydlkzX2p6NlRMN1dvWVlkU0FCTE9mVzlXM2V1WHdQUV9CS0k1NXdn0gHuAUFVX3lxTFBYMndkZGRVNDByMFJWcW81SURTZ3hHV0R4LVRCN1BSdmFNWWpUajF1a0JUOVRjcEpJZVE0MXExUC1paFdnQjdJWkZIbnNrZUQ2NHZyU0JjNWlud2t5cTV6WGx0aVRkSUlvSTY5SjJmSEFEM1FnbmE4Rzd3aGt0WXNKQjRiSFZhWGlNWWoza0tRbWxJaFVRMVhFSEtnZEZlcUtxd0lLb0JYUDhxTFhLSkdEazlmTmRYNUtWZWEzNEx2T253RmdVVzVLSTZxblNyeGNfYUxtUFJqbzZQcjVULWlINmhqR1RTME9Fd0pYRHc?oc=5
-   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +4 imoveis (título); +1 fonte Google Notícias: mercado imobiliário
+3. **Discussão entre proprietários e inquilinos sobre pagamento de aluguel termina em confusão, disparos de arma de fogo e prisão de idosa em SC**
+   - Fonte: ND Mais · publicado 29/12 09:45 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxOYXFMeGhVUGdrSnhkNmpDaEhKSGJxU294Z2cwTllWQW9xOVJIcm5MaFpUUllFd0hldDNiUzdXQ0RrME5BRl91X3plcTU3dHQzWTJtd1FYelV4YlNfMmhSTHZRcDVHcmFlLTE0TFl6bUxNYXBNcDNpV2lKZ21SYTJUNFVYd0ZodzBFMFd1a3ZWOTZLdF9FUUtSbW81QTFOckJXV1R5RDQ1b1dOdVlrcENMQlkxallrYWNuN2dLUXBCbkVVcndHVVRDdk9FeWh0M19xNnBaMzdJZU80S050MEFKQmlXZmpzejVxNll3ZDA2WnNLbTBNWU45Z3RDUnEwbUtZ?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 inquilino (título); +1 fonte Google Notícias: aluguel
 
-4. **Financiamento imobiliário cresce 19,6% em MG**
-   - Fonte: n3news.com.br · publicado 29/12 11:24 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxNN2dUUkxvZW56YTZwRFJDN3ZMREtqdHcyc2JEbms5V2VhX2k3Q01Cb093TXM1bUZQYzNlcVFfTzVkOFRuLWtOMGZwOE05WV9rVk9yempIZjlDSloxZTlsUmZOVzh6OXM5UnZfZ2U5VHJIeS1lSExGUWhMWVUwWUdkWGNn?oc=5
-   - Por quê: +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +1 fonte Google Notícias: financiamento imobiliário
-
-5. **Crédito imobiliário avança em Minas, mas acesso ao financiamento segue limitado**
-   - Fonte: Rádio Itatiaia · publicado 29/12 10:58 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc3F5YW5tT0JubnpFbzY2NFMxLXhfU0hJekt3WUFIbUVUQllCNnhwbENlTlV1cjhlZW1mdDlvb0ZsOElLdHVBTkFOZ2xhZjc3T0lNMkNnMmpWNUtWU0lYdUZDVmdtNUViblFlTzJ3RGxxdWQ1aGVEZUxwdFNKZHNoQnJPQXJ3NmlfNFI5Q1JWeEo4RVpMUHg5dFhRbjRDUDdHOV9DS3kwTkhFdWkzY0M1ZXVqRlNnWGNWNkhGb2VBZWFJUGh1SmFOa2FJRGxWdWlSbUFZM2hrZ2lJX3c?oc=5
-   - Por quê: +4 imobiliari (título); +8 credito imobiliario (título); +2 financiamento (título); +1 fonte Google Notícias: financiamento imobiliário
-
-6. **Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir**
-   - Fonte: Jornal Contábil (também em: Surgiu) · publicado 29/12 10:23 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUNTVG5PckN2VDVjTmVDdHgwTmNMejFTaHlJYUxyT01Oa2ZESnJXemZ5Q3ZyclluQnoyWjI2NEFSbmhpTmtycXptOFpOM3UzY3ZqNGpuclpXc3ZzVU50dDNicXV0UTVaMnN1UUdFbjZ5ZEFWZEZRSDdkZGVpUm5sYUg2OGNRUmNIVWNYZDFNQ2NDaGlZRF9Yb0JRYnRYelJxaDJIejh1UHp6WWPSAbABQVVfeXFMT1lMMTdWVG53NTR5blFCWEFLZjcyeVY3U0xrbFE3Ym5TMGlSRGcwc2dWNVB0R0JfU0hkNkhaUW03cjJ6VmtLSEN6cndONmtRVmhEaXo0bTJDbmRPanlMM1U1bUE0djh2ZEpGelgyVW0wc2dObWtlNm41akczQ0s2NmFvZmJlR2NZeGdUVFhlaGpzenJoa1UwaUF3blk1TjlZMTg4MTB1RTd1R2ZvSVZWVWs?oc=5
-   - Por quê: +4 imoveis (título); +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: reforma tributária imóveis; +2 em 2 fontes
-
-7. **Fundo imobiliário fecha compra de imóvel locado para Rede D'or (RDOR3); veja impacto na cota**
-   - Fonte: Money Times · publicado 29/12 09:51 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY2ozNGZncWlBQWZmbzZnQ01fYnF5THRtaVhqT2laaVp0bmtQZFhpMTk4UTFZQjZubXM0TXRPVVNhaU52RkpBVGM4UFFGN3pCTmpONHVpYXUyLVRtOVFWZDJ4MDM4RTZuWEN5N2w0VVRoVWxSQnNGWFFqamM5YWRiUWFqT2EtUWs4NTIxUFNnUEI1dF9KMmlkcXJ1TWlNYk5JVDY1T2xVUUtTZmIxRE81UmY1Ykl4cjl6Y1c4?oc=5
-   - Por quê: +4 imobiliari (título); +4 imovel (título); +6 fundo imobiliario (título); +1 fonte Google Notícias: fundos imobiliários
-
-8. **Vai comprar um imóvel em 2027? Veja quanto poderá economizar com os novos juros do MCMV**
-   - Fonte: portas.com.br · publicado 29/12 09:17 · **15 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPcS1OMXQ2ZFNyNkIwWkhRRUJBbFNFWG1UY05JYmRQSURHbC1wWGNQSzh1RGNIREUwS3hwQVp0WjZsdmRROU13cWY0NjM0cnZmeGoxWnV6RjJ0X2NwMXV3V0ZvMUdnM0hxWDFsdTdiY2JlWVMxZ3p6MHJndzVidlEzV3ItZ1lrc3FLQWRVUUVIV3FFNG9hamxIcnUxR1dXZWJSenp1N3pObWNKbm5hdXZzN1B3aTRUN1RPRGc?oc=5
-   - Por quê: +4 imovel (título); +8 mcmv (título); +2 juros (título); +1 fonte Google Notícias: mercado imobiliário
-
-9. **Prefeitura de Barra do Garças abre canal para denunciar suspeitas de fraudes na lista de moradias do Minha Casa Minha Vida**
-   - Fonte: MT HOJE · publicado 29/12 19:10 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbm16ek5XcVNpc21TanhPSmdRUFhvV0k4SWpiMHg2a3RPQm1KTmRxLWZfcG16MWFjVTBHWGpNRlpqVENuRlZJZFBTc2tpYWY0dEdJMHRubmZZekFSQ1J3bjNKM0dkR2hHV1JhMnpxejdzRmlfSnpOLTFvdklpYVVjM3czd1hzbm1OZzVpYl9IRDZwZUJyYlE5VlNuWDJMY05oVmhWdVV3Rnhqd000bk1aN0lNME9hSGd6Nlp1aHZ3RHFteHdsVjZ5c2VJeWZpU2VTLXNLUGtaNHNMRHhiTEtvc3hoQmwyOGdVYVpEU0VndFpFRGxobVIwOGN3?oc=5
-   - Por quê: +3 moradia (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
-
-10. **IGP-M fecha 2026 em 6,73%. Quanto muda um aluguel de R$ 3 mil?**
-   - Fonte: Revista Empreende · publicado 29/12 10:08 · **14 pontos**
-   - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxQT3pRNUFaUG1wQzU2U29lUzlzWWVsM0x0amNXaEFLdEx1MnpoQUZVYnZwbXJkQk5kcGw0U2E3SDY5VmpfVmdfM29jV2EtZGhaWm9jdElXS1NCaDlNV1RMWUhXdktvWlE4ZFJMTF9qbTFYTUlfZ1FvTm45Tlc1eS1nQ1RrMTVqUmh0QUtsRWFaTWVOdTQ?oc=5
+4. **IGP-M fecha 2026 em alta de 6,73% e coloca o reajuste do aluguel no radar**
+   - Fonte: gamepad.com.br · publicado 29/12 09:10 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oaUp0QjYyOXZ4c0xreFNwYWp5emswaUlGNE1oUEhxaktRNnlmY0p0ZkdqNTJOMWU3UG82Y2xrLWx4OGY0SkE?oc=5
    - Por quê: +5 aluguel (título); +3 alugue (título); +5 igp m (título); +1 fonte Google Notícias: IGP-M aluguel
+
+5. **IGP-M acumula 6,73% em 2026 e pode elevar aluguel**
+   - Fonte: SpaceMoney · publicado 29/12 08:38 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcFNRVE9peWJOaGEtaVZiNHd6WVBqcFFWLVREREluOTFHd2k0ek1aMzZpTVVTNmRMMmFjN1ZQX281YVREbGs0QU1zT05CbnBMMHVycTRrTFJYaE5KeldrSGFKLU85T2RKYTV2bjRFWERGODFkZXhFckE3UHJMd1EyNlZ6UDJnR2ta?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 igp m (título); +1 fonte Google Notícias: IGP-M aluguel
+
+6. **Mercado imobiliário de Guaratuba avança no litoral paranaense após entrega da ponte**
+   - Fonte: paranahoje.com.br · publicado 29/12 20:30 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzljb2NEVWI0QWduUWxwMFduQXlOcDQxOGZoMkxGS0pHLW1BaEYzWmQybU5sNWJRTlRZMmlmdjVvbVdHbnB1NE5RcjRybWtzbDdRVUtWb1NwMmRGaFdWandjRHVYcWxVQU1nNmt0NzJLVENGU3NCTGswSnNxTkhZUFJGMXNnSHlNSG1nNjc3Vzh4eXl0Rk5XbWc4ZUdOelpEQm9PYzBDM3R3NHNhWXpz?oc=5
+   - Por quê: +6 mercado imobiliario (título); +4 imobiliari (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+
+7. **Operação mira invasões, aluguel indevido e abandono de imóveis em residenciais na Santa Amélia**
+   - Fonte: Alagoas 24 Horas · publicado 29/12 15:34 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZDFsbDRnXzRyblE0WFVjeFZmUW9ZOWVtYVpVRDVHVWd0R2lhYWxYZndZZHA1M040Z095TWlUc1FFNDZKRTFxbzRzU1lUYm10Q2JrcDJ0bjJfTzAtQWN2eW8yTFNnUFpIWjNLalVRTFFDMUpPVWd0b05xT19rTFpqcDA2ZWo1eUZQeTR2MHFXR1ZBQUpVSk1mYW9kSlFUd0pRb3A4UkcxVWhrU3BWZkMzcG00S281eWxsVzdxb256clpHakdlVEI0T0FWQk1TM3EyalHSAdcBQVVfeXFMTUhWSmFqTGZQQ3BDSFFBX3Nkb0dTY1ZVbnQ4TG11NnFrTDI2SDE5YzA5R0hNdU9NRklDZ05vdHdFbVc1SEg3SGRFSEtaQ3piVWMzcXVkVVRnWV8tVU81UkdoZjIwQkgtSVBicm9kRjBmTklPZ20yRGRCZmtjY3hQRlBJNkVTd0NMVjctVjl6SGphMnh0QWxocnp4ODQxSnU1YnI5NjBsRTZPeWtZRVpMcEFSNTRFYldOWHdMX0V2bm12ZDJoaXA0WVJGQlFldWpHUGt4TVZ3eVU?oc=5
+   - Por quê: +4 imoveis (título); +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+
+8. **IGP-M fecha 2026 com alta de 6,73% e pode elevar aluguéis em 2027**
+   - Fonte: OREPORTER.COM (também em: Portal do Agronegócio, CONEXÃO MT) · publicado 29/12 13:45 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE5IT3drWFAtcTZ1UnFsUnJzUzVGN3ZvajlwME5McDhUU1ZscERhMlZlemtBVzF5MkNjUHkwNXl1c2dyZWxEMjFFbmZ0TkRvTGl2Q0wwRi1oclllamduWGppalAzUV9YRzZveWRhM3BLQ251MXFLbzE2RA?oc=5
+   - Por quê: +3 alugue (título); +5 igp m (título); +1 fonte Google Notícias: IGP-M aluguel; +4 em 3 fontes
+
+9. **Floriano terá conjunto habitacional com 150 casas pelo Minha Casa, Minha Vida**
+   - Fonte: FlorianoNews · publicado 29/12 10:18 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxNdURoY0wtOEpxX0JZQVljVmZPaG83akEtQmtudXc0MHR5ekVUR3BHS3Jjb25rMHNMam9yMVR1NzF5VE0yNUg0a01UNFlHV2l1UFZaWlUtRXo1bGVUTkRkZ2U1M3MwczBBYzlpOF9FSFh6c1NTTGtLVlpPcXdGVEREQ0JQUkIzZk1qNWlSY015RGJGSl95TTFVTDBqQUtLY3dtdG8wb05paGFNbUliQThZTE1YdG93MmpTLVE?oc=5
+   - Por quê: +4 habitacional (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida
+
+10. **Crédito imobiliário sobe 13,7%, enquanto inadimplência bate recorde**
+   - Fonte: Paraíba Business · publicado 29/12 08:00 · **13 pontos**
+   - Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RicGlKamk5dUpTRUlwaXJya1pCbGZtM0syVlhyd1lEd3VzX1JHZzF3T3dUSEtQVG1mMzhCV1hpX0VjV21pMUU0NmxMZ2lBWlV1MDF3Y0s2Tk84QmlPanM5NklxdDN6NkNUeURDMlJ4eTlFMEFmb1RkbEFYQ2c5cFk1RTgxcmJOOF9PbjJfZElmb19lWkc4UGpMREo?oc=5
+   - Por quê: +4 imobiliari (título); +8 credito imobiliario (título); +1 fonte Google Notícias: mercado imobiliário
