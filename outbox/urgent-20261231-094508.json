@@ -1,0 +1,29 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-31T09:45:08.136644-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Cartórios do Grande ABC ampliam apoio ao crédito imobiliário em meio a juros altos",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUpuNm5IaW9fWFIwVWMtejZTRFBKRGp6MzktOER3RXF6X1F3UlFwU0d4dGVDalotSllGZS0wM1VhaDJIUDB5TzNRdTRDV1hMMHJDSmtnLVdnWmtIdkluMzBYM0NtdlY2MkZ3WVk0YjBSdzFJM0hTTEJ4dk5sczVtN1dJLVUwMm1peGxxRlNlcVdkaTBkMll4enhCM21abjhieXdGdVRFbWRPanFZQXN4UkVGZkdBeXkxUWpDbElHRDg?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "Diário do Grande ABC",
+      "tambem_em": [],
+      "publicado": "2026-12-30T19:00:00+00:00",
+      "pontos": 17.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imobiliari (título)",
+        "+2 cartorio (título)",
+        "+8 credito imobiliario (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
