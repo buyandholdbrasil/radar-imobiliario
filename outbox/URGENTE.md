@@ -1,6 +1,6 @@
-# Último urgente: 31/12/2026 01:46:08 (horário de Brasília)
+# Último urgente: 31/12/2026 09:45:08 (horário de Brasília)
 
-Arquivo completo: `urgent-20261231-014608.json`.
+Arquivo completo: `urgent-20261231-094508.json`.
 
-- **Letras de Crédito Imobiliário e do Agronegócio passam a pagar IR de 5% em 2027; veja o que muda** (18 Horas | Rádio Mix Manaus)
-  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOalItR1hLdTRXd3I2RmlmblFHRDNsU3dHUDhiTmJBWUNtRTZCVU5RYUpuUzZ5Wnk1LVBtZFFyQy1CajFONklyaHI2R0ZUb3NKbk9KemtuRHlOZ3BYTWl2R1dUSFFvSUY2a2ZVX2lsUHpzRDhWQ1J2S0hWWkl4ckpNUVFhZFNsR0dPaXd1ejRSbG1FbVJnY210cjNMcGtkUmcxR0EtZWZlUnBXUVJncll4d1Fpd3VUZURhU0RUazlUSTIya2pD?oc=5
+- **Cartórios do Grande ABC ampliam apoio ao crédito imobiliário em meio a juros altos** (Diário do Grande ABC)
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUpuNm5IaW9fWFIwVWMtejZTRFBKRGp6MzktOER3RXF6X1F3UlFwU0d4dGVDalotSllGZS0wM1VhaDJIUDB5TzNRdTRDV1hMMHJDSmtnLVdnWmtIdkluMzBYM0NtdlY2MkZ3WVk0YjBSdzFJM0hTTEJ4dk5sczVtN1dJLVUwMm1peGxxRlNlcVdkaTBkMll4enhCM21abjhieXdGdVRFbWRPanFZQXN4UkVGZkdBeXkxUWpDbElHRDg?oc=5
