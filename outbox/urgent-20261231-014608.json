@@ -1,0 +1,27 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2026-12-31T01:46:08.091126-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Letras de Crédito Imobiliário e do Agronegócio passam a pagar IR de 5% em 2027; veja o que muda",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOalItR1hLdTRXd3I2RmlmblFHRDNsU3dHUDhiTmJBWUNtRTZCVU5RYUpuUzZ5Wnk1LVBtZFFyQy1CajFONklyaHI2R0ZUb3NKbk9KemtuRHlOZ3BYTWl2R1dUSFFvSUY2a2ZVX2lsUHpzRDhWQ1J2S0hWWkl4ckpNUVFhZFNsR0dPaXd1ejRSbG1FbVJnY210cjNMcGtkUmcxR0EtZWZlUnBXUVJncll4d1Fpd3VUZURhU0RUazlUSTIya2pD?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "18 Horas | Rádio Mix Manaus",
+      "tambem_em": [],
+      "publicado": "2026-12-30T16:51:41+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+4 imobiliari (título)",
+        "+8 credito imobiliario (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
