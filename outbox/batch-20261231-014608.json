@@ -1,0 +1,198 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-31T01:46:08.091126-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Anápolis poderá criar fundos imobiliários para transformar imóveis públicos em fontes de receita",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ1I0QjBaRjFuTjVGVTZKblhuc2VkNXRvX3hCdy1QUEp1ZFdwRnUtLTJ4dHVxeVRmSlFLcHNqckFHT2pYTzl6d0hndGxyVTEyZTVveWx6LTRidzZhRjhsUlk3S2JteVl5aVVPbVhibjN5MTFhZDBOZlBIWWxzUjdKNkZ4ZF95dFFuSVhJWmF0OU80YXV3ajNOY0dOUDVQNkU2OWdpeWozN0VmUHczbzMtRzI1Wk1VcURuTG90SlVKcVV3azVjelJ4NFp3eG5tOGwwenEtWk9WNWpxRkVINzB0cmhYYjRDbkk?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Jornal Opção",
+      "tambem_em": [],
+      "publicado": "2026-12-30T19:20:00+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+4 imoveis (título)",
+        "+6 fundos imobiliarios (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Fundo imobiliário vende seu único imóvel por R$ 50,9 milhões; entenda",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDBWOUhvdlo5NUlRRndEUkVSVWxIOEdvS1ZwbGkwQ3NWV3k0ZTVqSkxTM3NWV21ZSHhOdkxnSGZVMWtOdm00MFdjRl9rSVFMRUw2ZTBhZnJyMWN3TmZOUzVwRnE3dTF5cklUc2hsMkoyM21QVml4WThucnI2Y3J6TWtn?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Fiis",
+      "tambem_em": [],
+      "publicado": "2026-12-30T12:43:10+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+4 imovel (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "IGP-M sai da deflação e sobe 6,73% em 2026: saiba quanto o aluguel pode aumentar em janeiro",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb2RCMjdieXRkRzJPOEh2ZjZRUzFIT2k2ZzFtbndCNkVZcEZPWllIVWtwVUNZMHIydkJXVEhvUS1ndmpEVFVQQ3hlLTdzQXlQNmo5NDlCUXFrOHJPdGpqaDRtNWdTUzZzbVQ0YWFFYUgyQW1idTVqeWhsOTZqT2xVcHdUaHdiTmFZTm5SMQ?oc=5",
+      "fonte": "Google Notícias: IGP-M aluguel",
+      "veiculo": "ND Mais",
+      "tambem_em": [],
+      "publicado": "2026-12-30T18:32:05+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 igp m (título)",
+        "+1 fonte Google Notícias: IGP-M aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "FII acerta venda milionária de imóvel ao próprio inquilino",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeXZOcXRrdXY2bkJrMEpuanpUQlNDMFpoNEJUN2pkTkZ5UFAwTFZwNjRTYkhmMnZKY1BXV0tVeTZMcjNkQTNRTHhGSnh1Z3VWWnk0bjVULXUzUTFrYktYVGY4cGhEdmFiT2JfbWtoV1c4OFVCOS1CNi1MUEh2anpDbEVucEVabkNUbGpN0gGQAUFVX3lxTFA5WWVUTHRKbFhPVGlzS0Q2cmRKWVJJd0xuQ0FTZFAwVnY2ZDBsUmh6SG9ZR3B2aTBZczVrR25YX0s0NFRvZkhsQlFyRE9BREQxLTY5VWJIT080M1FXN3BDTk85d2VfU2t6bklxV3JWU05tS2RpdzdHcTBQNDI4eS1ORmlYNzZ5NXA0RWFVbHFMeA?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Suno - Investimentos Inteligentes",
+      "tambem_em": [],
+      "publicado": "2026-12-30T14:43:09+00:00",
+      "pontos": 14.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+5 inquilino (título)",
+        "+4 fii (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "BRCO11 renova com Mercado Livre por 5 anos com aluguel 6% menor",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUd3OVdrZEJMcDlwakUxVWUzb2EzMERhSXVQSEk5MmJjNXFnWjlmTEM1aVBnd3VCanZQVnctNExCZVp3SV92YzhmWmFvSTRHTDR6VHA2bG5UTFNNNkFXOTFvZ1VrNDdYZDQ2OXBhRDlYQWV6TGdLMVBoRE45Y2ZySVdzQWNmRlR3NHZCVkNNdXhqdkpPWTZsZmFFY0JyQ0NqQ0dlTk5n?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "Clube FII News",
+      "tambem_em": [
+        "Guia do Investidor",
+        "SpaceMoney"
+      ],
+      "publicado": "2026-12-30T12:50:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+4 em 3 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Prefeitura de Manaus encerra 2026 com 576 moradias entregues por meio do ‘Minha Casa, Minha Vida’",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbzV1UVk3QWZMeTczX0Q5bXphczFYdGVwMWkzaGx4YmV6aXpqbWlPUXBzbzBYQ3hPM3UySHFUbERma3FleVh0TEp4TnBOaTUxUTBFQlo5My1Xcm9vRG5NWmd1MHdfX2ZEMDA4VXVnYzJXTWpCYkRfcWRaR3RIZnpuX3lVN3FQazdVdXZz?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Prefeitura de Manaus",
+      "tambem_em": [],
+      "publicado": "2026-12-30T15:23:00+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida - Rural: mais 1057 moradias em 8 estados — Ministério das Cidades",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ST0ZiNnAwbjBBYUhMRFg2cHdXNE9LeUsydHphNGJvTG5qZUFOVS1PR2IwbU1OX0N4N29lRDRDekkyQ2RDYlhXdHBvWWs3bzNvUVRrSXE0dkRfUm84czl5UXZpcFlicVhVRzBmSXFYS1hra2N2VENJYS1MZGI?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "www.gov.br",
+      "tambem_em": [],
+      "publicado": "2026-12-30T13:24:23+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida terá nova regra de prioridade e autoriza 50 moradias em Pernambuco",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbkZ1aXNPZHZVZzh0bjZZOHlUOVloREFJYmxVcVNvd1hvWDVIZ21aTEIySVVzajlreXFLeWRJQkFTTEJCYnN1dGxSaXQ2cUNaVFd0a1dLWFZraHA3bUsyYVE3cmQtakNJWWU1MlVkZzV5SzBIQjV1R0p0OVoyNUZObWhCT0J5clR5czJGbjJyVXhxVGJTVXprdWYybkdyaDJzXzJIRHBDQklhTGc0U0tlLXBVSWpSVnhHMER2Y3BCWTQ?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Pernambuco Notícias",
+      "tambem_em": [],
+      "publicado": "2026-12-30T11:00:00+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Ministério das Cidades autoriza contratar 1.057 moradias do Minha Casa, Minha Vida Rural em 24 municípios",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeVh3ZnZJWUczNVkwaVNWa1hNZnJGb2lOa2lTc2lwNjBzOU1rSGpXUmxxa0M4U0pWdkxuZW9XZWc3cDZFTjE2T0VLV2J4SXVtZjlIOXBTVEZsSGJOOHhwb0EyemM0WnF6S3g1TGIzZ2M1VjhFR0VCNHU5TjJTaEFvUUtKUDdmLW5Zb01WM0pqaGNnYWp3Q3JhcC1oZEFoQlpldW40ZTVn?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "atlaspublico.com.br",
+      "tambem_em": [],
+      "publicado": "2026-12-30T07:02:45+00:00",
+      "pontos": 12.0,
+      "motivos": [
+        "+3 moradia (título)",
+        "+8 minha casa minha vida (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Fundo imobiliário anuncia dividendos de quase 1%; veja valor",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdVlSb3FDcUJCck96WTFfMXVNbUNaNUNVMHZMZ1hVQjItM2FNdW10V3JZMmJWYWwybkVING5PWm02UEJzcWNQSEp1dkNzTFhnRkdhbldicWFRTHdDZ054LTVoSFF2N3pyR3k2alc2T2ltQ1c4Mm85RkNlWWNUM25wV1FJS1U?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Fiis",
+      "tambem_em": [],
+      "publicado": "2026-12-30T21:49:12+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}

@@ -1,6 +1,6 @@
-# Último urgente: 30/12/2026 20:57:15 (horário de Brasília)
+# Último urgente: 31/12/2026 01:46:08 (horário de Brasília)
 
-Arquivo completo: `urgent-20261230-205715.json`.
+Arquivo completo: `urgent-20261231-014608.json`.
 
-- **CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida** ()
-  - Link: https://valor.globo.com/brasil/noticia/2026/12/30/cmn-reduz-juros-do-fundo-social-para-parte-das-famlias-da-faixa-3-do-minha-casa-minha-vida.ghtml
+- **Letras de Crédito Imobiliário e do Agronegócio passam a pagar IR de 5% em 2027; veja o que muda** (18 Horas | Rádio Mix Manaus)
+  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOalItR1hLdTRXd3I2RmlmblFHRDNsU3dHUDhiTmJBWUNtRTZCVU5RYUpuUzZ5Wnk1LVBtZFFyQy1CajFONklyaHI2R0ZUb3NKbk9KemtuRHlOZ3BYTWl2R1dUSFFvSUY2a2ZVX2lsUHpzRDhWQ1J2S0hWWkl4ckpNUVFhZFNsR0dPaXd1ejRSbG1FbVJnY210cjNMcGtkUmcxR0EtZWZlUnBXUVJncll4d1Fpd3VUZURhU0RUazlUSTIya2pD?oc=5
