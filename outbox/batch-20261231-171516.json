@@ -1,0 +1,205 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2026-12-31T17:15:16.703512-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Como a redução da Selic pode redefinir a estrutura do mercado imobiliário",
+      "link": "https://exame.com/bussola/como-a-reducao-da-selic-pode-redefinir-a-estrutura-do-mercado-imobiliario/",
+      "fonte": "Exame",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-31T13:00:13+00:00",
+      "pontos": 22.5,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+2.5 incorporador (resumo)",
+        "+1 financiamento (resumo)",
+        "+2 fgts (resumo)",
+        "+1 juros (resumo)",
+        "+5 selic (título)",
+        "+1 fonte Exame"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Além de baixar o custo do financiamento, novo ciclo de juros deve reduzir a dependência das incorporadoras pelo funding do FGTS"
+    },
+    {
+      "titulo": "HGRU11 anuncia dividendos; veja quanto o fundo imobiliário paga",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1h0dElGdkd3cnhTNm5CMzhDM2d1cG9rUzNFMGRYN2Yzd3poa05ZcThvaFBRck5HaldfblFOQWg4RnFfanRTSE5la3h3WXBRLV9Ld1RyQjNCLTdyam1uYUNiMVlLVjJQWTVuWTJjMXJNMW5xODhJTzU5VXh5a2x2MzdWUEM?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Fiis",
+      "tambem_em": [],
+      "publicado": "2026-12-31T19:11:08+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+6 fundo imobiliario (título)",
+        "+1 fonte Google Notícias: fundos imobiliários",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Receita Federal amplia fiscalização de aluguéis e imóveis em todo o Brasil",
+      "link": "https://www.gazetadopovo.com.br/economia/receita-federal-amplia-fiscalizacao-de-alugueis-e-imoveis-em-todo-o-brasil/",
+      "fonte": "Gazeta do Povo (economia)",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2026-12-31T18:12:55+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+2 imovel (resumo)",
+        "+4 imoveis (título)",
+        "+3 alugue (título)",
+        "+1 cartorio (resumo)",
+        "+1 fonte Gazeta do Povo (economia)"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O novo CIB integra dados de cartórios e prefeituras para combater a sonegação. Saiba como regularizar seu imóvel e evitar multas da Receita Federal."
+    },
+    {
+      "titulo": "FIIs em 2027: o que pode forçar a venda de imóveis",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TLU81TGM4ejNTRms5c2l5YzRoSkpEdl9TVnN2SlZYeUw4M2hDRTdsN3dCSm1KZ0pkS1ZSNTNyd216aC1pdVI5SGF4MWJuMC1qWFVnZXAtU05MX18xQUYtMVBHZnlzQ2J0LUJoVDBsSkV4d3RVOGtlUExR?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "ISTOÉ DINHEIRO",
+      "tambem_em": [],
+      "publicado": "2026-12-31T11:42:02+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+4 fiis (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "O que marcou o mercado imobiliário corporativo e logístico em 2026? Confira a retrospectiva do REsource",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPY2RiQUFIQjVoTkhSX3c5S09oeDJ6Qk1NS2J5TElNR2pWbENUN0c1aHBDbVJaRUVJRmNONlFRay00c1MycndLRDNUTEFOVnJWQ2dYOEc2ZlhhbjNkT3BTc3dXejVSVW1JOE1SUlBrNll5eEMtRzZpcGk1TF9xaXJOc1RUa0hVbEFBNG5EQmRyWlFFNTllY1k4Q0UwQ3VYT2JlYTdsNW9DTUxRMHlBaWVZMEJESzN0blpIMUpqVTViQlRBaFJwc0xjVjVOME1xeWluWnh6aTdEWWtqT2o1a1NqcXh2SnA5aE1yWVE?oc=5",
+      "fonte": "Google Notícias: fundos imobiliários",
+      "veiculo": "Clube FII News",
+      "tambem_em": [],
+      "publicado": "2026-12-31T11:35:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: fundos imobiliários"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Maracanã terá aumento no valor do aluguel para receber jogos da Copa do Mundo Feminina de 2027",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTVpTkt2TzVSVjNyc3cxbXNHdGJDS3pRZWRIeDktbG5NLUQtazRzQ1I5M0xvNHVXYWFXRnBUQzhVVWRTYlhPTkZuUmVjMUkzMkl2WnZlWjFTT2l0SmxIdXhPaHNhMTVpLTh5dlZTYWMyQWRjSUVFTzkzWUNUT04zSXk0amNUbkl1QklyY1FFWkI3WGNJY3EtXzMwX3ZXdVNfMVc3eDhHclhFUE9QMlRJN3cxalZGVFJ6MTZpdEJ6UldwVjg?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "deolhonacidade.net",
+      "tambem_em": [
+        "Bahia Notícias"
+      ],
+      "publicado": "2026-12-31T09:27:51+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "João Pessoa entra no radar de investidores do mercado imobiliário",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd010djJ3dnJtRFktLWxTRUtyd0JNdWhfTUFETmtYWlR2M1FjdFd3eW5VeHhYVEV5NllnRlhNWTN0dGNGeFFwQU5GQUdNOVNmVnlTcGh3Tk9aeU0yUmdRU1lQY3V0ZkMweV9uT25wTTV5RGlpZjFqSFVLVWFrMWU0X0dScHlLVzVRLUhXN2xEM25HMWFJZjFrQzByM0pzSjQ0ZnBPdDhZS3VsWXZucHNXSVpOaVFESzQ2Vk0taTBRZENncTE2OHBYWG1Zbw?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Movimento Econômico",
+      "tambem_em": [],
+      "publicado": "2026-12-31T08:08:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Governo reduz juros do Minha Casa, Minha Vida para beneficiários",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWTlSaEdINEhUamRYanpkMzRYQThZVEtEVUVkV3pUczNJZnVYel9jSl9GaEtjRzc4c190T2Rqa0pmOGpEMlAxbVYwc01LZGx1QUgyZzJCTkhTTGdTd2hzdkh4WFdEdEpUX3lwWTZoanpraExvMEV0aXhFa1JkZm9qUWxiUS1wTDlPOFN4MUxkX21kOXItdW1DcnlUWGFrZm9pYkpKMjBuRl9uQ0E?oc=5",
+      "fonte": "Google Notícias: financiamento imobiliário",
+      "veiculo": "Poder360",
+      "tambem_em": [],
+      "publicado": "2026-12-31T00:01:46+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "(já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: financiamento imobiliário"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Governo e Consórcio Fla-Flu firmam novo acordo para aluguel do Maracanã para Copa 2027; veja valores",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPakFIaXR0bWlPTlJpZkpNa2F2dXFUbVUyRC1DZGJJUlZZQ25CZk1xT185cFdLM1RsMzBfTUpKVEpXRGk5a3Z4bDJoOFM2TVlVV0lMTTA3TDVVX2VWSHFpcGVwX3hNUmtpdkduZDNwZkdnckpUeEVOVHZmak9pU1hPNENGNFVyTmRKRW9rcUFmSkU0TUI1Rk9ialB1czY1Y1k2blRYOXc5NWZJQnEtblctMkt2TC0za25MOFgtMXJlaGxrLTlaeTd4NVNraE5iQnRqZ1dfb0JJblNrMHNLUlpnenVjSWhoTjRYMzJqaHpqSEptc18wNVZkcTJfUHZQc2VyaEtTVFdaNNIBlgJBVV95cUxPcVNSU2xZZ0VPYlJYSjZlcE9RZGN2RXJ4ZkVZY3J3RzY5NXFkRGVUdXNSQlYtMU1Rb0JaMDRUNlJjQnlQdHNvR3BVNVhYRkxFeU9XTThyUk9pQ01TZE5GQU56NjZYYWRPbmF0WE42SlRkVWRRY0ZCTHV6aEF5amJQZy1sOS1vWnVVdW1hSGRQYUhja05ZUkVPSUllR3F3ZjBOY0ZPY2lRdzBzU0Z2ZzhnTEU4NnVFN0cwNDd2R0tWXy1EeGxUVEpiZjRhVXdxTDNnSURpUHJESFdHWEk0bmd3SHQ2SlZCREZRQlNsTjdWekYtU29iZ045WUdreDFfa0xEQTZFVkx3ZkpHam03a1hZS3pNVm9kdw?oc=5",
+      "fonte": "Google Notícias: aluguel",
+      "veiculo": "ge",
+      "tambem_em": [
+        "LANCE!"
+      ],
+      "publicado": "2026-12-30T18:20:57+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: aluguel",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Secovi-PR quer ampliar a participação das empresas do setor imobiliário para fortalecer a representação no Paraná",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNkhmeHZrMzVIRmYta28yNmZ6N2poOGJaUEVJbU4ycUpLYUFVNUl3bmQwa0ZObTVKNlg5eEY0eUppQkZVR1lCT1BwdjRRSlZWTXl4VnBLRWdxb2dMWDlWWUxyWjVnVDYwOUxXNHRINW5tbXMyeFZ4cGtWYkhnUkZxQkVTclkwaVE3VVFRVnNYMTVOLU5iZjlaYThrOVFFN09CVVB5YkpYZ1hJSDlYV09QdGlqS3NTaXgtUmp2dkZFTWk1LWVBZU5FVmdyYklLSWNQRlhMOWtDbXZEWS1ORWc?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "P1 News",
+      "tambem_em": [],
+      "publicado": "2026-12-30T18:52:59+00:00",
+      "pontos": 10.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+5 secovi (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
