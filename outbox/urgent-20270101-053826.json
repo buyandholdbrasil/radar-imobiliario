@@ -1,0 +1,36 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2027-01-01T05:38:26.637163-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "CMN reduz juros do Minha Casa, Minha Vida para até 7% ao ano em financiamentos pelo Fundo Social para famílias com renda de até R$ 7,6 mil",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZWZybmV0WUVZLVJnNVV4OExzVlNmRGNTcHpGdWdoV1RtLUszQ0xXUXFwQ3RJNGs2c19renp5OGVkUEhJU2x2NlpwNVF5bWFxRXNWRmtmT2l1LWJGWThOc213LURuUzFueVRYUENGUF9hZGRVQ0FpNjZUZC0za0ZCM2RQSkhkXzM0a2hxdEpVTHRsTkZMcmZRbmg4LVo1MTA?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "CPG Click Petróleo e Gás",
+      "tambem_em": [
+        "Campo Grande News",
+        "A Crítica de Campo Grande",
+        "Bacana News",
+        "MT HOJE",
+        "Plox",
+        "bra1.com.br"
+      ],
+      "publicado": "2026-12-31T23:06:00+00:00",
+      "pontos": 25.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+2 financiamento (título)",
+        "+8 minha casa minha vida (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida",
+        "+12 em 7 fontes"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
