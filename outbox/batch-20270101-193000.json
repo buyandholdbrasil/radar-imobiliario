@@ -1,0 +1,194 @@
+{
+  "tipo": "lote",
+  "gerado_em": "2027-01-01T19:30:00.148173-03:00",
+  "quantidade": 10,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Aluguel de imóvel terá nota fiscal em um ano: quem precisa emitir e qual é a mudança em 2027 para proprietários e inquilinos",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXR3liMzdHd0RrVGtfQkk1Q2hISHNVMXVBTnNDM3YtRWtLTlpYckZfUHZXZ2x3c3dPQjBUTndCay10VEhOUlhBZFJfN0pVZmFMeVdkaWtPMV8ydDBia3RWYUxjaVdoUkZXWmNVN0FQMXpoUQ?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Crusoé",
+      "tambem_em": [],
+      "publicado": "2027-01-01T18:57:00+00:00",
+      "pontos": 18.0,
+      "motivos": [
+        "+4 imovel (título)",
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+5 inquilino (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Especial Mercado Imobiliário 2027: juros pressionarão compradores",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYTN3cjNsNHlIVi14azltME12ZVlHNE1jNlc3aGI4US1FUXVjWjJPdFZxRHhucEQ1S3dHR3lGTXplTUQ2RlI5VG1Kd1ZmdndPQTllbC05ZVhUMlR4R3Q3MW9rY0hBMjJYWVhxMUZJWTdDQUp4cUJRVXI3V0tDTHJYYlBDM3BaZ2kwc2Z3Tm9INjI4Z3BMcVFRdXlYTmE2NnBaUjNHNXpwczdvSzdTS0ZXSEd1WGZnRXh0LWV5WVNmb21DNEdXQkNRVGFiNi1Ramx6bkVF0gHYAUFVX3lxTFA0MVVfRjQxdURyZFo2U3AyVjJ0S2hxcXNSVDdJSmlyVmNfRi1hY0pHZEZ1dmFLeWFNS2pTbzRLRjZaVko0TjI4TzJJU0dSQUFLRHR1Sy1wb2FocWNZTkdQUjNTOVVNSXhHSHRIX19aWks4R2dGTzdVZnhveE5WcDJQZFNWZU9oeTdGeXE2dk9xZmpxNVhRbXRkSXlIWDA2SmxZem9xSkFuWHZOMl94dnhXQTg3LUpraUdzX2lSVWxrZXVnZG5seklMb2JuamVseGdPSmRJTEwwUQ?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "O Dia",
+      "tambem_em": [],
+      "publicado": "2027-01-01T13:00:00+00:00",
+      "pontos": 13.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Receita altera prazos de tributação do mercado imobiliário para março",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeFVQN2RYSTFwR2lmVXpvcDVzckREN0FCemtsY2xyaWYtZllDNDVrQlpXYTFLYUZUYWprMWRjSnhTQXF1ZEpoc0ZWb1p4SkF1OFIybjc2eFYtZzVxTHFSbXRKbk9PdFRtT1VPandDZS1KRXA1M1VJWW94amFIMU9KbE9SWkJXZHh0Sy1rajRBMVN5dlgxcWdiVHB1YTNnNHdkUC1OcVhSQUc2Q3dILWxoUGN0by0zWk9wTk8w?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Fatos de Mato Grosso",
+      "tambem_em": [],
+      "publicado": "2027-01-01T18:21:00+00:00",
+      "pontos": 11.0,
+      "motivos": [
+        "+6 mercado imobiliario (título)",
+        "+4 imobiliari (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Custos empresariais em 2027 mudam com aluguel, salários e novas regras fiscais",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hczZNcHRyLVlMNGRHSDRIc1dyRmRrdEs4Mi0xYlVadWxhWnE0dmx0aXNxRFh6ZWJ3aFFFOW1weVJEdm96LW90ekVKSWRyaUQ2dFR1cUJYUktOS002THgyZkJ2ejc4a0tRbTVhekNwaG83SlBaTXdBZ29kcTdiUQ?oc=5",
+      "fonte": "Google Notícias: IGP-M aluguel",
+      "veiculo": "Economic News Brasil",
+      "tambem_em": [],
+      "publicado": "2027-01-01T17:30:00+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+5 aluguel (título)",
+        "+3 alugue (título)",
+        "+1 fonte Google Notícias: IGP-M aluguel"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira (1º); entenda o que muda",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml",
+      "fonte": "Folha Mercado",
+      "veiculo": null,
+      "tambem_em": [
+        "Valor Econômico"
+      ],
+      "publicado": "2027-01-01T11:00:00+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+4 credito imobiliario (resumo)",
+        "+1 fonte Folha Mercado",
+        "+2 em 2 fontes"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "As LCIs e LCAs (letras de crédito imobiliário e do agronegócio ) emitidas a partir desta sexta-feira (1º) deixam de ter isenção do IR (Imposto de Renda). Os papéis que foram emitidos e integralizados até quarta-feira (30), último dia útil de funcionamento dos bancos e da B3 em 2026, continuam isentos. Leia mais (01/01/2027 - 08h00)"
+    },
+    {
+      "titulo": "Escassez de habitação e reabilitação urbana deverão impulsionar investimento imobiliário em 2027",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMXlQamVBV1dRSTlIT2hGZnBENjBjcEdmRk9mMS1DVmRZSG9SajBLQWRIZkpvbUtlV2ZNSWZUQkhETWJkYVBCQzVJYlpfa3IzWk1TRUs3cUEtWld4YnhwV1ZwbjExaXV2eE5abV96dDZkblpWdDB4QmVTZ1ZxWl9icXJyNVlSSGtBMVl5ZDlhN3pLSHY2R2ZGeUZmMGMzczRrcXVlNWcwQ194cmVqek5aY2pySk92Q2NfOVFwM0Q0Y2QxZWZvbDNWb0J3M1lrOGlvMEpjcw?oc=5",
+      "fonte": "Google Notícias: mercado imobiliário",
+      "veiculo": "Jornal Económico",
+      "tambem_em": [],
+      "publicado": "2027-01-01T09:57:00+00:00",
+      "pontos": 9.0,
+      "motivos": [
+        "+4 imobiliari (título)",
+        "+4 habitacao (título)",
+        "+1 fonte Google Notícias: mercado imobiliário"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "PVBI11 anuncia maior dividendo em nove meses e vende conjuntos em SP",
+      "link": "https://www.fundsexplorer.com.br/noticias/pvbi11-dividendos-maior-valor-nove-meses",
+      "fonte": "Funds Explorer",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2027-01-01T15:50:08+00:00",
+      "pontos": 8.0,
+      "motivos": [
+        "+2 imobiliari (resumo)",
+        "+3 fundo imobiliario (resumo)",
+        "+1 fonte Funds Explorer",
+        "+2 recente"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "O fundo imobiliário PVBI11 elevou os dividendos para R$ 0,43 por cota, pagamento previsto para 8 de janeiro de 2027, com direito garantido aos cotistas de 30 de dezembro. O aumento de 16,2% ante o mês anterior representa o maior valor distribuído pelo fundo em nove meses e ocorre em meio a uma venda de […] The post PVBI11 anuncia maior dividendo em nove meses e vende conjuntos em SP appeared first"
+    },
+    {
+      "titulo": "Escrituras e registros de imóveis ficam ainda mais caros no Rio em 2027; novo aumento está previsto para março",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWXgtVVd4ZEl1cWxadjdndEZsN1EwZGVaeFFmdEk2TkZDUWRORWZlN0FrNUVxQUNQTDFBWDB0V2pnM0VyUjFnSGxkUGlCblBvUGdTR21xakhqcWtJZU9CdGQ4VTg3S0RNOGg3dUdMbjFrNXFrdE84UXRKNjNVNzhnb2dvME5NbWhrWXpMUFBDYVhNanp0SUQxamVNcnRuM2U1NXFXcjFVeHRZc0lsb0Uwa0dLNENabjVhM0RQTmJDZVVkcFFNMkRsMlNONFMxS1JONjBQaW9QcWF3SHRqLXJJdW56bmVzNUtJZ3hTQ1FsbHc4Q2NrSXRIS0xNRTk5OW41VWViUF9rYjVhUQ?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "Diário do Rio",
+      "tambem_em": [],
+      "publicado": "2027-01-01T14:27:00+00:00",
+      "pontos": 8.0,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+3 escritura (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    },
+    {
+      "titulo": "Renda fixa, ações ou imóveis? Como investir o prêmio de R$ 1 bilhão da Mega da Virada",
+      "link": "https://exame.com/invest/minhas-financas/renda-fixa-acoes-ou-imoveis-como-investir-o-premio-de-r-1-bilhao-da-mega-da-virada/",
+      "fonte": "Exame",
+      "veiculo": null,
+      "tambem_em": [],
+      "publicado": "2027-01-01T12:00:12+00:00",
+      "pontos": 7.5,
+      "motivos": [
+        "+4 imoveis (título)",
+        "+2.5 selic (resumo)",
+        "+1 fonte Exame"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": "Tesouro Selic e CDBs com resgate diário estão entre as opções para o dinheiro que o ganhador pode precisar logo"
+    },
+    {
+      "titulo": "O que é ITBI, quem paga, quanto custa e como pagar",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNNkdvVUVLRUd4eHlEckVtaXB3OFZNT0l3eTRpNTZjTEVoWllHYWtSUUpRMEZyQ3V2SGlRaS00bEFOTzJBNm5ncDRiWFJ3c2Z3czVVQTAwTFFlVW9vY2NYakJ4R29XQQ?oc=5",
+      "fonte": "Google Notícias: reforma tributária imóveis",
+      "veiculo": "portas.com.br",
+      "tambem_em": [],
+      "publicado": "2027-01-01T14:00:00+00:00",
+      "pontos": 7.0,
+      "motivos": [
+        "+6 itbi (título)",
+        "+1 fonte Google Notícias: reforma tributária imóveis"
+      ],
+      "urgente": false,
+      "regra_urgente": null,
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
