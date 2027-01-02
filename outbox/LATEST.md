@@ -1,55 +1,55 @@
-# Último lote: 02/01/2027 06:40 (horário de Brasília)
+# Último lote: 02/01/2027 13:35 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20270102-064028.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20270102-133550.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Alta de juros nos países ricos dificulta queda da Selic em 2027**
-   - Fonte: Poder360 · publicado 02/01 06:00 · **9 pontos**
-   - Link: https://www.poder360.com.br/poder-economia/alta-de-juros-nos-paises-ricos-dificulta-queda-da-selic-em-2027/
-   - Por quê: +2 juros (título); +5 selic (título); +2 recente
+1. **Novo modelo de uso da poupança no crédito imobiliário entra em vigor**
+   - Fonte: Band (também em: 83 Agora, Página 1 MT, Portal Tela) · publicado 02/01 09:38 · **22 pontos**
+   - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxOelMwSFFNTXZiejRRTVFsRkxzZFpjT3dEbHFiNTl2T20wSWdJaEx1RnBxekw2WXZzNXpjdEtfc2I2V2kwakplaW5jOVRyeFBHTjFLT3RFc01ScUoyNlpJTGM4WmdSckhzQ0M3QlVITVJ2VXN5Um5mSVJ2Z2xmbi16ZHBwWTMxajF4dXRMUVBOeEFJNDRhWGc4S2dHNnM5aWQzSGRoUENST2xJR1BI?oc=5
+   - Por quê: +4 imobiliari (título); +8 credito imobiliario (título); +3 poupanca (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE; +6 em 4 fontes
 
-2. **Via "padrinho", Câmara VG sai do aluguel e vereadores ganham teto**
-   - Fonte: O EMPALLADOR · publicado 01/01 18:33 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxQS01IczRRWVc1dzFXZm0yVkN6R0lIRWxTY3ItY3VNYXNjOEdDVEMybkdoUlBPMmFpRTdRRWsyY05jcW1YV185QS1fSG5HMTFZRDdEa05VXzlReWxZSWxNUWNUcDQ5Vk5EQlJlSnV1eDdlYTN5Q3ZFQVVkd3lwT0QxSW1rd0ZHTGJXaFkxcGJtcWs?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+2. **Casa própria em 2027: novas regras do financiamento imobiliário entram em vigor e podem facilitar a compra de imóveis** **[URGENTE]**
+   - Fonte: Pernambuco Notícias · publicado 02/01 13:31 · **21 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjdFOHkxVllqb2FrQkx1d2pHWFpoa2t6NEFGYldLVDFKQW9tekxlUUE1SUR5UlluOXZFMUpMQkxOVTdidW0xOTluT1cwU2ZpN2dBckJ2S1owZTJKeTNURGdTSkRodF92c2lmRmd4UTR0Zm1CcGRFeDdWc2V5eTdCQmI0YkQwVDN4akdtY01OVUg5UlFYWmU4dDNpbFl1dFphaElzR3J6cXBSdHU0MDZSQ2JRbGNmUS1PVGh4TTBTX1NSWUFzc2l4Zl9MdUFKNm95SHpvcUdwOTY2YnRaWEdkX29PXzN1QQ?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +4 imoveis (título); +8 financiamento imobiliario (título); +2 financiamento (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
 
-3. **Golpista recebe R$ 1,9 mil por aluguel falso e responde com provocação às vítimas; veja**
-   - Fonte: Portal CM7 · publicado 01/01 18:19 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxOeUFnczNvVjRYdmpfdVNNM0hIUFVnNFphdll6TzRUSWNKRU9PVGFRRHUzVy1iZlYyUjEyd0k1WjRSb2xRNlBFLXczb1lkZ1gya2ZzLU9HUlRHOWx5MlF4WVUwVFdIZGZUVnVvY3hkRmxEOGFzbk5TM3BCZUFIeDlJQmpNR2F6b2pfRDN3VHRQSEVaenVJM3UzbG5VVHc1SlUtYWlRMHBRSVFNUFI0ZThKdXdibVd6aEVlRURuLWdxdDlLT0FNckE?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+3. **Novo modelo da poupança para financiamento imobiliário entra em vigor e pode injetar R$ 111 bilhões**
+   - Fonte: Saiba Já News · publicado 02/01 13:33 · **20 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR0ZXZmNiNEdyblk4aVZLVzJmelktaXZ3aHd6dFNMWi10TDY5eHhUUTk4UWV3bVE5Vm5SQ1k2QklxU1Q3OUdvTy0xeDgyUFF0RTVVNkpuM282MXdOSHZLaHlMeW1MZEU0cEc4TWRYTE5FWDdtZHhONDVuZzVhRzI5ZmRnQUFPeWpKWTRHZXZNQ0w3NHBQVnNZclNlQXlkS25YdXV0ZG5FNjBwbGxlQy1CQjRnUXBaMFE2dlNGanAtMDc1cDNnNkllUWRsbVJoQTZjZ3RZ?oc=5
+   - Por quê: +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +3 poupanca (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE; +2 recente
 
-4. **Proprietário teme estragos ao aceitar pets no apartamento, e a decisão sobre o anúncio pode pesar no tempo sem aluguel**
-   - Fonte: Crusoé · publicado 01/01 16:43 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE9laG9zdUduak5qdm1kY2VOY0RtMHlHdUxBcndsby1XTmo0eDh5N0J2UGFDTEwycUY2UVZaaHdZM3ltbTBvV0xjYzRBQU94QzUwa3lfT1dOeWMtaks3cjEyUVhNRFFYRE82YXRuOXQ1SHpXODNDellzcUFoRQ?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+4. **Nova regra da poupança amplia crédito imobiliário em 2027** **[URGENTE]**
+   - Fonte: bncamazonas.com.br (também em: Plox, Gazeta do Paraná) · publicado 02/01 10:22 · **20 pontos**
+   - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxQNTVwbDNON0R1cmRqQ2J2ME5KSldBa0ZlZ2t5aFVEdE5rRkp2NDZvdWVTLWlfNG5TV0FCRkpXa09nbnVCX0FLTDRHVDYzUzRGUUtjenN1aXIzQ0NwSWRXZVEyS2UtTmRaSmczTGdHeFdxRl9CMmdQZzYxbFprUENFLWhSeC1aVXl2aGs5Z1ZWR05pRkw3Z2NDcTF0R0ZLQQ?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 credito imobiliario (título); +3 poupanca (título); +1 fonte Google Notícias: mercado imobiliário; +4 em 3 fontes
 
-5. **Aluguel de geradores dispara com falta de luz, e empresas cobram até R$ 12 mil por seis horas de uso**
-   - Fonte: Diário do Rio · publicado 01/01 16:21 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRWdldlFIUlVlVnJkZWVwRlBMZWxpa1JhbzhiMjhHa3lvR013SldxQl9qQUNEcmQ4ME0yZHBodWJ3UERZWGQ0YW9CWllUaWNGMlpuSnhsLXd1LTBVRENwcnFWMmRCWFBRbU1GdHhLWlUtNGVMRThIRklraVpDNV9YMmRZeE5YdjE1emtaRG42eW9yMHBPNnVJQmY5NHYyUGR1RlpqaHBvSlBhb0tzTy12Tk1EeDYyZVdiZ29rTWRLRk9OOXQzeGQ3LS1OUmp6Nkh5WTM1V0o1ZFp6LVNJQllJcHhhWmtTVmYw?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+5. **Nova regra da poupança muda financiamento imobiliário no país** **[URGENTE]**
+   - Fonte: mrnews.com.br · publicado 02/01 11:07 · **18 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcXhFYmFyYnQ3UWV3QTlKTHMteXpzXzNFMEw5aC03Q2hBdEdPaEZrNENURnVvamlSRnZlZGdhczBNRzlySUpTNVh5WDZWVmtJV1JsU3ptOWx5WEV0aDBoNzJ5V2RTZzVDZEdhVnF2Y3RSOUxvbE5sb0tfck5WTjVQM0JXcTgteGN5S1hhbUkyMnZwZk1tbDh5ZlZpTV9OVmlra0cwYlpxODY?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +3 poupanca (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE
 
-6. **Hospital público de Cacoal parou em 36% da obra, e aluguel de outro prédio foi à Justiça**
-   - Fonte: Expressão Rondônia · publicado 01/01 15:29 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxNUGMtWE15VkFMS1dOS2lsenp6bXVMUGpVUWRQNDFSZzYzS3dGSVdiMjREbUgyd1k0ZzkxNWpVc012NXh3d0J4bEhsU2ZLalFwNkk2YkdxTThSUmVQY3F1SFRWSVRMamlDQlhBNHVxTklmVVVIR1UtRzVaRnRCUnZDejVqWG5hLW9vWmM4czl0ZFllbjQ5?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+6. **Conselho Monetário Nacional altera regras da poupança para crédito imobiliário** **[URGENTE]**
+   - Fonte: conexaoes.com.br (também em: Diário Goianiense) · publicado 02/01 09:28 · **18 pontos**
+   - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjVHX1dtVDJQRExESHV1bFV6R1E1NXp5a3doLWhYX3F6WWU2dF9UeDlpa0hYemE0ajk5Q1VzUmp5TTZ2cGxucTBiU3VMNHNrN20xQ2Y4WWZ5WkpRekhoUlhteVh0c1NkSnRIeHNQVlFGYm8yeWhWb1U1eFRlck4xQ0VCb1FuMndvTVlaYWtiblBhNHl5eHRoeXpLQ0dDOUFxMUl2R0hkajdTTklXVERFVkh6V1FPdw?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 credito imobiliario (título); +3 poupanca (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE; +2 em 2 fontes
 
-7. **Família descobre golpe de aluguel na estrada para Ubatuba após pagar R$ 1.950**
-   - Fonte: NetCampos · publicado 01/01 15:27 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlI1NUhXT1BndXBBVlBPZFFxZV9ZMms3UUtVenQydDNBc0FXNlBKLVN5Q1V4VUc5SGpqOVE2VjV3bEZ4NzNWUlZoemhHeUE0dlUwbG40dFVkWDctOTBLTThiV3VSR2FQZVVERjZVY1Nnc296clNOd242eEY4MTYtbjZaRlNjV2xXSFBDUE5MTG1Db2JlVFhGdGpKQWtnX1J3QVNQdUtGWnVNYjRsNEE?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+7. **Minha Casa, Minha Vida reduz juros e eleva teto do imóvel a partir de 4 de janeiro** **[URGENTE]**
+   - Fonte: Portal Canaã · publicado 02/01 12:44 · **17 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPTkgwUkNORmE0ck55OWluNkczR2pfWUpyOGRYWjNXYkladTZCNzNNYV9OUUphTWhhSXlIUG16ZlJwMEhXRXRUS3ZneTRJdXMyZHplT0poWkpwZGRuS1Jsc21rRDZzUDZhaTV2UXhfUW1yb1JsWF82Q0FvVEdTVjFWdGFTVTRfZHFmeUVKbmdTMDVYbzZqang5QTFwZHZ3cVkzcmM0RFpfS2gydGU0OHZRSGx0RUQ1Rktac3c?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imovel (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
 
-8. **Matador de Aluguel chega ao streaming gratuito no Tubi**
-   - Fonte: Máquina Nerd · publicado 01/01 15:06 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxQaW1UVGpfS0kzOGFVRDc0Q3cxTURxMldCbDI0MzV0RGNJRzZrcnRSSjJwMlVzaUdBa3ZtVFlVN1RlTGo5RklTWkwzOUQzYXRVenBnNW12QzlwSjVIdjZ4S0NkX2FvV3Y0OFpYeHktYXUyUWNaRHJDRTVwSjZ1SlNlUWswbElnYTlhd1Boc2hxTzJXZTJVa3A0?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+8. **Poupança tem novas regras para crédito imobiliário em 2026** **[URGENTE]**
+   - Fonte: Tribuna do Paraná · publicado 02/01 10:07 · **16 pontos**
+   - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxNR00yTUw0RDhlMU9QSE5QYnNMX0tVclY0UkV6Mmc0T0lyU2dFS3lDMm9oN3dvQ1lrTDJFRjJjRUlBVUNjdkJLZ3FuLWFyTjBsaVE2SUVvWE53M05MZjZpYlIxWng3czc0aF8xbzVIdWpRTU1TdXAzQm5hTnBRaEJueDJZdW13bERtXzNSVTR4VzRQU1Z2T0J5UEtwTjk3UE9wMXZ6cUVSWm9UUzNoSGJrRWF3enjSAboBQVVfeXFMUFhOZ1RJcVF1U05ReGFJZEI2R1Yyb3doN202cHZYb3J2cUhSb0x3a25UVFFldzV3RW8wY0c3R0dlalBCdEgzUUwwLUE4TV9yTVpsdkNsZFl4YVJPY3drMHBReUxLajNPTEhCYUg3dklFUmtWVTFQTG9CUl9BNXRQYi1nZV90b29MQ0Q5M0Y0NFI5Znc5SXExRV9DYVVZV2ZYdmZsaWpPbFJLUVplS2pwZGFjNXpkRDVWbWln?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 credito imobiliario (título); +3 poupanca (título); +1 fonte Google Notícias: financiamento imobiliário
 
-9. **Dona de casa de 47 anos vira ‘filha de aluguel’ após a formatura da própria filha e passa a cobrar por hora para acompanhar idosos em tarefas do dia a dia**
-   - Fonte: Diário do Litoral · publicado 01/01 13:30 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMioAJBVV95cUxQYUtiYUhfMk55WkpkVHZvMmdUM2czXzd1YlJ6RVhwRHlzWjZOR3lBMlYxSFdGakY1dEJhZUh0SU10NnE5eUdWMHpnZG85OVBsRVNzblUxM0FfbXRLU3haVFIwMXhNRUNGWmV4ZDRUbXVwQzhIeGNFZU9fSlVBMXY4UVg3b0tNQjhLd2hheHZ3OGpjUklaN3NfcXNfM1V2QTJhUXE4ekxseTl1Um1YT1U4V0duV3Q4TllFOEJwODFLS1FfZmdkQjd3WlU0TmtlRTNnMTJZQWtYMkp2VGw0R3FHSFNYQ3Q0TUo3SFhsc3B3ZE9aeEt4NjloemxIR29vM1FHT1hMN1RDdlhPT0poejZuSW1CN3M3YW5WTVNmSWQ0LWM?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+9. **Antes de comprar um imóvel, entenda como a reforma tributária afeta o ITBI**
+   - Fonte: Exame · publicado 02/01 10:00 · **16 pontos**
+   - Link: https://exame.com/bussola/antes-de-comprar-um-imovel-entenda-como-a-reforma-tributaria-afeta-o-itbi/
+   - Por quê: +4 imovel (título); +2 imoveis (resumo); +6 itbi (título); +3 reforma tributaria (título); +1 fonte Exame
 
-10. **Aluguel de temporada: Helen Salomão alerta para golpes em aplicativos**
-   - Fonte: band.com.br · publicado 01/01 12:00 · **9 pontos**
-   - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQZVBZcE1FRlo3S1dScFk1NVFXbDhTb3NQSU5IRFZhUVBnNE1JaEF3bkZUN3k1SXFBSjlzdWJuWWNrTWxwTFpwX3F6LTlZRm1vR1NSai1fa1FxY2FpcWtzOFMtX1pzcF85OHRnb3VKTE10VjZjbWROOTJuWjdNOHFua21IVG1adzNMZnRScVg5T3RzaW9mM2tId0wyOUxYVkdjOUVKbFIzZ1hMbVkt?oc=5
-   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel
+10. **Novas regras para o crédito imobiliário alteram uso dos recursos da poupança** **[URGENTE]**
+   - Fonte: Paraná Urgente · publicado 02/01 09:38 · **16 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTJNV2dzU0tkVjdZYnJvUmdWcE9yV2ZfYUN5TnVueG0zLVlUQUQ2QTF6RnRUVktFYUcyVGFqS01wRzVOWGxaajdQWEhkdWtzXzlMVzAzNFZ4T3RGM2t0eUhCY0VQTnY5SVJWeFFkMXpyUGJlb1Y4cXhraE03RG51UmF1VXZTcDlhcktLajBuTS0xWVA1dWNEX1NBaTJzZEtGeDRmdWNaa3BZWG9DazU0ZGZ3Q1o2UUZU?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 credito imobiliario (título); +3 poupanca (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE
