@@ -1,0 +1,28 @@
+{
+  "tipo": "urgente",
+  "gerado_em": "2027-01-01T23:52:24.173679-03:00",
+  "quantidade": 1,
+  "nota": "Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.",
+  "itens": [
+    {
+      "titulo": "Conselho do FGTS reduz juros do Minha Casa Minha Vida em 2027",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZGdQUGJSSGRIV3JUeHVCWXZaWkROa092dUNvUUc3aVpXRGJ3bXJsQ0kyUTRWUno0LWloa0ZTRS01cjAzOUh3dG5PY1lFTDBzd2ZyNGJmbGUwR3gyUDdaNV9QeEFJVUJldkJXOTY1ZXpibDJnR1FaNDJhcG5vWFRwb0ptTTJxT2cxV0JVMjJmaUlIMnRJaWxoUWxwM19tQkF5ZWc?oc=5",
+      "fonte": "Google Notícias: Minha Casa Minha Vida",
+      "veiculo": "Mix Vale",
+      "tambem_em": [],
+      "publicado": "2027-01-01T13:23:35+00:00",
+      "pontos": 15.0,
+      "motivos": [
+        "URGENTE: Mudança em regra de financiamento / MCMV",
+        "+8 minha casa minha vida (título)",
+        "+4 fgts (título)",
+        "+2 juros (título)",
+        "+1 fonte Google Notícias: Minha Casa Minha Vida"
+      ],
+      "urgente": true,
+      "regra_urgente": "Mudança em regra de financiamento / MCMV",
+      "dado_oficial": false,
+      "resumo": ""
+    }
+  ]
+}
