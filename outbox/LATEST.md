@@ -1,55 +1,55 @@
-# Último lote: 02/01/2027 13:35 (horário de Brasília)
+# Último lote: 02/01/2027 18:04 (horário de Brasília)
 
-10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20270102-133550.json`.
+10 itens, do mais pontuado para o menos. Arquivo completo: `batch-20270102-180458.json`.
 
 > Itens coletados automaticamente por regras simples (sem IA). Nada foi publicado. Escolha os que valem post, confira cada dado na fonte original e escreva rascunhos para aprovação humana.
 
-1. **Novo modelo de uso da poupança no crédito imobiliário entra em vigor**
-   - Fonte: Band (também em: 83 Agora, Página 1 MT, Portal Tela) · publicado 02/01 09:38 · **22 pontos**
-   - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxOelMwSFFNTXZiejRRTVFsRkxzZFpjT3dEbHFiNTl2T20wSWdJaEx1RnBxekw2WXZzNXpjdEtfc2I2V2kwakplaW5jOVRyeFBHTjFLT3RFc01ScUoyNlpJTGM4WmdSckhzQ0M3QlVITVJ2VXN5Um5mSVJ2Z2xmbi16ZHBwWTMxajF4dXRMUVBOeEFJNDRhWGc4S2dHNnM5aWQzSGRoUENST2xJR1BI?oc=5
-   - Por quê: +4 imobiliari (título); +8 credito imobiliario (título); +3 poupanca (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE; +6 em 4 fontes
+1. **Caso Diógenes: testemunha revela valor do aluguel das lanchas**
+   - Fonte: Tribuna do Sertão (também em: Brasil 247, O GLOBO) · publicado 02/01 17:34 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYTNxMTAxRlJzMmVOWDBhTUZvZFVlN1ZzVDNGM0lXaGZ0aU5OdnlQWHlKWWhzSWVmVHNMVzRpWGUtUEhQWFQ0aXluakFtVmphTXpwdEZMcUc5RXVqclZYSnZkVEU1dVFtNXVxMjM0NjJuZV80X1h2aEpOTnR4OTV5RktnaDltOGtDN0hja2Vvb09iMWNpLTFNZFRQNkhBdGpVTHhRbm9Rb3F3dGZzT3c4d2dMc3pDczFvM2xqSjVzZmM?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +1 fonte Google Notícias: aluguel; +4 em 3 fontes; +2 recente
 
-2. **Casa própria em 2027: novas regras do financiamento imobiliário entram em vigor e podem facilitar a compra de imóveis** **[URGENTE]**
-   - Fonte: Pernambuco Notícias · publicado 02/01 13:31 · **21 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjdFOHkxVllqb2FrQkx1d2pHWFpoa2t6NEFGYldLVDFKQW9tekxlUUE1SUR5UlluOXZFMUpMQkxOVTdidW0xOTluT1cwU2ZpN2dBckJ2S1owZTJKeTNURGdTSkRodF92c2lmRmd4UTR0Zm1CcGRFeDdWc2V5eTdCQmI0YkQwVDN4akdtY01OVUg5UlFYWmU4dDNpbFl1dFphaElzR3J6cXBSdHU0MDZSQ2JRbGNmUS1PVGh4TTBTX1NSWUFzc2l4Zl9MdUFKNm95SHpvcUdwOTY2YnRaWEdkX29PXzN1QQ?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +4 imoveis (título); +8 financiamento imobiliario (título); +2 financiamento (título); +1 fonte Google Notícias: mercado imobiliário; +2 recente
+2. **Minha Casa, Minha Vida concentra 75% dos lançamentos imobiliários em São Paulo**
+   - Fonte: Diário do Centro do Mundo · publicado 02/01 14:28 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3NNZkxEdGhfSFZtMFZQTy1aLVFpeFc1MXpyYm9Zczh2T3hqeVlNTU83RHR3MlBCS2E5VS1lTVh4RnRvQTRkd0ppWG01RWNIdkM0VUhOXzBlZS03US1DUm52RU40ZlMyclFSYnc2TjJjQzJzOVlHSTIwaUNIUnBjX1NYVTg3ajRMbUJoQk9kTEZZQ3RqeFBnZXI2cmlRUkNnN3RTMk5R?oc=5
+   - Por quê: +4 imobiliari (título); +2 lancamento (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: MRV
 
-3. **Novo modelo da poupança para financiamento imobiliário entra em vigor e pode injetar R$ 111 bilhões**
-   - Fonte: Saiba Já News · publicado 02/01 13:33 · **20 pontos**
-   - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR0ZXZmNiNEdyblk4aVZLVzJmelktaXZ3aHd6dFNMWi10TDY5eHhUUTk4UWV3bVE5Vm5SQ1k2QklxU1Q3OUdvTy0xeDgyUFF0RTVVNkpuM282MXdOSHZLaHlMeW1MZEU0cEc4TWRYTE5FWDdtZHhONDVuZzVhRzI5ZmRnQUFPeWpKWTRHZXZNQ0w3NHBQVnNZclNlQXlkS25YdXV0ZG5FNjBwbGxlQy1CQjRnUXBaMFE2dlNGanAtMDc1cDNnNkllUWRsbVJoQTZjZ3RZ?oc=5
-   - Por quê: +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +3 poupanca (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE; +2 recente
+3. **Minha Casa, Minha Vida terá novas regras em Goiás; veja quanto poderá custar o imóvel em 2027** **[URGENTE]**
+   - Fonte: Diario de Aparecida · publicado 02/01 12:00 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWW11Y3BNbUJhRXZnZVZ6SGk0Z0NXU2NRVnU5RWgyRGJwRDR4T2J4TENjbk51VXBITW9VZFMzQ2tselFOR3RhT2o3NmV0UTJ0M2xTSjh2dGZhTEVBSURRZXc4djZxWkNrV1RtdHpQNjFRMUNKWWhYRkZMbXJpeE1OZVkxcHZTVGlqN2VuVUx6MjU5RWZWMDdVMGluY0F5MjZvcXNheEk3YWJRbENwb1F3eWFTRXEzdVNSeXIteTZvREpMZmhZUnMzM0RlLTdvT0RZMTliOEdTSQ?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imovel (título); +8 minha casa minha vida (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
 
-4. **Nova regra da poupança amplia crédito imobiliário em 2027** **[URGENTE]**
-   - Fonte: bncamazonas.com.br (também em: Plox, Gazeta do Paraná) · publicado 02/01 10:22 · **20 pontos**
-   - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxQNTVwbDNON0R1cmRqQ2J2ME5KSldBa0ZlZ2t5aFVEdE5rRkp2NDZvdWVTLWlfNG5TV0FCRkpXa09nbnVCX0FLTDRHVDYzUzRGUUtjenN1aXIzQ0NwSWRXZVEyS2UtTmRaSmczTGdHeFdxRl9CMmdQZzYxbFprUENFLWhSeC1aVXl2aGs5Z1ZWR05pRkw3Z2NDcTF0R0ZLQQ?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 credito imobiliario (título); +3 poupanca (título); +1 fonte Google Notícias: mercado imobiliário; +4 em 3 fontes
+4. **Financiamento imobiliário muda em 2027; entenda o novo modelo** **[URGENTE]**
+   - Fonte: O Alagoano · publicado 02/01 11:30 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXRvMWxOVDdNVHY3Nmpld0FaTHBBQmJQaURTQ2FvblNLV0MyeWF4QmJNNmhrZGpBZUFfdlJSbjRMWE43M1pHTlVUNzZBcENZTmdNTmpPSVpfTmF2bXc0QjFpZmltTGZ5Q2VFeGlFeEE2VzVKdkxnbERmeElfWGh2VU5DZUpJdnM4TE1LVThFU3h4MlQ3UXdyR050YUpWLTFvQkk0djREWjYxR3hSaUhMSg?oc=5
+   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +1 fonte Google Notícias: financiamento imobiliário
 
-5. **Nova regra da poupança muda financiamento imobiliário no país** **[URGENTE]**
-   - Fonte: mrnews.com.br · publicado 02/01 11:07 · **18 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcXhFYmFyYnQ3UWV3QTlKTHMteXpzXzNFMEw5aC03Q2hBdEdPaEZrNENURnVvamlSRnZlZGdhczBNRzlySUpTNVh5WDZWVmtJV1JsU3ptOWx5WEV0aDBoNzJ5V2RTZzVDZEdhVnF2Y3RSOUxvbE5sb0tfck5WTjVQM0JXcTgteGN5S1hhbUkyMnZwZk1tbDh5ZlZpTV9OVmlra0cwYlpxODY?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +3 poupanca (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE
+5. **Novo modelo pode injetar R$ 111 bilhões no crédito imobiliário em 2027**
+   - Fonte: Planeta Osasco (também em: Brasil 247) · publicado 02/01 10:13 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxPd01ac2g2ZzlVVTdWY1NPVzhnOHdyOFZxYVg2allfYUU2c19rdXFScER2X3ktaEpFc0M3akw3ODJYejdwM2VJS2hBR1JwNHFZcVIzeEZxRDRZNl9PNUtIZTRLc01GeVFpRzJLUWZieGVfdExKRVZXX1Bua2VfMVdDT25WNFlJWHFUQ29ZMTBNSEoxUQ?oc=5
+   - Por quê: +4 imobiliari (título); +8 credito imobiliario (título); +1 fonte Google Notícias: financiamento imobiliário; +2 em 2 fontes
 
-6. **Conselho Monetário Nacional altera regras da poupança para crédito imobiliário** **[URGENTE]**
-   - Fonte: conexaoes.com.br (também em: Diário Goianiense) · publicado 02/01 09:28 · **18 pontos**
-   - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjVHX1dtVDJQRExESHV1bFV6R1E1NXp5a3doLWhYX3F6WWU2dF9UeDlpa0hYemE0ajk5Q1VzUmp5TTZ2cGxucTBiU3VMNHNrN20xQ2Y4WWZ5WkpRekhoUlhteVh0c1NkSnRIeHNQVlFGYm8yeWhWb1U1eFRlck4xQ0VCb1FuMndvTVlaYWtiblBhNHl5eHRoeXpLQ0dDOUFxMUl2R0hkajdTTklXVERFVkh6V1FPdw?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 credito imobiliario (título); +3 poupanca (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE; +2 em 2 fontes
+6. **Novo modelo de destinação de recursos para financiamento imobiliário começa em 2026**
+   - Fonte: Metrô News Jornal · publicado 02/01 10:01 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxNZm12Z2hYejRkb1I1RVgtYzNRcXpaUnRJdENFckpxNDc2Q25UNU54cERjYkZta2FSSHdMNHBpWXBIendPejluR0ZCYjZobXJ3QlFwUHRsX1BSN1NxOHB3dG1mQ3M3QlFtemJMbkdabkttV0QwVTl6YzNLZzZjM1FWc3pzRVhmNWU2dmVrY0lGeVk5aC1vM1lUT05MeldoRzZsSWp3YnA3c1IwUlktdlE?oc=5
+   - Por quê: +4 imobiliari (título); +8 financiamento imobiliario (título); +2 financiamento (título); +1 fonte Google Notícias: financiamento imobiliário
 
-7. **Minha Casa, Minha Vida reduz juros e eleva teto do imóvel a partir de 4 de janeiro** **[URGENTE]**
-   - Fonte: Portal Canaã · publicado 02/01 12:44 · **17 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPTkgwUkNORmE0ck55OWluNkczR2pfWUpyOGRYWjNXYkladTZCNzNNYV9OUUphTWhhSXlIUG16ZlJwMEhXRXRUS3ZneTRJdXMyZHplT0poWkpwZGRuS1Jsc21rRDZzUDZhaTV2UXhfUW1yb1JsWF82Q0FvVEdTVjFWdGFTVTRfZHFmeUVKbmdTMDVYbzZqang5QTFwZHZ3cVkzcmM0RFpfS2gydGU0OHZRSGx0RUQ1Rktac3c?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imovel (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: Minha Casa Minha Vida; +2 recente
+7. **Com juros menores no Minha Casa, Minha Vida, construtora mineira vê espaço para crescer acima de 30% em 2027**
+   - Fonte: Diário do Comércio · publicado 02/01 05:02 · **15 pontos**
+   - Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxQMUpReDZ3SlhjMl9Bdzc4c0o1ZVBUT2FvcngxNFVuRmlETFlkcjZYYmNfNXZXallVZV9RRVN5c2pGYXMxNklWUlR5UXhJbXBPM3RJbEZvYmlMd1g1dDNqZXpid3ozNVl3SnRQVFJnTnFhWEc1dzMzeDJEN2tLQVA0X0hlMno4MTdQN2lDQk9nSGpGdw?oc=5
+   - Por quê: +4 construtora (título); +8 minha casa minha vida (título); +2 juros (título); +1 fonte Google Notícias: mercado imobiliário
 
-8. **Poupança tem novas regras para crédito imobiliário em 2026** **[URGENTE]**
-   - Fonte: Tribuna do Paraná · publicado 02/01 10:07 · **16 pontos**
-   - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxNR00yTUw0RDhlMU9QSE5QYnNMX0tVclY0UkV6Mmc0T0lyU2dFS3lDMm9oN3dvQ1lrTDJFRjJjRUlBVUNjdkJLZ3FuLWFyTjBsaVE2SUVvWE53M05MZjZpYlIxWng3czc0aF8xbzVIdWpRTU1TdXAzQm5hTnBRaEJueDJZdW13bERtXzNSVTR4VzRQU1Z2T0J5UEtwTjk3UE9wMXZ6cUVSWm9UUzNoSGJrRWF3enjSAboBQVVfeXFMUFhOZ1RJcVF1U05ReGFJZEI2R1Yyb3doN202cHZYb3J2cUhSb0x3a25UVFFldzV3RW8wY0c3R0dlalBCdEgzUUwwLUE4TV9yTVpsdkNsZFl4YVJPY3drMHBReUxLajNPTEhCYUg3dklFUmtWVTFQTG9CUl9BNXRQYi1nZV90b29MQ0Q5M0Y0NFI5Znc5SXExRV9DYVVZV2ZYdmZsaWpPbFJLUVplS2pwZGFjNXpkRDVWbWln?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 credito imobiliario (título); +3 poupanca (título); +1 fonte Google Notícias: financiamento imobiliário
+8. **Morador passa a dormir no depósito do prédio para economizar o aluguel, e o condomínio descobre o que pode fazer para tirá-lo de lá**
+   - Fonte: O Antagonista · publicado 02/01 11:43 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMijgJBVV95cUxNRjlUV1dCVnZOSWVPSktsUnBIdHFrQkNjZjZ1SGJra19YZTNydmZ3LVpBTTVrNV9KTndCUWp1M3FaZzB2bDBoN3oySk1SdHdpY2VXdk9QZFR6T3dZbjIyUTZMODE3SzJLYnlzN1NqMnNXMGx4YW5aU2xBbmZhMnBlRUZyN2ZVOTBRQVVHcHFVWTlJYVo5bEM4U2UySUdVaEtYT2cydGpYSi1WYmUzWWYtOHhWcENhV1hBSTRrRWhYQkdyek5Zblc0aDdkMWx4RzEyV2R5elJZbW5FTnpGd3pMdkl4V0tjTGsxaG9lNkt5c3YxRmZQMXhsYnZvYksyal8tSDRuMkZ3bmlncVRFcmc?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 condominio (título); +1 fonte Google Notícias: aluguel
 
-9. **Antes de comprar um imóvel, entenda como a reforma tributária afeta o ITBI**
-   - Fonte: Exame · publicado 02/01 10:00 · **16 pontos**
-   - Link: https://exame.com/bussola/antes-de-comprar-um-imovel-entenda-como-a-reforma-tributaria-afeta-o-itbi/
-   - Por quê: +4 imovel (título); +2 imoveis (resumo); +6 itbi (título); +3 reforma tributaria (título); +1 fonte Exame
+9. **Inquilino morre, o dono pede a casa de volta na mesma semana e a viúva descobre que o contrato de aluguel continua com ela**
+   - Fonte: O Antagonista · publicado 02/01 10:33 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMiggJBVV95cUxNaTNEaFlBa3hfaTE1SHlnRk84SE5fYXFMdzVkWWU5Sm5hc3J3WldYUFZYSVZoRWtRYWVndFF3VEU0TzNaLXE3T0Z2bXFMQl92OTl4OVVfYjZUV1pVTWtfbEhGblNmekxoV1RvWmtYNVd5SHRra0R1NDdjdWd3eXdXTEJTU2pPNmRqc1F5dTN5VzRCMFNkek9EcW93RDZIRktfRGhkQjdVVEdEMHo1MFNUZ1dtTkdQX2RwMTFqcl9oYUo3Q2V3dnZ2YWRpT0gxbmRaR2w0VEwzZk42cFJ2NFVZUUdRWE5BdFNCVkMzY1ZoanhQUXZjUzFfNDVmMzJlbjRSWXc?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 inquilino (título); +1 fonte Google Notícias: aluguel
 
-10. **Novas regras para o crédito imobiliário alteram uso dos recursos da poupança** **[URGENTE]**
-   - Fonte: Paraná Urgente · publicado 02/01 09:38 · **16 pontos**
-   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTJNV2dzU0tkVjdZYnJvUmdWcE9yV2ZfYUN5TnVueG0zLVlUQUQ2QTF6RnRUVktFYUcyVGFqS01wRzVOWGxaajdQWEhkdWtzXzlMVzAzNFZ4T3RGM2t0eUhCY0VQTnY5SVJWeFFkMXpyUGJlb1Y4cXhraE03RG51UmF1VXZTcDlhcktLajBuTS0xWVA1dWNEX1NBaTJzZEtGeDRmdWNaa3BZWG9DazU0ZGZ3Q1o2UUZU?oc=5
-   - Por quê: URGENTE: Mudança em regra de financiamento / MCMV; (já saiu outro alerta 'Mudança em regra de financiamento / MCMV' nesta execução); +4 imobiliari (título); +8 credito imobiliario (título); +3 poupanca (título); +1 fonte Google Notícias: crédito imobiliário poupança SBPE
+10. **Inquilina paga fundo de reserva todo mês junto com o condomínio, lê a lei do aluguel e descobre que essa conta é do dono do apartamento**
+   - Fonte: O Antagonista · publicado 02/01 04:23 · **14 pontos**
+   - Link: https://news.google.com/rss/articles/CBMikwJBVV95cUxPSS1YOXRjN25xWndOUzJxV3NBcWN1bnRoY0dQOThsXzBfV1IxXzRwdWk1RTFlLW9RS0dkWG9zcEJSWVRLM0l4WGlIYmcxcVJHbFNGTDR2N3BMa2ZwcmFvU1VOcXJkU3B5MTc0SU1OR1VKRmxMN2xBaW9YNVRVYVQ2UVJzdGhSQUNPN3c1OF84c0R4TzZrNGYwRl9wbnVMbFpCX1ZRNVRqM2dFU2xxSkFjRzhvem5aS2RkcmpnUlh6NXNMckc3eHFFa2VydDRWWUNVdlRQSTJOOVJ1cWhicHZhVDlNcG9RZDlNWFVYcGpZamVxb1lleURnOEY4Tmt3VUpfTlpPcDlGR2R0ZmNIV2lxZndHcw?oc=5
+   - Por quê: +5 aluguel (título); +3 alugue (título); +5 condominio (título); +1 fonte Google Notícias: aluguel
